@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-05T15:51:53.969436-03:00",
-  "updated_label": "5 de dezembro de 2026, 15:51 (Brasília)",
+  "updated_at": "2026-12-05T19:34:16.353909-03:00",
+  "updated_label": "5 de dezembro de 2026, 19:34 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "UE vê possíveis crimes de guerra pela Rússia contra Ucrânia",
+      "s": "Mísseis e drones vêm atingindo áreas residenciais, centros comerciais, infraestrutura pública e outros locais civis. Neste fim de semana, hidrelétrica sem fins militares foi novo alvo.",
+      "src": "https://www.dw.com/pt-br/ue-vê-possíveis-crimes-de-guerra-pela-rússia-contra-ucrânia/a-80151324?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "EUA executam por fuzilamento o autor de massacre contra soldados",
+      "s": "Foi a primeira vez que método foi aplicado por pelotão militar no país desde a Segunda Guerra Mundial. Defensores dos direitos humanos chamam pena de \"barbárie\".",
+      "src": "https://www.dw.com/pt-br/eua-executam-por-fuzilamento-o-autor-de-massacre-contra-soldados/a-80151275?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Música pop saudita floresce sob tutela de regime autoritário",
       "s": "Apoio à indústria faz parte de projeto político para reduzir dependência do petróleo. Artistas se dividem entre agarrar oportunidade de crescimento e recusar cooptação pelo Estado.",
       "src": "https://www.dw.com/pt-br/música-pop-saudita-floresce-sob-tutela-de-regime-autoritário/a-80151008?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Cientistas recriam ritual de evocar mortos para estudar paranormais",
-      "s": "Em sala à meia-luz, 30 pessoas olharam para espelho por 45 minutos, enquanto aparelhos mediam sua pulsação e campos eletromagnéticos. Ao saírem, 24 disseram ter sentido que não estavam a sós.",
-      "src": "https://www.dw.com/pt-br/cientistas-recriam-ritual-de-evocar-mortos-para-estudar-paranormais/a-80150869?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "O objetivo do Kremlin com a falsa conversa entre Macron e Burnham",
-      "s": "Rússia age como se suposta transcrição de uma conversa entre o presidente francês e o primeiro-ministro britânico fosse autêntica.",
-      "src": "https://www.dw.com/pt-br/o-objetivo-do-kremlin-com-a-falsa-conversa-entre-macron-e-burnham/a-80150470?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
@@ -32,72 +32,65 @@
     },
     {
       "c": "Política BR",
-      "t": "O experimento que tentou criar um 'supercão' — e por que fracassou",
-      "s": "Na década de 1940, no Estado americano do Maine, um grupo de cientistas construiu uma Escola de Cachorros — uma enorme instalação destinada a criar um \"supercão\". Mas os planos não saíram conforme o previsto.",
-      "src": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
+      "t": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
+      "s": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
+      "src": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
-      "s": "Proposta de Lula abre debate sobre como organizar políticas para a população idosa sem comprometer a Política Nacional de Cuidados. Especialistas apontam desafios de orçamento e coordenação.",
-      "src": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
+      "t": "Forças Armadas dos EUA executam ex-major por fuzilamento, o primeiro desde 1945",
+      "s": "Execução de Nidal Hasan - que matou a tiros 13 soldados desarmados e feriu outros 32 em uma base americana no Texas em 2009 - foi objeto de uma batalha jurídica que se arrastou por anos.",
+      "src": "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Urna eletrônica ou cédula em papel? Em Gâmbia, voto é com bolinha de gude",
-      "s": "Sistema de votação foi implantado ainda quando o país estava sob o domínio britânico, para contornar o problema do analfabetismo The post Urna eletrônica ou cédula em papel? Em Gâmbia, voto é com bolinha de gude appeared",
-      "src": "https://www.infomoney.com.br/mundo/urna-eletronica-ou-cedula-em-papel-em-gambia-voto-e-com-bolinha-de-gude/",
+      "t": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP",
+      "s": "rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas",
+      "src": "https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "“Guerreiros de fim de semana”: treinar só no sábado e domingo funciona?",
-      "s": "esquisa com quase 90 mil pessoas identificou associações semelhantes entre a atividade física concentrada em um ou dois dias e os exercícios distribuídos ao longo da semana The post “Guerreiros de fim de semana”: treinar",
-      "src": "https://www.infomoney.com.br/saude/exercicios-fim-de-semana-risco-264-doencas/",
+      "t": "Por que sete cidades terão de eleger novos prefeitos neste domingo? Veja lista",
+      "s": "Eleitores de municípios de São Paulo, Minas Gerais, Maranhão e Rio Grande do Norte voltarão às urnas para escolher prefeitos e vice-prefeitos após decisões judiciais e administrativas The post Por que sete cidades terão ",
+      "src": "https://www.infomoney.com.br/politica/eleicoes-suplementares-2026-sete-cidades/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Criptografia sob pressão: Itália pede que empresas se preparem para mudanças",
-      "s": "Agência Nacional de Cibersegurança recomenda inventário dos sistemas, avaliação de vulnerabilidades e migração para padrões pós-quânticos; alerta da NSA aponta ameaça significativa, mas não imediata The post Criptografia",
-      "src": "https://www.infomoney.com.br/mercados/italia-recomenda-criptografia-pos-quantica/",
+      "t": "Execução de condenado por ataque a Fort Hood reacende debate sobre pena de morte",
+      "s": "Nidal Malik Hasan foi executado no Texas neste sábado; é a primeira execução militar americana desde 1961 e a primeira por fuzilamento desde 1945 The post Execução de condenado por ataque a Fort Hood reacende debate sobr",
+      "src": "https://www.infomoney.com.br/mundo/eua-executam-nidal-hasan-ataque-fort-hood/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Projeto Mais Médicos Especialistas supera meta e chega a mais de 2 mil contratos",
-      "s": "Criado há pouco mais de um ano, o projeto faz parte das ações do Programa Agora Tem Especialistas que tem o objetivo de ter mais médicos com formação específica The post Projeto Mais Médicos Especialistas supera meta e c",
-      "src": "https://www.infomoney.com.br/brasil/projeto-mais-medicos-especialistas-supera-meta-e-chega-a-mais-de-2-mil-contratos/",
+      "t": "Mercedes fecha acordo trabalhista para evitar fechamento de fábricas na Alemanha",
+      "s": "Acordo tem promessa de novos investimentos em troca de aumento de carga horária sem remuneração adicional; montadoras alemãs enfrentam desafio de competitividade The post Mercedes fecha acordo trabalhista para evitar fec",
+      "src": "https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Moraes pede vista e suspende julgamento sobre escola cívico-militar em SP",
-      "s": "Placar no STF está empatado em 1 a 1; ações apresentadas por PSOL e PT questionam modelo implementado pelo governo Tarcísio de Freitas",
-      "src": "https://www.cnnbrasil.com.br/politica/moraes-pede-vista-e-suspende-julgamento-sobre-escola-civico-militar-em-sp/",
+      "t": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança",
+      "s": "Agência de Segurança Nacional recomenda transição imediata para criptografia pós-quântica e indica que sistema do bitcoin pode estar vulnerável contra supercomputadores",
+      "src": "https://www.cnnbrasil.com.br/economia/money/mercado/criptomoedas-perdem-mais-de-us-300-bilhoes-apos-alerta-sobre-seguranca/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Bitcoin derrete e se aproxima dos US$ 40 mil com procupações na segurança",
-      "s": "Criptoativos começaram a despencar nesta semana depois de pedidos das big techs e do governo dos Estados Unidos pela implementação urgente de criptografia avançada",
-      "src": "https://www.cnnbrasil.com.br/economia/money/tecnologia/bitcoin-derrete-e-se-aproxima-dos-us-40-mil-com-procupacoes-na-seguranca/",
+      "t": "Prefeitura pede fim de ação que pode retirar estátua da Havan em São Luís",
+      "s": "Ação Civil Pública foi ajuizada pelo MPMA (Ministério Público do Maranhão), em abril deste ano, por irregularidades na instalação da réplica da Estátua da Liberdade; empresário Luciano Hang ameaça fechar loja da capital ",
+      "src": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Quem ajuda com o financiamento? O papel do correspondente bancário",
-      "s": "Entenda como funciona o suporte na contratação do crédito imobiliário, quais documentos o comprador precisa reunir e como a construtora pode acompanhar cada etapa até a assinatura do contrato",
-      "src": "https://www.cnnbrasil.com.br/economia/money/negocios/quem-ajuda-com-o-financiamento-o-papel-do-correspondente-bancario/",
-      "sl": "Fonte: CNN Brasil"
-    },
-    {
-      "c": "Empregos",
-      "t": "O Grande Debate: Vaga do STF em 2027 facilita ou dificulta para Lula?",
-      "s": "Divergência entre ministros aliados e pressão por diversidade levaram ao adiamento da indicação ao Supremo para 2027; Eugênio Aragão e Ana Amélia Lemos discutem",
-      "src": "https://www.cnnbrasil.com.br/politica/o-grande-debate-vaga-do-stf-em-2027-facilita-ou-dificulta-para-lula/",
+      "t": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
+      "s": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
+      "src": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -105,6 +98,13 @@
       "t": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
       "s": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece r",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+      "sl": "Fonte: G1 Economia"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
+      "s": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos si",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
