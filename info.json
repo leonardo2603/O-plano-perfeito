@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T01:15:25.164268-03:00",
-  "updated_label": "5 de dezembro de 2026, 01:15 (Brasília)",
+  "updated_at": "2026-12-05T02:20:26.561371-03:00",
+  "updated_label": "5 de dezembro de 2026, 02:20 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
@@ -88,10 +88,24 @@
     },
     {
       "c": "Empregos",
-      "t": "Suporte de TI no Rio — seu movimento",
-      "s": "Você já acompanha vagas de Analista de Suporte N1/Júnior, Técnico de Suporte e Service Desk. Diferencial: juntar experiência de fibra óptica com atendimento documentado.",
-      "src": "",
-      "sl": ""
+      "t": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
+      "s": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos si",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
+    },
+    {
+      "c": "Empregos",
+      "t": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
+      "s": "O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialis",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml",
+      "sl": "Fonte: G1 Economia"
+    },
+    {
+      "c": "Empregos",
+      "t": "Amazon contrata 120 lançamentos de foguetes para ampliar rede de internet via satélite",
+      "s": "Foguete New Glenn, da Blue Origin, decola em seu voo inaugural na Estação da Força Espacial de Cabo Canaveral, na Flórida, Estados Unidos, em 16 de janeiro de 2025. REUTERS/Joe Skipper/Arquivo A Amazon anunciou nesta qui",
+      "src": "https://g1.globo.com/inovacao/noticia/2026/12/03/amazon-encomenda-120-lancamentos-a-blue-origin-para-acelerar-projeto-de-internet-via-satelite.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Eventos",
