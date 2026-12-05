@@ -1,0 +1,56 @@
+# Atualização automática da aba Info — O plano perfeito
+#
+# O que este workflow faz, 3 vezes por dia:
+#   1. Roda o script scripts/update_info.py, que busca as notícias mais
+#      recentes em feeds RSS públicos e gratuitos e grava o arquivo info.json.
+#   2. Se o info.json mudou (notícia nova de verdade), faz o commit e o push.
+#   3. O Cloudflare Pages, ligado a este repositório, publica sozinho
+#      a cada push. Ou seja: notícia nova -> site atualizado, sem ninguém
+#      tocar em nada.
+#
+# Horários (horário de Brasília, UTC-3; o GitHub usa UTC, por isso -3h):
+#   07:30 -> cron "30 10 * * *"
+#   13:00 -> cron "0 16 * * *"
+#   20:30 -> cron "30 23 * * *"
+# O botão "Run workflow" na aba Actions do GitHub roda na hora, para testar.
+#
+# NÃO é preciso criar nenhum segredo (token) para isso funcionar:
+# o deploy é feito pela integração Git do Cloudflare Pages, que já
+# observa este repositório. O único segredo usado aqui é o GITHUB_TOKEN,
+# que o próprio GitHub cria sozinho a cada execução.
+name: Atualizar Info 3x ao dia
+
+"on":
+  schedule:
+    - cron: "30 10 * * *"   # 07:30 em Brasília
+    - cron: "0 16 * * *"    # 13:00 em Brasília
+    - cron: "30 23 * * *"   # 20:30 em Brasília
+  workflow_dispatch:        # permite rodar na hora, pelo botão na aba Actions
+
+permissions:
+  contents: write           # precisa escrever (commit) o info.json atualizado
+
+jobs:
+  atualizar-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buscar notícias e atualizar o info.json
+        run: python3 scripts/update_info.py
+
+      - name: Salvar no GitHub se houve notícia nova
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add info.json
+          # Se nada mudou, o comando abaixo não faz commit nem push:
+          # sem push, o Cloudflare não gasta um build à toa.
+          git diff --cached --quiet || git commit -m "Atualizar Info: $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
