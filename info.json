@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-06T15:48:09.472466-03:00",
-  "updated_label": "6 de dezembro de 2026, 15:48 (Brasília)",
+  "updated_at": "2026-12-06T19:35:44.540970-03:00",
+  "updated_label": "6 de dezembro de 2026, 19:35 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Oposicionista anuncia acordo para formar governo minoritário em Israel",
+      "s": "Gadi Eisenkot promete ampliar base caso assuma o poder, após semanas de negociações com todo o espectro político. Se obtiver aprovação do Parlamento, ele tirará Benjamin Netanyahu do poder.",
+      "src": "https://www.dw.com/pt-br/oposicionista-anuncia-acordo-para-formar-governo-minoritário-em-israel/a-80154110?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Irã permite às mulheres obter habilitação para motocicletas",
+      "s": "Elas já dirigem cada vez mais, mas sem permissão formal, enquanto atitudes sobre regras dão sinais de mudança. Uso de hijab ainda será obrigatório para motoristas.",
+      "src": "https://www.dw.com/pt-br/irã-permite-às-mulheres-obter-habilitação-para-motocicletas/a-80154013?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Assistir a filhotes por horas ao vivo pode acalmar o cérebro",
@@ -10,18 +24,18 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Arqueóloga diz ter encontrado tumba de Alexandre, o Grande",
-      "s": "Estrutura monumental descoberta sob um parque público em Alexandria seria o complexo funerário que abrigou o túmulo do conquistador.",
-      "src": "https://www.dw.com/pt-br/arqueóloga-diz-ter-encontrado-tumba-de-alexandre-o-grande/a-80153447?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
+      "s": "A imigração ocupou posição de destaque durante a recente campanha eleitoral espanhola. E o partido Vox - que deve compor com o vencedor, o Partido Popular - já adiantou que, entre suas linhas básicas para formar uma coal",
+      "src": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
-      "s": "Norma contestada por partidos pode beneficiar centenas de condenados pelos ataques de 8 de janeiro, com impacto no cálculo das sanções e na passagem para regimes menos rigorosos.",
-      "src": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
+      "s": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
+      "src": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -31,38 +45,38 @@
       "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Política BR",
-      "t": "Por que uma 'mentalidade de fluxo' seria a chave para a felicidade — e como destravá-la",
-      "s": "As pessoas que atingem este intenso estado de concentração costumam ter maior sensação de bem-estar e menos depressão. Por isso, ele já foi descrito como o \"segredo da felicidade\".",
-      "src": "https://www.bbc.com/portuguese/articles/c5n4ed7ddw7lo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Deixei um agente de IA organizar minha vida, e ele ficou estranhamente protetor comigo",
-      "s": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
-      "src": "https://www.bbc.com/portuguese/articles/cj04wxlp4rddo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
       "c": "Finanças",
-      "t": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
-      "s": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez The post Wall Street terá pregão de 23 horas",
-      "src": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
+      "t": "Milei volta a criticar Lula em suas redes sociais",
+      "s": "O líder argentino aproveitou a oportunidade para dizer que Lula \"pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos\" The post Milei volta a criticar Lula em suas redes sociais",
+      "src": "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riad",
-      "s": "Em comunicado, os houthis classificaram o ataque como represália a uma recente ofensiva saudita contra Sanaa, capital iemenita controlada pelo grupo The post Houthis assumem autoria do ataque que atingiu a Torre Faisalia",
-      "src": "https://www.infomoney.com.br/mundo/houthis-assumem-autoria-do-ataque-que-atingiu-a-torre-faisaliah-em-riad/",
+      "t": "Netanyahu ameaça derrubar eventual governo liderado por Eisenkot",
+      "s": "Netanyahu acusa Eisenkot de planejar formar \"um governo controlado pelos partidos árabes que apoiam o terrorismo\" e convoca parlamentares a votar contra a iniciativa The post Netanyahu ameaça derrubar eventual governo li",
+      "src": "https://www.infomoney.com.br/mundo/netanyahu-ameaca-derrubar-eventual-governo-liderado-por-eisenkot/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
-      "s": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educ",
-      "src": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
+      "t": "Palmeiras decide no 1º tempo, vence Grêmio e é pentacampeão da Copa do Brasil",
+      "s": "O pentacampeonato do torneio foi assegurado pelo time de Abel Ferreira neste domingo, com vitória por 2 a 1 sobre o Grêmio no Mané Garrincha, em Brasília The post Palmeiras decide no 1º tempo, vence Grêmio e é pentacampe",
+      "src": "https://www.infomoney.com.br/esportes/palmeiras-decide-no-1o-tempo-vence-gremio-e-e-pentacampeao-da-copa-do-brasil/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Investimentos",
+      "t": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
+      "s": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Investimentos",
+      "t": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
+      "s": "Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva f",
+      "src": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
       "sl": "Fonte: InfoMoney"
     },
     {
@@ -73,31 +87,10 @@
       "sl": "Fonte: InfoMoney"
     },
     {
-      "c": "Investimentos",
-      "t": "Lula diz que governo promove ajustes no orçamento para Brasil voltar a crescer",
-      "s": "Durante transmissão ao vivo nas redes sociais, Lula elogiou ‌a experiência do futuro ministro da Fazenda, Luiz Carlos Trabuco, e defendeu mais investimentos na economia The post Lula diz que governo promove ajustes no or",
-      "src": "https://www.infomoney.com.br/politica/lula-diz-que-governo-promove-ajustes-no-orcamento-para-brasil-voltar-a-crescer/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
-      "c": "Investimentos",
-      "t": "Campanha de doação de sangue da CazéTV com Hemorio bate recorde nacional",
-      "s": "Ação de aniversário do canal reuniu elenco no Centro do Rio de Janeiro e arrecadou 615 bolsas para reforçar estoques no fim de ano",
-      "src": "https://www.cnnbrasil.com.br/saude/campanha-de-doacao-de-sangue-da-cazetv-com-hemorio-bate-recorde-nacional/",
-      "sl": "Fonte: CNN Brasil"
-    },
-    {
       "c": "Empregos",
-      "t": "IA é o que mais vai criar e deslocar empregos até 2032, diz Fórum Econômico Mundial",
-      "s": "A IA é o que mais vai impulsionar a criação de vagas, com 19 milhões de novos postos, e o deslocamento, com 18 milhões de empregos no período, acima do que qualquer outra tendência, aponta o estudo The post IA é o que ma",
-      "src": "https://www.infomoney.com.br/economia/ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-diz-forum-economico-mundial/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
-      "c": "Empregos",
-      "t": "Gana e África do Sul avançam na repescagem e sonham com Copa Feminina",
-      "s": "Seleções africanas encerraram a primeira fase da Repescagem Internacional com as melhores campanhas e garantiram vaga na segunda etapa da classificatória",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/gana-e-africa-do-sul-avancam-na-repescagem-e-sonham-com-copa-feminina/",
+      "t": "IA é o que mais vai criar e deslocar empregos até 2032, aponta Fórum",
+      "s": "IA é o que mais vai impulsionar a criação de vagas, com 19 milhões de novos postos, e o deslocamento, com 18 milhões de empregos no período, acima do que qualquer outra tendência, segundo o Fórum Econômico Mundial",
+      "src": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/wef-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -105,6 +98,13 @@
       "t": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
       "s": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece r",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+      "sl": "Fonte: G1 Economia"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
+      "s": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos si",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
