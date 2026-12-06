@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T19:34:16.353909-03:00",
-  "updated_label": "5 de dezembro de 2026, 19:34 (Brasília)",
+  "updated_at": "2026-12-06T01:11:01.799252-03:00",
+  "updated_label": "6 de dezembro de 2026, 01:11 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
@@ -39,10 +39,17 @@
     },
     {
       "c": "Política BR",
-      "t": "Forças Armadas dos EUA executam ex-major por fuzilamento, o primeiro desde 1945",
-      "s": "Execução de Nidal Hasan - que matou a tiros 13 soldados desarmados e feriu outros 32 em uma base americana no Texas em 2009 - foi objeto de uma batalha jurídica que se arrastou por anos.",
-      "src": "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
+      "t": "O que é 'a criança que se afoga', um dos experimentos mentais mais influentes da filosofia contemporânea",
+      "s": "Diante do que parece ser um dilema com uma decisão óbvia, o filósofo Peter Singer mudou a forma como milhões de pessoas pensam sobre ajudar os outros.",
+      "src": "https://www.bbc.com/portuguese/articles/cx4gn883j4qno?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
+    },
+    {
+      "c": "Finanças",
+      "t": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
+      "s": "Cantora de jazz havia sido condenada a um ano e um dia de prisão por um caso de posse de entorpecentes na Pensilvânia; perdão foi anunciado pelo Departamento de Justiça The post Trump concede perdão a Billie Holiday, con",
+      "src": "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
@@ -59,13 +66,6 @@
       "sl": "Fonte: InfoMoney"
     },
     {
-      "c": "Finanças",
-      "t": "Execução de condenado por ataque a Fort Hood reacende debate sobre pena de morte",
-      "s": "Nidal Malik Hasan foi executado no Texas neste sábado; é a primeira execução militar americana desde 1961 e a primeira por fuzilamento desde 1945 The post Execução de condenado por ataque a Fort Hood reacende debate sobr",
-      "src": "https://www.infomoney.com.br/mundo/eua-executam-nidal-hasan-ataque-fort-hood/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
       "c": "Investimentos",
       "t": "Mercedes fecha acordo trabalhista para evitar fechamento de fábricas na Alemanha",
       "s": "Acordo tem promessa de novos investimentos em troca de aumento de carga horária sem remuneração adicional; montadoras alemãs enfrentam desafio de competitividade The post Mercedes fecha acordo trabalhista para evitar fec",
@@ -74,16 +74,16 @@
     },
     {
       "c": "Investimentos",
-      "t": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança",
-      "s": "Agência de Segurança Nacional recomenda transição imediata para criptografia pós-quântica e indica que sistema do bitcoin pode estar vulnerável contra supercomputadores",
-      "src": "https://www.cnnbrasil.com.br/economia/money/mercado/criptomoedas-perdem-mais-de-us-300-bilhoes-apos-alerta-sobre-seguranca/",
+      "t": "Operação resgata quase 400 animais silvestres no oeste da Bahia",
+      "s": "Ação faz parte da Operação Libertas 2026 que atuou em 12 municípios baianos para combater o tráfico ilegal na região; Ação cumpriu mais de 140 mandados judiciais, oito prisões e resgatou 1.071 animais",
+      "src": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/operacao-resgata-quase-400-animais-silvestres-no-oeste-da-bahia/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Prefeitura pede fim de ação que pode retirar estátua da Havan em São Luís",
-      "s": "Ação Civil Pública foi ajuizada pelo MPMA (Ministério Público do Maranhão), em abril deste ano, por irregularidades na instalação da réplica da Estátua da Liberdade; empresário Luciano Hang ameaça fechar loja da capital ",
-      "src": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis/",
+      "t": "Caso Havan: regra muda no meio do jogo e gera insegurança, diz especialista",
+      "s": "No CNN Prime Time, Luciana Yeung aponta divergência entre órgãos, critérios subjetivos e demora judicial como fatores que afetam investimentos no país",
+      "src": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/caso-havan-regra-muda-no-meio-do-jogo-e-gera-inseguranca-diz-especialista/",
       "sl": "Fonte: CNN Brasil"
     },
     {
