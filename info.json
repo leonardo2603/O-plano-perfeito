@@ -1,96 +1,103 @@
 {
-  "updated_at": "2026-12-06T01:11:01.799252-03:00",
-  "updated_label": "6 de dezembro de 2026, 01:11 (Brasília)",
+  "updated_at": "2026-12-06T15:48:09.472466-03:00",
+  "updated_label": "6 de dezembro de 2026, 15:48 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "UE vê possíveis crimes de guerra pela Rússia contra Ucrânia",
-      "s": "Mísseis e drones vêm atingindo áreas residenciais, centros comerciais, infraestrutura pública e outros locais civis. Neste fim de semana, hidrelétrica sem fins militares foi novo alvo.",
-      "src": "https://www.dw.com/pt-br/ue-vê-possíveis-crimes-de-guerra-pela-rússia-contra-ucrânia/a-80151324?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Assistir a filhotes por horas ao vivo pode acalmar o cérebro",
+      "s": "Transmissões monótonas na internet viram uma febre. Segundo neurologista, esta pode ser uma ferramenta contra estresse e depressão, em oposição aos vídeos curtos no TikTok.",
+      "src": "https://www.dw.com/pt-br/assistir-a-filhotes-por-horas-ao-vivo-pode-acalmar-o-cérebro/a-80153604?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "EUA executam por fuzilamento o autor de massacre contra soldados",
-      "s": "Foi a primeira vez que método foi aplicado por pelotão militar no país desde a Segunda Guerra Mundial. Defensores dos direitos humanos chamam pena de \"barbárie\".",
-      "src": "https://www.dw.com/pt-br/eua-executam-por-fuzilamento-o-autor-de-massacre-contra-soldados/a-80151275?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Arqueóloga diz ter encontrado tumba de Alexandre, o Grande",
+      "s": "Estrutura monumental descoberta sob um parque público em Alexandria seria o complexo funerário que abrigou o túmulo do conquistador.",
+      "src": "https://www.dw.com/pt-br/arqueóloga-diz-ter-encontrado-tumba-de-alexandre-o-grande/a-80153447?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Música pop saudita floresce sob tutela de regime autoritário",
-      "s": "Apoio à indústria faz parte de projeto político para reduzir dependência do petróleo. Artistas se dividem entre agarrar oportunidade de crescimento e recusar cooptação pelo Estado.",
-      "src": "https://www.dw.com/pt-br/música-pop-saudita-floresce-sob-tutela-de-regime-autoritário/a-80151008?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
+      "s": "Norma contestada por partidos pode beneficiar centenas de condenados pelos ataques de 8 de janeiro, com impacto no cálculo das sanções e na passagem para regimes menos rigorosos.",
+      "src": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Política BR",
-      "t": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-      "s": "Enquanto novas infecções cresceram 25% na América Latina entre 2010 e 2025, o Brasil registrou, pela primeira vez em 40 anos, queda simultânea de novas infecções, casos de aids e mortalidade. Dados nacionais, porém, reve",
-      "src": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
+      "t": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "s": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. Com o voto de Flávio Dino neste domingo, o placar chegou a 6 a 0 para manter a lei aprovada pelo Congresso.",
+      "src": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
-      "s": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
-      "src": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
+      "t": "Por que uma 'mentalidade de fluxo' seria a chave para a felicidade — e como destravá-la",
+      "s": "As pessoas que atingem este intenso estado de concentração costumam ter maior sensação de bem-estar e menos depressão. Por isso, ele já foi descrito como o \"segredo da felicidade\".",
+      "src": "https://www.bbc.com/portuguese/articles/c5n4ed7ddw7lo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "O que é 'a criança que se afoga', um dos experimentos mentais mais influentes da filosofia contemporânea",
-      "s": "Diante do que parece ser um dilema com uma decisão óbvia, o filósofo Peter Singer mudou a forma como milhões de pessoas pensam sobre ajudar os outros.",
-      "src": "https://www.bbc.com/portuguese/articles/cx4gn883j4qno?at_medium=RSS&at_campaign=rss",
+      "t": "Deixei um agente de IA organizar minha vida, e ele ficou estranhamente protetor comigo",
+      "s": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "src": "https://www.bbc.com/portuguese/articles/cj04wxlp4rddo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
-      "s": "Cantora de jazz havia sido condenada a um ano e um dia de prisão por um caso de posse de entorpecentes na Pensilvânia; perdão foi anunciado pelo Departamento de Justiça The post Trump concede perdão a Billie Holiday, con",
-      "src": "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
+      "t": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+      "s": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez The post Wall Street terá pregão de 23 horas",
+      "src": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP",
-      "s": "rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas",
-      "src": "https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/",
+      "t": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riad",
+      "s": "Em comunicado, os houthis classificaram o ataque como represália a uma recente ofensiva saudita contra Sanaa, capital iemenita controlada pelo grupo The post Houthis assumem autoria do ataque que atingiu a Torre Faisalia",
+      "src": "https://www.infomoney.com.br/mundo/houthis-assumem-autoria-do-ataque-que-atingiu-a-torre-faisaliah-em-riad/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Por que sete cidades terão de eleger novos prefeitos neste domingo? Veja lista",
-      "s": "Eleitores de municípios de São Paulo, Minas Gerais, Maranhão e Rio Grande do Norte voltarão às urnas para escolher prefeitos e vice-prefeitos após decisões judiciais e administrativas The post Por que sete cidades terão ",
-      "src": "https://www.infomoney.com.br/politica/eleicoes-suplementares-2026-sete-cidades/",
+      "t": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
+      "s": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educ",
+      "src": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Mercedes fecha acordo trabalhista para evitar fechamento de fábricas na Alemanha",
-      "s": "Acordo tem promessa de novos investimentos em troca de aumento de carga horária sem remuneração adicional; montadoras alemãs enfrentam desafio de competitividade The post Mercedes fecha acordo trabalhista para evitar fec",
-      "src": "https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/",
+      "t": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+      "s": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez The post Wall Street terá pregão de 23 horas",
+      "src": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Operação resgata quase 400 animais silvestres no oeste da Bahia",
-      "s": "Ação faz parte da Operação Libertas 2026 que atuou em 12 municípios baianos para combater o tráfico ilegal na região; Ação cumpriu mais de 140 mandados judiciais, oito prisões e resgatou 1.071 animais",
-      "src": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/operacao-resgata-quase-400-animais-silvestres-no-oeste-da-bahia/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Lula diz que governo promove ajustes no orçamento para Brasil voltar a crescer",
+      "s": "Durante transmissão ao vivo nas redes sociais, Lula elogiou ‌a experiência do futuro ministro da Fazenda, Luiz Carlos Trabuco, e defendeu mais investimentos na economia The post Lula diz que governo promove ajustes no or",
+      "src": "https://www.infomoney.com.br/politica/lula-diz-que-governo-promove-ajustes-no-orcamento-para-brasil-voltar-a-crescer/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Caso Havan: regra muda no meio do jogo e gera insegurança, diz especialista",
-      "s": "No CNN Prime Time, Luciana Yeung aponta divergência entre órgãos, critérios subjetivos e demora judicial como fatores que afetam investimentos no país",
-      "src": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/caso-havan-regra-muda-no-meio-do-jogo-e-gera-inseguranca-diz-especialista/",
+      "t": "Campanha de doação de sangue da CazéTV com Hemorio bate recorde nacional",
+      "s": "Ação de aniversário do canal reuniu elenco no Centro do Rio de Janeiro e arrecadou 615 bolsas para reforçar estoques no fim de ano",
+      "src": "https://www.cnnbrasil.com.br/saude/campanha-de-doacao-de-sangue-da-cazetv-com-hemorio-bate-recorde-nacional/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Islândia vence Portugal e conquista vaga inédita na Copa do Mundo Feminina",
-      "s": "Seleção islandesa se junta às outras 27 equipes já garantiram classificação para o Mundial que será disputado em 2027 no Brasil",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/",
+      "t": "IA é o que mais vai criar e deslocar empregos até 2032, diz Fórum Econômico Mundial",
+      "s": "A IA é o que mais vai impulsionar a criação de vagas, com 19 milhões de novos postos, e o deslocamento, com 18 milhões de empregos no período, acima do que qualquer outra tendência, aponta o estudo The post IA é o que ma",
+      "src": "https://www.infomoney.com.br/economia/ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-diz-forum-economico-mundial/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "Gana e África do Sul avançam na repescagem e sonham com Copa Feminina",
+      "s": "Seleções africanas encerraram a primeira fase da Repescagem Internacional com as melhores campanhas e garantiram vaga na segunda etapa da classificatória",
+      "src": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/gana-e-africa-do-sul-avancam-na-repescagem-e-sonham-com-copa-feminina/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -98,13 +105,6 @@
       "t": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
       "s": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece r",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
-      "s": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos si",
-      "src": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
