@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T19:35:44.540970-03:00",
-  "updated_label": "6 de dezembro de 2026, 19:35 (Brasília)",
+  "updated_at": "2026-12-07T01:26:45.956308-03:00",
+  "updated_label": "7 de dezembro de 2026, 01:26 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
@@ -25,6 +25,13 @@
     },
     {
       "c": "Política BR",
+      "t": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
+      "s": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
+      "src": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
+    },
+    {
+      "c": "Política BR",
       "t": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
       "s": "A imigração ocupou posição de destaque durante a recente campanha eleitoral espanhola. E o partido Vox - que deve compor com o vencedor, o Partido Popular - já adiantou que, entre suas linhas básicas para formar uma coal",
       "src": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
@@ -32,16 +39,9 @@
     },
     {
       "c": "Política BR",
-      "t": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
-      "s": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
-      "src": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "s": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. Com o voto de Flávio Dino neste domingo, o placar chegou a 6 a 0 para manter a lei aprovada pelo Congresso.",
-      "src": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "t": "9 momentos da cultura pop que definiram 2026",
+      "s": "Repórter de entretenimento da BBC News seleciona alguns dos momentos que viralizaram e marcaram os últimos 12 meses.",
+      "src": "https://www.bbc.com/portuguese/articles/cq5y1w51exn9o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
