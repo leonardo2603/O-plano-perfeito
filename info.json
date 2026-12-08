@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T20:55:31.776962-03:00",
-  "updated_label": "7 de dezembro de 2026, 20:55 (Brasília)",
+  "updated_at": "2026-12-08T01:45:25.214098-03:00",
+  "updated_label": "8 de dezembro de 2026, 01:45 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
@@ -32,17 +32,24 @@
     },
     {
       "c": "Política BR",
+      "t": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+      "s": "Governo britânico definiu uma data para o banimento, 26 de maio de 2027, e outros detalhes sobre a proibição.",
+      "src": "https://www.bbc.com/portuguese/articles/c9p83d037m68o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
+    },
+    {
+      "c": "Política BR",
       "t": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
       "s": "A fusão entre as duas empresas teria sido uma das maiores da história, com cada uma valendo mais de US$ 1 trilhão.",
       "src": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Política BR",
-      "t": "Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV",
-      "s": "Nova produção da HBO, que estreia no Natal, promete \"explorar as lacunas da história\", disse à BBC News Brasil Francesca Gardiner, uma das executivas mais celebradas da indústria hoje.",
-      "src": "https://www.bbc.com/portuguese/articles/cm879wr9n88wo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
+      "c": "Finanças",
+      "t": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
+      "s": "Ministro Alexandre de Moraes vai avaliar se e como ex-presidente se enquadra nos parâmetros estabelecidos na lei The post Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
@@ -59,25 +66,18 @@
       "sl": "Fonte: InfoMoney"
     },
     {
-      "c": "Finanças",
-      "t": "Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco",
-      "s": "Ao InfoMoney, ex-presidente do BC defende que governo deve provar que é possível unir equilíbrio das contas públicas e combate à pobreza, e faz críticas após anúncio de novo pacote fiscal The post Juro alto é “anticorpo”",
-      "src": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/",
-      "sl": "Fonte: InfoMoney"
+      "c": "Investimentos",
+      "t": "Análise: Mercado vê sinal de continuidade de política econômica em Trabuco",
+      "s": "Ibovespa caiu durante coletiva de apresentação do pacote fiscal e fala do futuro ministro da Fazenda e dólar voltou a R$ 5,70; análise de Lucinda Pinto para o CNN Prime Time",
+      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-mercado-ve-sinal-de-continuidade-de-politica-economica-em-trabuco/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25%",
-      "s": "Embora a medida tenha potencial de aumentar a arrecadação e ajudar a compor o pacote fiscal em discussão, pode atingir a lucratividade, os dividendos e as avaliações das instituições financeiras The post Itaú, Bradesco, ",
-      "src": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
-      "c": "Investimentos",
-      "t": "Tesla e SpaceX encerram negociações sobre fusão após impasse; ação TSLA cai 10%",
-      "s": "O anúncio ocorre em meio à crescente expectativa de investidores sobre uma união entre as companhias The post Tesla e SpaceX encerram negociações sobre fusão após impasse; ação TSLA cai 10% appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-acao-tsla-cai-forte/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Meta diz que não preservou dados de usuários em ação de Flávio contra Lula",
+      "s": "Empresa recebeu ordem do TSE em 24 de novembro para preservar, sob sigilo e pelo prazo de um ano, registros de 50 perfis e 221 publicações no Instagram",
+      "src": "https://www.cnnbrasil.com.br/politica/meta-diz-que-nao-preservou-dados-de-usuarios-em-acao-de-flavio-contra-lula/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
