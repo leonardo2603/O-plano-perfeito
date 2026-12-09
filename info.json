@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-08T18:59:42.427114-03:00",
-  "updated_label": "8 de dezembro de 2026, 18:59 (Brasília)",
+  "updated_at": "2026-12-08T22:36:29.523447-03:00",
+  "updated_label": "8 de dezembro de 2026, 22:36 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "França vê erosão do cordão sanitário contra a ultradireita",
+      "s": "Líderes empresariais se reúnem com Marine Le Pen, e a abertura para a ultradireita nos ministérios franceses está crescendo, acompanhando as apostas de uma vitória eleitoral em 2027.",
+      "src": "https://www.dw.com/pt-br/frança-vê-erosão-do-cordão-sanitário-contra-a-ultradireita/a-80173990?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "EUA acusam rede ligada à Megaspeed de desviar chips da Nvidia à China",
@@ -17,11 +24,11 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Na era do GPS, Paris quer aposentar placas de orientação de trânsito",
-      "s": "Prefeitura quer remover quase 2 mil placas dos anos 1970 que indicam direções e destinos, consideradas obsoletas na era do GPS. Autoridades dizem que medida vai liberar espaço nas calçadas e eliminar gasto com manutenção",
-      "src": "https://www.dw.com/pt-br/na-era-do-gps-paris-quer-aposentar-placas-de-orientação-de-trânsito/a-80167321?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição'",
+      "s": "Autor de 'Do amor e seu avesso: Uma apologia da traição', Lucas Bulamah propõe um lugar de destaque para a infidelidade não só na psicanálise, mas na construção dos nosso relacionamentos: 'Nosso destino enquanto seres hu",
+      "src": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -32,59 +39,52 @@
     },
     {
       "c": "Política BR",
-      "t": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde",
-      "s": "Agentes do mercado financeiro brasileiro propõem mudar a lógica do salário mínimo e dos programas ligados a ele, trocando os reajustes feitos a partir do crescimento do PIB pela correção da inflação.",
-      "src": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição'",
-      "s": "Autor de 'Do amor e seu avesso: Uma apologia da traição', Lucas Bulamah propõe um lugar de destaque para a infidelidade não só na psicanálise, mas na construção dos nosso relacionamentos: 'Nosso destino enquanto seres hu",
-      "src": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
+      "t": "Os indígenas exibidos em 'zoológicos humanos' na Europa cujos restos foram devolvidos à América do Sul 134 anos depois",
+      "s": "Eles foram levados para a Europa para serem exibidos como membros de etnias exóticas. Muitos morreram pouco depois da chegada, devido às duras condições da viagem e às dificuldades de adaptação.",
+      "src": "https://www.bbc.com/portuguese/articles/ckq6ep451e0mo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Não é só rumor sobre CEO: por que BB subiu 7,5%, enquanto outros bancos tiveram queda",
-      "s": "Mais detalhes sobre medidas do ajuste fiscal ganharam destaque na sessão The post Não é só rumor sobre CEO: por que BB subiu 7,5%, enquanto outros bancos tiveram queda appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
+      "t": "Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas",
+      "s": "Rogério Marinho pede prazo de ao menos 48 horas para análise das medidas e defende contribuição equilibrada dos três Poderes para o ajuste das contas públicas The post Oposição diz que vai propor mudanças no pacote fisca",
+      "src": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Ibovespa: desconfiança com fiscal pesa e Ibovespa atinge menor nível desde novembro",
-      "s": "Ainda que o pacote esteja na direção correta, agentes do mercado avaliaram que parte das medidas é de aprovação complicada no Congresso e de difícil aplicação The post Ibovespa: desconfiança com fiscal pesa e Ibovespa at",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
+      "t": "Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153",
+      "s": "Proposta poderá ser votada diretamente no plenário, o que deve acontecer nesta quarta-feira, 9 The post Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153 appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
-      "s": "Gigante Nvidia oscilou entre pequenos ganhos e perdas durante o pregão, ⁠depois que a líder em chips de IA perdeu mais de 16% nas últimas quatro sessões. The post Wall Street sobe com recuperação de techs enquanto invest",
-      "src": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
+      "t": "“Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney",
+      "s": "Rodrigo Sgavioli, da XP, e Marina Valentini, estrategista de mercados globais da J.P. Morgan Asset Management, discutem alocação em um mundo de juros altos The post “Dividendos serão os vencedores”: os destaques da 2ª no",
+      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Ibovespa: desconfiança com fiscal pesa e Ibovespa atinge menor nível desde novembro",
-      "s": "Ainda que o pacote esteja na direção correta, agentes do mercado avaliaram que parte das medidas é de aprovação complicada no Congresso e de difícil aplicação The post Ibovespa: desconfiança com fiscal pesa e Ibovespa at",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
+      "t": "“Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney",
+      "s": "Rodrigo Sgavioli, da XP, e Marina Valentini, estrategista de mercados globais da J.P. Morgan Asset Management, discutem alocação em um mundo de juros altos The post “Dividendos serão os vencedores”: os destaques da 2ª no",
+      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
-      "s": "Gigante Nvidia oscilou entre pequenos ganhos e perdas durante o pregão, ⁠depois que a líder em chips de IA perdeu mais de 16% nas últimas quatro sessões. The post Wall Street sobe com recuperação de techs enquanto invest",
-      "src": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
+      "t": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
+      "s": "Para estrategista da gestora, 2027 será o ano da monetização da inteligência artificial; XP mantém renda fixa como protagonista e corta multimercados The post Tombo barateou ações de IA e monetização “será história de 20",
+      "src": "https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
-      "s": "Índices nos EUA fecham com altas confortáveis, antes da decisão do Fed The post Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72 appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Projeto de contas de políticos afasta investidor estrangeiro, diz Febraban",
+      "s": "Em entrevista ao Hora H, diretor jurídico da Febraban afirma que flexibilização das regras pode enfraquecer mecanismos de combate à lavagem de dinheiro e afastar investidores estrangeiros",
+      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/projeto-de-contas-de-politicos-afasta-investidor-estrangeiro-diz-febraban/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
