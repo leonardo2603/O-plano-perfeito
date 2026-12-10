@@ -1,89 +1,89 @@
 {
-  "updated_at": "2026-12-09T22:01:17.788105-03:00",
-  "updated_label": "9 de dezembro de 2026, 22:01 (Brasília)",
+  "updated_at": "2026-12-10T08:27:30.360390-03:00",
+  "updated_label": "10 de dezembro de 2026, 08:27 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Protestos pró-Hezbollah elevam tensão no Líbano",
-      "s": "Milícia libanesa realiza protestos há mais de uma semana, bloqueando estradas, queimando pneus e ferindo agentes de segurança. Há chance de os protestos se transformem em um conflito mais amplo e perigoso?",
-      "src": "https://www.dw.com/pt-br/protestos-pró-hezbollah-elevam-tensão-no-líbano/a-80185827?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Presidente denuncia atentado a drone em meio à violência na Colômbia",
+      "s": "Abelardo de la Espriella afirmou que ataque com drone no departamento de Nariño o tinha como alvo. \"Não me intimidam\", disse em recado a \"narcoterroristas\".",
+      "src": "https://www.dw.com/pt-br/presidente-denuncia-atentado-a-drone-em-meio-à-violência-na-colômbia/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Atentado contra helicóptero de presidente da Colômbia mata uma pessoa",
-      "s": "Abelardo de la Espriella afirmou que ataque com drone no departamento de Nariño tinha ele como alvo. \"Não me intimidam\", disse em recado a \"narcoterroristas\".",
-      "src": "https://www.dw.com/pt-br/atentado-contra-helicóptero-de-presidente-da-colômbia-mata-uma-pessoa/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Poeira invisível pode complicar colonização de Marte",
+      "s": "Pesquisa identificou partículas tão pequenas que podem alcançar a corrente sanguínea, tornando a poeira marciana um desafio para a exploração do planeta vermelho.",
+      "src": "https://www.dw.com/pt-br/poeira-invisível-pode-complicar-colonização-de-marte/a-80188441?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Volkswagen acelera cortes de vagas com bônus de até 50 mil euros",
-      "s": "Programa de demissão voluntária da montadora na Alemanha visa eliminar 7.500 postos de trabalho até meados de 2027. Medidas de redução de custos incluem ampliação de programas de aposentadoria parcial.",
-      "src": "https://www.dw.com/pt-br/volkswagen-acelera-cortes-de-vagas-com-bônus-de-até-50-mil-euros/a-80185384?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Alemanha torna todos os adultos doadores de órgãos",
+      "s": "Para diminuir fila de transplantes, Parlamento alemão adota modelo de consentimento presumido para a doação de órgãos. Mais de 8 mil pessoas esperam por um transplante na Alemanha.",
+      "src": "https://www.dw.com/pt-br/alemanha-torna-todos-os-adultos-doadores-de-órgãos/a-80188741?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "A previsão que mostra 2027 como o ano 'mais quente' a ser registrado na história do planeta, segundo meteorologistas",
+      "s": "O aquecimento do El Niño e as alterações climáticas provocadas pela ação humana poderão elevar as temperaturas globais a níveis inéditos.",
+      "src": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+      "s": "A AfD expôs seus planos em um extenso manifesto, bem como em um plano de ação de 100 dias para o governo.",
+      "src": "https://www.bbc.com/portuguese/articles/cq4gnye02344o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
       "t": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
-      "s": "Após pesquisar carbono liberado pela floresta diante das queimadas, cientista climática Luciana Gatti afirma que a Amazônia já perdeu parte de sua capacidade de frear eventos climáticos extremos",
+      "s": "Após pesquisar carbono liberado pela floresta diante das queimadas, cientista climática Luciana Gatti afirma que a Amazônia já perdeu parte de sua capacidade de frear eventos climáticos extremos.",
       "src": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Política BR",
-      "t": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
-      "s": "Com a população idosa prestes a superar a de crianças e adolescentes, especialistas dizem que o país perdeu parte do bônus demográfico, mas ainda pode transformar produtividade, tecnologia e a economia da longevidade em ",
-      "src": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia",
-      "s": "Nos últimos cinco anos, desde que o presidente russo, Vladimir Putin, deu início à invasão da Ucrânia, a jornalista da BBC Daria Taradai mora e trabalha em Lviv e na capital ucraniana, Kiev. Mas, no início de dezembro, e",
-      "src": "https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
       "c": "Finanças",
-      "t": "Caminhões de mineração testam sistema que fornece energia elétrica em movimento",
-      "s": "Tecnologia da Caterpillar, instalada em Carajás (PA), fornece energia da rede a caminhões fora de estrada durante a subida e será avaliada pela Vale por até 12 meses The post Caminhões de mineração testam sistema que for",
-      "src": "https://www.infomoney.com.br/mercados/caminhoes-de-mineracao-testam-sistema-que-fornece-energia-eletrica-em-movimento/",
+      "t": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF",
+      "s": "O arquivamento atende pedido da Procuradoria-Geral da República (PGR), sob o argumento que o Ministério Público Federal já avaliou os fatos no âmbito da ação penal da trama golpista The post Fachin arquiva investigação c",
+      "src": "https://www.infomoney.com.br/politica/fachin-arquiva-investigacao-contra-bolsonaro-por-vazamento-de-inquerito-da-pf/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão",
-      "s": "Um turista residente no Brasil pagará R$ 64 por sete dias de hospedagem The post Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/brasil/taxa-de-turismo-no-rio-camara-aprova-proposta-em-primeira-discussao/",
+      "t": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
+      "s": "Confira os principais destaques do noticiário corporativo desta quinta-feira The post Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-      "s": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o ca",
-      "src": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+      "t": "PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro",
+      "s": "Produção foi afetada pela parada para manutenção de parceiros na Bahia The post PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/petroreconcavo-recv3-tem-queda-de-47-na-producao-de-novembro/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-      "s": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o ca",
-      "src": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+      "t": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF",
+      "s": "O arquivamento atende pedido da Procuradoria-Geral da República (PGR), sob o argumento que o Ministério Público Federal já avaliou os fatos no âmbito da ação penal da trama golpista The post Fachin arquiva investigação c",
+      "src": "https://www.infomoney.com.br/politica/fachin-arquiva-investigacao-contra-bolsonaro-por-vazamento-de-inquerito-da-pf/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
-      "s": "O CIO da XP destacou o momento de juros altos e a importância de ter ao menos 15% no exterior; Monte Bravo reforçou a importância de construir posição em IPCA+ The post Renda fixa carro-chefe e 15% em dólar: os destaques",
-      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
+      "t": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
+      "s": "Confira os principais destaques do noticiário corporativo desta quinta-feira The post Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
-      "s": "Firjan diz que a indústria acumula perda de 4,5% desde maio e o crédito às empresas segue caro; FIEMG fala da urgência de maior coordenação entre as políticas fiscal e monetária The post Entidades criticam manutenção dos",
-      "src": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
+      "t": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "s": "Índices futuros dos EUA recuam com perspectivas de altas dos juros The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
