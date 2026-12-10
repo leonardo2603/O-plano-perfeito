@@ -1,110 +1,103 @@
 {
-  "updated_at": "2026-12-09T04:49:34.495528-03:00",
-  "updated_label": "9 de dezembro de 2026, 04:49 (Brasília)",
+  "updated_at": "2026-12-09T22:01:17.788105-03:00",
+  "updated_label": "9 de dezembro de 2026, 22:01 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "França vê erosão do cordão sanitário contra a ultradireita",
-      "s": "Líderes empresariais se reúnem com Marine Le Pen, e a abertura para a ultradireita nos ministérios franceses está crescendo, acompanhando as apostas de uma vitória eleitoral em 2027.",
-      "src": "https://www.dw.com/pt-br/frança-vê-erosão-do-cordão-sanitário-contra-a-ultradireita/a-80173990?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Protestos pró-Hezbollah elevam tensão no Líbano",
+      "s": "Milícia libanesa realiza protestos há mais de uma semana, bloqueando estradas, queimando pneus e ferindo agentes de segurança. Há chance de os protestos se transformem em um conflito mais amplo e perigoso?",
+      "src": "https://www.dw.com/pt-br/protestos-pró-hezbollah-elevam-tensão-no-líbano/a-80185827?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "EUA acusam rede ligada à Megaspeed de desviar chips da Nvidia à China",
-      "s": "Processo criminal acusa executivo chinês de ocultar destino de servidores com chips avançados da Nvidia destinados ao mercado chinês, mas não cita Alice Huang, suposta espiã com quem CEO da empresa americana teve caso.",
-      "src": "https://www.dw.com/pt-br/eua-acusam-rede-ligada-à-megaspeed-de-desviar-chips-da-nvidia-à-china/a-80173795?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Atentado contra helicóptero de presidente da Colômbia mata uma pessoa",
+      "s": "Abelardo de la Espriella afirmou que ataque com drone no departamento de Nariño tinha ele como alvo. \"Não me intimidam\", disse em recado a \"narcoterroristas\".",
+      "src": "https://www.dw.com/pt-br/atentado-contra-helicóptero-de-presidente-da-colômbia-mata-uma-pessoa/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Qual é o impacto da chegada da AfD ao poder no Leste da Alemanha?",
-      "s": "Primeiro governo estadual da AfD deve transformar Saxônia-Anhalt em \"laboratório político\" da ultradireita, além de afetar cooperação entre os estados da Alemanha e o futuro do governo do chanceler Friedrich Merz.",
-      "src": "https://www.dw.com/pt-br/qual-é-o-impacto-da-chegada-da-afd-ao-poder-no-leste-da-alemanha/a-80170109?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Volkswagen acelera cortes de vagas com bônus de até 50 mil euros",
+      "s": "Programa de demissão voluntária da montadora na Alemanha visa eliminar 7.500 postos de trabalho até meados de 2027. Medidas de redução de custos incluem ampliação de programas de aposentadoria parcial.",
+      "src": "https://www.dw.com/pt-br/volkswagen-acelera-cortes-de-vagas-com-bônus-de-até-50-mil-euros/a-80185384?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Política BR",
-      "t": "'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição'",
-      "s": "Autor de 'Do amor e seu avesso: Uma apologia da traição', Lucas Bulamah propõe um lugar de destaque para a infidelidade não só na psicanálise, mas na construção dos nosso relacionamentos: 'Nosso destino enquanto seres hu",
-      "src": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
+      "t": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
+      "s": "Após pesquisar carbono liberado pela floresta diante das queimadas, cientista climática Luciana Gatti afirma que a Amazônia já perdeu parte de sua capacidade de frear eventos climáticos extremos",
+      "src": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário",
-      "s": "Parecer de Mendonça Filho prevê responsabilização criminal para jovens de 16 e 17 anos por todos os crimes, unidades separadas das destinadas a adultos e novas fontes de financiamento para o sistema prisional",
-      "src": "https://www.bbc.com/portuguese/articles/c6lyem41m13mo?at_medium=RSS&at_campaign=rss",
+      "t": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
+      "s": "Com a população idosa prestes a superar a de crianças e adolescentes, especialistas dizem que o país perdeu parte do bônus demográfico, mas ainda pode transformar produtividade, tecnologia e a economia da longevidade em ",
+      "src": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Os indígenas exibidos em 'zoológicos humanos' na Europa cujos restos foram devolvidos à América do Sul 134 anos depois",
-      "s": "Eles foram levados para a Europa para serem exibidos como membros de etnias exóticas. Muitos morreram pouco depois da chegada, devido às duras condições da viagem e às dificuldades de adaptação.",
-      "src": "https://www.bbc.com/portuguese/articles/ckq6ep451e0mo?at_medium=RSS&at_campaign=rss",
+      "t": "'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia",
+      "s": "Nos últimos cinco anos, desde que o presidente russo, Vladimir Putin, deu início à invasão da Ucrânia, a jornalista da BBC Daria Taradai mora e trabalha em Lviv e na capital ucraniana, Kiev. Mas, no início de dezembro, e",
+      "src": "https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas",
-      "s": "Rogério Marinho pede prazo de ao menos 48 horas para análise das medidas e defende contribuição equilibrada dos três Poderes para o ajuste das contas públicas The post Oposição diz que vai propor mudanças no pacote fisca",
-      "src": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/",
+      "t": "Caminhões de mineração testam sistema que fornece energia elétrica em movimento",
+      "s": "Tecnologia da Caterpillar, instalada em Carajás (PA), fornece energia da rede a caminhões fora de estrada durante a subida e será avaliada pela Vale por até 12 meses The post Caminhões de mineração testam sistema que for",
+      "src": "https://www.infomoney.com.br/mercados/caminhoes-de-mineracao-testam-sistema-que-fornece-energia-eletrica-em-movimento/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153",
-      "s": "Proposta poderá ser votada diretamente no plenário, o que deve acontecer nesta quarta-feira, 9 The post Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153 appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
+      "t": "Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão",
+      "s": "Um turista residente no Brasil pagará R$ 64 por sete dias de hospedagem The post Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/brasil/taxa-de-turismo-no-rio-camara-aprova-proposta-em-primeira-discussao/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "“Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney",
-      "s": "Rodrigo Sgavioli, da XP, e Marina Valentini, estrategista de mercados globais da J.P. Morgan Asset Management, discutem alocação em um mundo de juros altos The post “Dividendos serão os vencedores”: os destaques da 2ª no",
-      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
+      "t": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+      "s": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o ca",
+      "src": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "“Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney",
-      "s": "Rodrigo Sgavioli, da XP, e Marina Valentini, estrategista de mercados globais da J.P. Morgan Asset Management, discutem alocação em um mundo de juros altos The post “Dividendos serão os vencedores”: os destaques da 2ª no",
-      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
+      "t": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+      "s": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o ca",
+      "src": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
-      "s": "Para estrategista da gestora, 2027 será o ano da monetização da inteligência artificial; XP mantém renda fixa como protagonista e corta multimercados The post Tombo barateou ações de IA e monetização “será história de 20",
-      "src": "https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/",
+      "t": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
+      "s": "O CIO da XP destacou o momento de juros altos e a importância de ter ao menos 15% no exterior; Monte Bravo reforçou a importância de construir posição em IPCA+ The post Renda fixa carro-chefe e 15% em dólar: os destaques",
+      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "STF ainda precisa definir regras da 5×2 a uma semana do início da transição",
-      "s": "Seis ações questionam implementação da nova jornada; Dino deve liberar nesta semana os processos para julgamento no plenário",
-      "src": "https://www.cnnbrasil.com.br/politica/stf-ainda-precisa-definir-regras-da-5x2-a-uma-semana-do-inicio-da-transicao/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
+      "s": "Firjan diz que a indústria acumula perda de 4,5% desde maio e o crédito às empresas segue caro; FIEMG fala da urgência de maior coordenação entre as políticas fiscal e monetária The post Entidades criticam manutenção dos",
+      "src": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar cai e fecha a R$ 5,68, de olho nas decisões de juros no Brasil e nos EUA; Ibovespa sobe",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/09/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Empregos",
       "t": "De agricultores a especialistas em IA: veja as profissões que devem ganhar e perder espaço até 2032",
       "s": "Como funciona o trabalho de vender imagens de tarefas domésticas para IA Mercados de trabalho em todo o mundo devem passar por transformações profundas nos próximos cinco anos, com milhões de empregos sendo criados e eli",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/08/de-agricultores-a-especialistas-em-ia-veja-as-profissoes-que-devem-ganhar-e-perder-espaco-ate-2032.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
-      "s": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece r",
-      "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
-      "s": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos si",
-      "src": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
