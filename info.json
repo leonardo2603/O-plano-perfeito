@@ -1,90 +1,97 @@
 {
-  "updated_at": "2026-12-10T08:27:30.360390-03:00",
-  "updated_label": "10 de dezembro de 2026, 08:27 (Brasília)",
+  "updated_at": "2026-12-11T00:41:49.549995-03:00",
+  "updated_label": "11 de dezembro de 2026, 00:41 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Presidente denuncia atentado a drone em meio à violência na Colômbia",
-      "s": "Abelardo de la Espriella afirmou que ataque com drone no departamento de Nariño o tinha como alvo. \"Não me intimidam\", disse em recado a \"narcoterroristas\".",
-      "src": "https://www.dw.com/pt-br/presidente-denuncia-atentado-a-drone-em-meio-à-violência-na-colômbia/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Eisenkot toma posse em Israel e encerra era Netanyahu",
+      "s": "Frágil coalizão ascende com apoio de parlamentares árabes e judeus ultraortodoxos. Ex-general afirma que pretende \"restaurar a posição internacional\" do país entre democracias e europeus.",
+      "src": "https://www.dw.com/pt-br/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu/a-80195511?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Poeira invisível pode complicar colonização de Marte",
-      "s": "Pesquisa identificou partículas tão pequenas que podem alcançar a corrente sanguínea, tornando a poeira marciana um desafio para a exploração do planeta vermelho.",
-      "src": "https://www.dw.com/pt-br/poeira-invisível-pode-complicar-colonização-de-marte/a-80188441?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "A guerra ao narcotráfico no México, 20 anos depois",
+      "s": "Iniciada após uma onda de violência em 2006, ofensiva envolveu a militarização da segurança, mudanças na atuação dos cartéis e uma cooperação cada vez mais estreita com os EUA.",
+      "src": "https://www.dw.com/pt-br/a-guerra-ao-narcotráfico-no-méxico-20-anos-depois/a-80190875?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Alemanha torna todos os adultos doadores de órgãos",
-      "s": "Para diminuir fila de transplantes, Parlamento alemão adota modelo de consentimento presumido para a doação de órgãos. Mais de 8 mil pessoas esperam por um transplante na Alemanha.",
-      "src": "https://www.dw.com/pt-br/alemanha-torna-todos-os-adultos-doadores-de-órgãos/a-80188741?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "AfD começa a agir para enfraquecer mídia pública no leste da Alemanha",
+      "s": "Novo governo da Saxônia-Anhalt quer cancelar contrato com emissora de radiodifusão. Partido também tem planos para exigir que artistas se comprometam a \"não desprezar a Alemanha e sua cultura\" em troca de financiamento",
+      "src": "https://www.dw.com/pt-br/afd-começa-a-agir-para-enfraquecer-mídia-pública-no-leste-da-alemanha/a-80195225?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Política BR",
-      "t": "A previsão que mostra 2027 como o ano 'mais quente' a ser registrado na história do planeta, segundo meteorologistas",
-      "s": "O aquecimento do El Niño e as alterações climáticas provocadas pela ação humana poderão elevar as temperaturas globais a níveis inéditos.",
-      "src": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo?at_medium=RSS&at_campaign=rss",
+      "t": "Como Israel pode mudar com novo primeiro-ministro",
+      "s": "Ex-chefe militar lidera a coalizão mais diversa da história de Israel, construída com o objetivo de tirar Benjamin Netanyahu do poder. Mas a união que levou à vitória de Gadi Eisenkot deverá ser o próprio desafio do novo",
+      "src": "https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-      "s": "A AfD expôs seus planos em um extenso manifesto, bem como em um plano de ação de 100 dias para o governo.",
-      "src": "https://www.bbc.com/portuguese/articles/cq4gnye02344o?at_medium=RSS&at_campaign=rss",
+      "t": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que muda para você",
+      "s": "Plataformas de vídeo pagarão taxa para bancar a produção de filmes e séries independentes no Brasil, mas artistas dizem que alíquota é baixa.",
+      "src": "https://www.bbc.com/portuguese/articles/c6e3d7nj09xvo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
-      "s": "Após pesquisar carbono liberado pela floresta diante das queimadas, cientista climática Luciana Gatti afirma que a Amazônia já perdeu parte de sua capacidade de frear eventos climáticos extremos.",
-      "src": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
+      "t": "Matemáticos em choque: IA vai levá-los à extinção?",
+      "s": "Anúncios de que a inteligência artificial teriam solucionado dois dos problemas mais famosos desataram uma crise existencial entre profissionais deste campo.",
+      "src": "https://www.bbc.com/portuguese/articles/cq5y1lz8805ro?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF",
-      "s": "O arquivamento atende pedido da Procuradoria-Geral da República (PGR), sob o argumento que o Ministério Público Federal já avaliou os fatos no âmbito da ação penal da trama golpista The post Fachin arquiva investigação c",
-      "src": "https://www.infomoney.com.br/politica/fachin-arquiva-investigacao-contra-bolsonaro-por-vazamento-de-inquerito-da-pf/",
+      "t": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula",
+      "s": "Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
-      "s": "Confira os principais destaques do noticiário corporativo desta quinta-feira The post Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
+      "t": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
+      "s": "Texto previa economia de ao menos R$ 78.4 bilhões por ano, mas foi enxugado na relatoria do Senado The post Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027 appeared first on InfoMoney",
+      "src": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro",
-      "s": "Produção foi afetada pela parada para manutenção de parceiros na Bahia The post PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/petroreconcavo-recv3-tem-queda-de-47-na-producao-de-novembro/",
+      "t": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
+      "s": "Para tributaristas do Mattos Filho, depois das mudanças, novo modelo de arrecadação dará maior segurança jurídica para os investimentos no longo prazo The post Reforma exigirá revisão completa para garantir competitivida",
+      "src": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF",
-      "s": "O arquivamento atende pedido da Procuradoria-Geral da República (PGR), sob o argumento que o Ministério Público Federal já avaliou os fatos no âmbito da ação penal da trama golpista The post Fachin arquiva investigação c",
-      "src": "https://www.infomoney.com.br/politica/fachin-arquiva-investigacao-contra-bolsonaro-por-vazamento-de-inquerito-da-pf/",
+      "t": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
+      "s": "Para tributaristas do Mattos Filho, depois das mudanças, novo modelo de arrecadação dará maior segurança jurídica para os investimentos no longo prazo The post Reforma exigirá revisão completa para garantir competitivida",
+      "src": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
-      "s": "Confira os principais destaques do noticiário corporativo desta quinta-feira The post Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
+      "t": "Reforma tira pedágio para negócios e turbina previdência: o 4º dia de Onde Investir",
+      "s": "Profissionais do Mattos Filho, XP Private Bank e Bichara Advogados explicaram as principais consequências da reforma tributária e das mudanças em impostos sobre investimentos para o planejamento da alta renda The post Re",
+      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
-      "s": "Índices futuros dos EUA recuam com perspectivas de altas dos juros The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Câmara aprova texto do ajuste fiscal que taxa big techs; texto vai à sanção",
+      "s": "Proposta mantém a criação de uma contribuição sobre os serviços prestados pelas big techs, o aumento da tributação dos bancos, a cobrança de Imposto de Renda sobre investimentos atualmente isentos e mudanças na arrecadaç",
+      "src": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
+      "sl": "Fonte: CNN Brasil"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar sobe e fecha a R$ 5,78 com temor de desidratação do pacote fiscal; Ibovespa cai",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Empregos",
