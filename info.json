@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T00:41:49.549995-03:00",
-  "updated_label": "11 de dezembro de 2026, 00:41 (Brasília)",
+  "updated_at": "2026-12-11T04:53:44.146965-03:00",
+  "updated_label": "11 de dezembro de 2026, 04:53 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
@@ -46,6 +46,13 @@
     },
     {
       "c": "Finanças",
+      "t": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
+      "s": "Congresso aprova cobrança de 5% de IR de pessoas físicas em novas emissões a partir de 2027, e texto vai à sanção; títulos emitidos até dezembro, LCDs e debêntures incentivadas ficam de fora The post Fim dos isentos? Com",
+      "src": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Finanças",
       "t": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula",
       "s": "Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .",
       "src": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
@@ -56,13 +63,6 @@
       "t": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
       "s": "Texto previa economia de ao menos R$ 78.4 bilhões por ano, mas foi enxugado na relatoria do Senado The post Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027 appeared first on InfoMoney",
       "src": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
-      "c": "Finanças",
-      "t": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
-      "s": "Para tributaristas do Mattos Filho, depois das mudanças, novo modelo de arrecadação dará maior segurança jurídica para os investimentos no longo prazo The post Reforma exigirá revisão completa para garantir competitivida",
-      "src": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
       "sl": "Fonte: InfoMoney"
     },
     {
@@ -81,9 +81,9 @@
     },
     {
       "c": "Investimentos",
-      "t": "Câmara aprova texto do ajuste fiscal que taxa big techs; texto vai à sanção",
-      "s": "Proposta mantém a criação de uma contribuição sobre os serviços prestados pelas big techs, o aumento da tributação dos bancos, a cobrança de Imposto de Renda sobre investimentos atualmente isentos e mudanças na arrecadaç",
-      "src": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
+      "t": "O Grande Debate: Governo acerta estratégia para aprovar ajuste?",
+      "s": "Projeto prevê aumento de impostos para bancos, tributação de investimentos isentos e contribuição sobre big techs; texto volta à Câmara",
+      "src": "https://www.cnnbrasil.com.br/politica/o-grande-debate-governo-acerta-estrategia-para-aprovar-ajuste/",
       "sl": "Fonte: CNN Brasil"
     },
     {
