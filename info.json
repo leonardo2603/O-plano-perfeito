@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-12T00:33:13.132413-03:00",
-  "updated_label": "12 de dezembro de 2026, 00:33 (Brasília)",
+  "updated_at": "2026-12-12T09:25:31.034171-03:00",
+  "updated_label": "12 de dezembro de 2026, 09:25 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Explosões em fábrica de explosivos deixam 700 feridos na Sérvia",
+      "s": "Série de detonações perto de Belgrado deixa vários mortos, incluindo um bombeiro, destrói casas e leva à retirada de moradores. Entre os feridos estão 60 menores de idade.",
+      "src": "https://www.dw.com/pt-br/explosões-em-fábrica-de-explosivos-deixam-700-feridos-na-sérvia/a-80207494?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Líder separatista da Catalunha volta à Espanha após nove anos",
+      "s": "Carles Puigdemont retorna a Barcelona após ser beneficiado por lei de anistia. Ex-presidente regional, que fugiu para a Bélgica após tentativa de independência em 2017, promete continuar defendendo a causa separatista.",
+      "src": "https://www.dw.com/pt-br/líder-separatista-da-catalunha-volta-à-espanha-após-nove-anos/a-80207787?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Como a entrada da China na OMC mudou o comércio global",
@@ -10,18 +24,18 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Merz tem embate com governador da AfD durante 1ª reunião em Berlim",
-      "s": "Principal ponto de atrito entre chanceler federal e recém-empossado governador da AfD envolveu ajuda alemã à Ucrânia, criticada pela ultradireita pró-Rússia.",
-      "src": "https://www.dw.com/pt-br/merz-tem-embate-com-governador-da-afd-durante-1ª-reunião-em-berlim/a-80205357?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "Quanto anos é preciso trabalhar para comprar uma casa no Brasil e em outros países? Compare na calculadora da BBC",
+      "s": "O custo da moradia pesa cada vez mais no orçamento das famílias; veja o que explica a crise e compare, em calculadora interativa, quanto é preciso trabalhar para comprar uma casa.",
+      "src": "https://www.bbc.com/portuguese/articles/cwdd15pl5np0o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Mineração urbana: a riqueza do lixo que o Brasil deixa escapar",
-      "s": "Apesar do avanço da reciclagem de eletroeletrônicos, país recupera apenas 3% dos resíduos. Falta de fiscalização, infraestrutura e tecnologia limita o aproveitamento de metais valiosos.",
-      "src": "https://www.dw.com/pt-br/mineração-urbana-a-riqueza-do-lixo-que-o-brasil-deixa-escapar/a-80197575?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "Explosão de grandes proporções em fábrica deixa mortos e mais de mil feridos na Sérvia",
+      "s": "Várias pessoas morreram e mais de 700 ficaram feridas após uma explosão em uma fábrica de explosivos perto de Belgrado, informa o ministro do Interior da Sérvia.",
+      "src": "https://www.bbc.com/portuguese/articles/c94gn6z4gpk2o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -31,59 +45,45 @@
       "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Política BR",
-      "t": "Ministra da Cultuta responde às críticas de artistas: 'Sou aberta ao diálogo, não ao desrespeito'",
-      "s": "Margareth Menezes foi alvo recentemente de duas cartas abertas criticando sua gestão.",
-      "src": "https://www.bbc.com/portuguese/watch/cvze7k39r9wwo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Congresso barra mais imposto para produtores rurais ricos e veta cortes em emendas parlamentares: como fica pacote fiscal de Lula",
-      "s": "Pacote aprovado no Congresso também autorizou volta do financiamento de campanhas eleitorias por empresas para compensar corte em verbas públicas",
-      "src": "https://www.bbc.com/portuguese/articles/ckqx51xllq2po?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
       "c": "Finanças",
-      "t": "Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney",
-      "s": "Raduan, da Genoa, vê Bolsa e câmbio sob pressão e mantém aposta em juros; Patria e XP avaliam o efeito da nova taxação nos fundos imobiliários The post Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde In",
-      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
+      "t": "Fogo e estiagem derrubam a safra de guaraná — e mobilizam a Ambev",
+      "s": "Em situação de emergência por causa da estiagem desde setembro, Maués deve registrar uma redução de até 40% da safra The post Fogo e estiagem derrubam a safra de guaraná — e mobilizam a Ambev appeared first on InfoMoney ",
+      "src": "https://www.infomoney.com.br/business/fogo-e-estiagem-derrubam-a-safra-de-guarana-e-mobilizam-a-ambev/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Escala 5×2: PGR pede que STF adie primeira etapa da redução da jornada",
-      "s": "Etapa estava marcada para o dia 16 de dezembro; PGR não propôs uma nova data The post Escala 5×2: PGR pede que STF adie primeira etapa da redução da jornada appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada/",
+      "t": "De Fernando de Noronha a Barcelona: saiba quanto outras cidades cobram de turistas",
+      "s": "Rio de Janeiro se tornou a primeira capital brasileira com cobrança de taxa de turismo sustentável The post De Fernando de Noronha a Barcelona: saiba quanto outras cidades cobram de turistas appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/consumo/de-fernando-de-noronha-a-barcelona-saiba-quanto-outras-cidades-cobram-de-turistas/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Conselho da Kepler Weber se posiciona contra oferta de fundo do Mubadala",
-      "s": "O fundo elevou de R$ 7,50 para R$ 8 por ação o valor oferecido para ampliar sua participação na empresa. A oferta pode movimentar até R$ 490,2 milhões The post Conselho da Kepler Weber se posiciona contra oferta de fundo",
-      "src": "https://www.infomoney.com.br/mercados/conselho-da-kepler-weber-se-posiciona-contra-oferta-de-fundo-do-mubadala/",
+      "t": "Modi visita Canadá e prevê conclusão de acordo comercial após crise diplomática",
+      "s": "Modi chegou ao Canadá na sexta-feira, 11, e deve se reunir com Carney neste sábado, 12; os dois devem anunciar a conclusão das negociações de acordo comercial The post Modi visita Canadá e prevê conclusão de acordo comer",
+      "src": "https://www.infomoney.com.br/mundo/modi-visita-canada-e-preve-conclusao-de-acordo-comercial-apos-crise-diplomatica/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney",
-      "s": "Raduan, da Genoa, vê Bolsa e câmbio sob pressão e mantém aposta em juros; Patria e XP avaliam o efeito da nova taxação nos fundos imobiliários The post Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde In",
-      "src": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
+      "t": "5 lições de Howard Marks, cofundador da Oaktree, para investir em 2027",
+      "s": "Da psicologia dos investidores às oportunidades no mercado de crédito, megainvestidor americano aborda ensinamentos que podem ajudar na construção de uma carteira de investimentos para o próximo ano The post 5 lições de ",
+      "src": "https://www.infomoney.com.br/onde-investir/howard-marks-5-licoes-investir-2027/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Conselho da Kepler Weber se posiciona contra oferta de fundo do Mubadala",
-      "s": "O fundo elevou de R$ 7,50 para R$ 8 por ação o valor oferecido para ampliar sua participação na empresa. A oferta pode movimentar até R$ 490,2 milhões The post Conselho da Kepler Weber se posiciona contra oferta de fundo",
-      "src": "https://www.infomoney.com.br/mercados/conselho-da-kepler-weber-se-posiciona-contra-oferta-de-fundo-do-mubadala/",
+      "t": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
+      "s": "Renda fixa lidera foco com juros altos até 2028, enquanto o avanço da IA acelera a corrida pela criptografia pós-quântica The post Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana appeared first on In",
+      "src": "https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Fed ainda precisa elevar juros mais duas ou três vezes, diz Lisa Cook",
-      "s": "Diretora do banco central dos EUA afirmou que a inflação está acima da meta de 2% há mais de cinco anos e defendeu novas altas para conter os preços The post Fed ainda precisa elevar juros mais duas ou três vezes, diz Li",
-      "src": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/",
+      "t": "Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros",
+      "s": "O cenário conômico brasileiro deve atravessar um período desafiador em 2027, segundo André Raduan, gestor da Genoa Capital The post Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros appeared first on In",
+      "src": "https://www.infomoney.com.br/onde-investir/genoa-ve-bolsa-e-dolar-sob-pressao-em-2027-e-mantem-aposta-em-juros/",
       "sl": "Fonte: InfoMoney"
     },
     {
