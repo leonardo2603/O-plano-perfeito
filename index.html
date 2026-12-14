@@ -573,6 +573,13 @@ a{color:var(--green);font-weight:700}
       }
       .cmp-cover-piece svg { width: 64px; height: 64px; display: block; }
       .cmp-cover-piece img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      /* Sem foto escolhida no jogo, a capa mostra a inicial do usuário,
+         no mesmo roxo do avatar dentro do jogo. */
+      .cmp-cover-piece.cmp-cover-initial {
+        background: #7c5cff; color: #ffffff;
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 2.2rem; font-weight: 800; line-height: 1;
+      }
 </style>
 </head>
 <body class="on-inicio">
@@ -1042,7 +1049,7 @@ a{color:var(--green);font-weight:700}
 <p class="muted" id="bibliotecaIntro">É aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.</p>
 <div class="games-grid" id="gamesGrid">
 <article class="game-card">
-<div class="game-cover cmp-cover" aria-hidden="true"><div class="cmp-cover-grid"><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#95d5a2"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i></div><span class="cmp-cover-piece" id="cmpCardPiece"></span></div>
+<div class="game-cover cmp-cover" aria-hidden="true"><div class="cmp-cover-grid"><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#95d5a2"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i></div><span class="cmp-cover-piece cmp-cover-initial" id="cmpCardPiece">?</span></div>
 <div class="game-body">
 <h3>Cadê Minha Foto?</h3>
 <p>Coloque uma peça em cada linha, coluna e cor, sem encostar em outra — nem na diagonal. Escolha uma foto da sua galeria para ser a peça, ou jogue com o gato.</p>
@@ -1166,7 +1173,7 @@ a{color:var(--green);font-weight:700}
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.10.0</b></div>
+<div><span class="muted small">Versão do app</span><b>1.10.1</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -2912,7 +2919,18 @@ registerServiceWorker();
         /* ---------- Biblioteca de Jogos: abrir e voltar ---------- */
         function atualizarCartao() {
           var peca = $("cmpCardPiece");
-          if (peca) peca.innerHTML = pecaHTML();
+          /* Capa do cartão na Biblioteca: a foto escolhida no jogo ou,
+             enquanto não houver foto, a inicial do nome do usuário.
+             O gato continua sendo só a peça padrão dentro do jogo. */
+          if (peca) {
+            if (foto) {
+              peca.classList.remove("cmp-cover-initial");
+              peca.innerHTML = '<img src="' + foto + '" alt="" draggable="false" />';
+            } else {
+              peca.classList.add("cmp-cover-initial");
+              peca.textContent = inicialDoNome();
+            }
+          }
           var feitas = progresso.concluidas.length;
           var prog = $("cmpCardProgress");
           if (prog) {
