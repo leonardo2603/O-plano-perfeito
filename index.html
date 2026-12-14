@@ -38,7 +38,7 @@
 <script>(function(){try{if(/\.(workers\.dev|pages\.dev)$/.test(location.hostname)){var m=document.querySelector('link[rel="manifest"]');if(m)m.href='manifest.json';var a=document.querySelector('link[rel="apple-touch-icon"]');if(a)a.href='icon-192.png';var f=document.querySelector('link[rel="icon"]');if(f)f.href='icon-192.png';}}catch(e){}})();</script>
 <title>O plano perfeito</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Public+Sans:wght@400;600;700;800&family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.getItem('opp_theme_pref');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
 <style>
 :root{--bg:#f4f6f3;--card:#ffffff;--ink:#14201a;--muted:#5a6b60;--line:#dbe3dc;--green:#0f6b4a;--green2:#0a4d34;--amber:#d97706;--amberbg:#fef3c7;--red:#b42318;--blue:#175cd3;--chip:#e8efe9;--shadow:0 10px 30px rgba(20,32,26,.08)}
@@ -105,6 +105,28 @@ label{display:block;font-weight:700;font-size:.9rem;margin:10px 0 4px}input,sele
 .subtabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
 .subtab{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800;min-height:44px;font-size:.92rem;cursor:pointer}
 .subtab.on{background:var(--green);border-color:var(--green);color:#fff}
+.bene-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.bene{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:16px 14px}
+.bene h3{margin:0 0 6px}
+.bene p{margin:0;color:var(--muted);font-size:.92rem}
+.bene.wide{grid-column:1/-1}
+.neuro-list{margin:10px 0 0;padding-left:20px}
+.neuro-list li{margin:10px 0}
+@media(max-width:640px){.bene-grid{grid-template-columns:1fr}}
+.games-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 4px}
+.games-grid:empty{display:none}
+.game-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.game-cover{aspect-ratio:16/9;background:var(--chip);display:grid;place-items:center;color:var(--green)}
+.game-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.game-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.game-body h3{margin:0}
+.game-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.games-empty{border:1.5px dashed var(--line);background:var(--chip);border-radius:8px;padding:36px 22px;margin:16px 0 4px;text-align:center}
+.games-empty-icon{display:inline-grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--green)}
+.games-empty h3{font-family:"Fraunces",serif;font-size:1.4rem;line-height:1.15;margin:16px 0 6px}
+.games-empty p{color:var(--muted);max-width:540px;margin:0 auto 18px}
+@media(max-width:900px){.games-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.games-grid{grid-template-columns:1fr}.games-empty{padding:28px 16px}}
 table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left}th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .tablewrap{overflow-x:auto}
 .bar-row{display:grid;grid-template-columns:110px 1fr 90px;gap:10px;align-items:center;margin:8px 0}.bar{height:14px;background:var(--chip);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}
@@ -210,6 +232,347 @@ a{color:var(--green);font-weight:700}
 @media(prefers-color-scheme:dark){.pill.rec{background:#14532d;color:#bbf7d0;border-color:#166534}}
 :root[data-theme="dark"] .pill.rec{background:#14532d;color:#bbf7d0;border-color:#166534}
 @media(max-width:760px){.grid,.grid3{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.kpi{grid-template-columns:1fr}.bar-row{grid-template-columns:90px 1fr 70px}.primicia-day b{min-width:96px}.theme-options{grid-template-columns:1fr 1fr 1fr}.profile-head{flex-direction:column;align-items:flex-start}.rule-row{grid-template-columns:104px 1fr}.rule-remove{grid-column:1/-1;justify-self:start}}
+
+
+/* Estudo — planos de estudo (Desempenho) */
+.study-days,.study-methods{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.study-chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:800;min-height:44px;font-size:.92rem}
+.study-chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.study-plan{border:1px solid var(--line);border-radius:8px;padding:16px;margin:12px 0;background:var(--card)}
+.study-plan h3{font-size:1.2rem;margin:0 0 4px}
+.study-plan .progress{margin:10px 0 6px}
+.study-meta{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.study-week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:12px 0}
+.study-day{border:1px solid var(--line);border-radius:8px;padding:12px 8px;text-align:center;background:var(--chip);min-height:92px;display:flex;flex-direction:column;gap:3px;justify-content:center}
+.study-day b{font-size:.92rem}
+.study-day span{font-size:.82rem;color:var(--muted);line-height:1.35}
+.study-day.on{background:var(--green);border-color:var(--green);color:#fff}
+.study-day.on span{color:#d7eadf}
+.study-day.today{outline:3px solid var(--amber);outline-offset:1px}
+.study-topic{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:13px 14px;margin:8px 0;cursor:pointer;font-weight:700}
+.study-topic input[type="checkbox"]{width:24px;height:24px;min-height:24px;flex:0 0 auto;margin-top:1px;accent-color:var(--green);cursor:pointer}
+.study-topic.done span{color:var(--muted);text-decoration:line-through}
+.study-summary{background:var(--chip);border:1px solid var(--green);border-radius:8px;padding:16px;margin:14px 0}
+.study-summary p{margin:6px 0}
+.study-confirm{border:1px solid var(--red);border-radius:8px;padding:14px;margin:12px 0;background:var(--card)}
+.study-history{margin:8px 0 0;padding-left:20px}
+.study-history li{margin:5px 0}
+@media(max-width:760px){.study-week{grid-template-columns:repeat(2,1fr)}.study-day{min-height:76px}}
+
+/* Cadê Minha Foto? — jogo incorporado na Biblioteca de Jogos (aba Jogos) */
+      /* ============================================================
+         Cadê Minha Foto? — módulo autossuficiente.
+         Tudo (HTML, CSS e JS) vive dentro de #meowdoku-app com
+         classes prefixadas "mk-", para poder ser embutido depois
+         em outro app sem colidir com os estilos dele.
+         ============================================================ */
+      #meowdoku-app {
+        --mk-bg: #e8e4fb;
+        --mk-card: #ffffff;
+        --mk-ink: #2b2350;
+        --mk-ink-soft: #6b639b;
+        --mk-line: #d9d2f5;
+        --mk-accent: #7c5cff;
+        --mk-accent-ink: #ffffff;
+        --mk-accent-soft: #efeaff;
+        --mk-good: #1d9e6c;
+        --mk-bad: #e23b3b;
+        --mk-board-edge: #2b2350;
+        font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--mk-ink);
+        background: var(--mk-bg);
+        border-radius: 16px;
+        padding: 18px 12px 24px;
+        margin-top: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) #meowdoku-app {
+          --mk-bg: #17132b;
+          --mk-card: #241d45;
+          --mk-ink: #f2efff;
+          --mk-ink-soft: #b3aade;
+          --mk-line: #3a3170;
+          --mk-accent: #9a7fff;
+          --mk-accent-ink: #1c1538;
+          --mk-accent-soft: #322763;
+          --mk-good: #3fce93;
+          --mk-bad: #ff6b6b;
+          --mk-board-edge: #0e0a20;
+        }
+      }
+      :root[data-theme="dark"] #meowdoku-app {
+          --mk-bg: #17132b;
+          --mk-card: #241d45;
+          --mk-ink: #f2efff;
+          --mk-ink-soft: #b3aade;
+          --mk-line: #3a3170;
+          --mk-accent: #9a7fff;
+          --mk-accent-ink: #1c1538;
+          --mk-accent-soft: #322763;
+          --mk-good: #3fce93;
+          --mk-bad: #ff6b6b;
+          --mk-board-edge: #0e0a20;
+        }
+      .mk-wrap { max-width: 560px; margin: 0 auto; }
+      .mk-hidden { display: none !important; }
+
+      /* ---------- Cabeçalho / progresso ---------- */
+      .mk-hero { text-align: center; margin: 6px 0 18px; }
+      .mk-avatar {
+        position: relative; width: 84px; height: 84px; margin: 0 auto 10px;
+        border-radius: 50%; border: 3px solid var(--mk-accent);
+        background: var(--mk-accent); color: var(--mk-accent-ink);
+        font-family: "Baloo 2", "Nunito", sans-serif; font-size: 2.4rem; font-weight: 800;
+        display: block; padding: 0; cursor: pointer;
+        -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+      }
+      .mk-avatar:active { transform: translateY(1px); }
+      .mk-avatar-conteudo {
+        width: 100%; height: 100%; border-radius: 50%; overflow: hidden;
+        display: grid; place-items: center; line-height: 1;
+      }
+      .mk-avatar-conteudo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .mk-avatar-editar {
+        position: absolute; right: -3px; bottom: -3px;
+        width: 28px; height: 28px; border-radius: 50%;
+        background: var(--mk-card); border: 2px solid var(--mk-line); color: var(--mk-ink);
+        display: grid; place-items: center; pointer-events: none;
+      }
+      .mk-avatar-editar svg { width: 14px; height: 14px; }
+      .mk-hero h1 {
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 2.1rem; line-height: 1.05; margin: 0; letter-spacing: .01em;
+      }
+      .mk-hero p { margin: 6px auto 0; color: var(--mk-ink-soft); font-weight: 700; max-width: 42ch; }
+      .mk-progress { margin: 16px auto 0; max-width: 420px; }
+      .mk-progress-label {
+        display: flex; justify-content: space-between;
+        font-size: .85rem; font-weight: 800; color: var(--mk-ink-soft); margin-bottom: 6px;
+      }
+      .mk-progress-bar {
+        height: 12px; border-radius: 999px; background: var(--mk-card);
+        border: 2px solid var(--mk-line); overflow: hidden;
+      }
+      .mk-progress-fill {
+        height: 100%; width: 0%; border-radius: 999px;
+        background: linear-gradient(90deg, #ffb347, #ff7a59);
+        transition: width .5s ease;
+      }
+
+      /* ---------- Cartões e botões ---------- */
+      .mk-card {
+        background: var(--mk-card); border: 2px solid var(--mk-line);
+        border-radius: 20px; padding: 16px; margin-bottom: 16px;
+      }
+      .mk-card h2 {
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 1.15rem; margin: 0 0 4px;
+      }
+      .mk-card .mk-sub { margin: 0 0 12px; color: var(--mk-ink-soft); font-weight: 700; font-size: .92rem; }
+      .mk-btn {
+        font-family: inherit; font-weight: 800; font-size: 1rem;
+        border-radius: 14px; border: 2px solid var(--mk-line);
+        background: var(--mk-card); color: var(--mk-ink);
+        padding: 11px 18px; min-height: 48px; cursor: pointer;
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+      }
+      .mk-btn:active { transform: translateY(1px); }
+      .mk-btn-primary {
+        background: var(--mk-accent); border-color: var(--mk-accent); color: var(--mk-accent-ink);
+        box-shadow: 0 4px 0 rgba(43, 35, 80, .25);
+      }
+      .mk-btn-block { width: 100%; }
+      .mk-btn:focus-visible, .mk-phase:focus-visible, .mk-cell:focus-visible, .mk-avatar:focus-visible {
+        outline: 3px solid var(--mk-accent); outline-offset: 2px;
+      }
+
+      /* ---------- Escolha da peça ---------- */
+      .mk-piece-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+      .mk-piece-preview {
+        width: 68px; height: 68px; border-radius: 18px; flex: 0 0 auto;
+        background: var(--mk-accent-soft); border: 2px dashed var(--mk-accent);
+        display: grid; place-items: center; overflow: hidden;
+      }
+      .mk-piece-preview svg { width: 54px; height: 54px; }
+      .mk-piece-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .mk-piece-actions { display: flex; flex-direction: column; gap: 8px; flex: 1 1 200px; }
+      .mk-piece-actions .mk-btn { width: 100%; }
+
+      /* ---------- Mapa de fases ---------- */
+      .mk-level { margin-bottom: 20px; }
+      .mk-level-head { display: flex; align-items: baseline; gap: 10px; margin: 0 2px 10px; }
+      .mk-level-head h2 {
+        font-family: "Baloo 2", "Nunito", sans-serif; font-size: 1.3rem; margin: 0;
+      }
+      .mk-level-head span { color: var(--mk-ink-soft); font-weight: 800; font-size: .88rem; }
+      .mk-level-dot { width: 14px; height: 14px; border-radius: 5px; flex: 0 0 auto; align-self: center; }
+      .mk-phases {
+        display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px;
+      }
+      .mk-phase {
+        position: relative; aspect-ratio: 1 / 1; min-height: 52px;
+        border-radius: 16px; border: 2px solid var(--mk-line);
+        background: var(--mk-card); color: var(--mk-ink);
+        font-family: "Baloo 2", "Nunito", sans-serif; font-size: 1.25rem; font-weight: 800;
+        cursor: pointer; display: grid; place-items: center;
+        -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+      }
+      .mk-phase:active { transform: translateY(1px); }
+      .mk-phase.mk-done { background: var(--mk-accent-soft); border-color: var(--mk-accent); }
+      .mk-phase.mk-current {
+        border-color: #ff7a59; box-shadow: 0 0 0 3px rgba(255, 122, 89, .35);
+      }
+      .mk-phase.mk-locked {
+        color: var(--mk-ink-soft); cursor: not-allowed; opacity: .55;
+        background: transparent;
+      }
+      .mk-phase .mk-badge {
+        position: absolute; top: -7px; right: -7px;
+        width: 22px; height: 22px; border-radius: 50%;
+        background: var(--mk-good); color: #fff;
+        display: grid; place-items: center;
+      }
+      .mk-phase .mk-badge svg { width: 13px; height: 13px; }
+      .mk-phase .mk-lock { width: 20px; height: 20px; opacity: .8; }
+
+      /* ---------- Regras ---------- */
+      .mk-rules { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+      .mk-rules li { display: flex; gap: 10px; align-items: flex-start; font-weight: 700; }
+      .mk-rules .mk-rule-ico {
+        flex: 0 0 auto; width: 26px; height: 26px; border-radius: 9px;
+        background: var(--mk-accent-soft); display: grid; place-items: center;
+        font-family: "Baloo 2", sans-serif; font-weight: 800; color: var(--mk-accent);
+        font-size: .9rem;
+      }
+
+      /* ---------- Tela do jogo ---------- */
+      .mk-game-top {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 10px; margin-bottom: 10px; flex-wrap: wrap;
+      }
+      .mk-game-title { text-align: center; flex: 1 1 auto; }
+      .mk-game-title h2 {
+        font-family: "Baloo 2", "Nunito", sans-serif; font-size: 1.5rem; margin: 0; line-height: 1.1;
+      }
+      .mk-game-title span { color: var(--mk-ink-soft); font-weight: 800; font-size: .88rem; }
+      .mk-btn-small { min-height: 44px; padding: 8px 14px; font-size: .92rem; border-radius: 12px; }
+      .mk-hud {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 10px; margin-bottom: 10px; flex-wrap: wrap;
+      }
+      .mk-lives { display: flex; gap: 4px; align-items: center; }
+      .mk-lives svg { width: 28px; height: 28px; }
+      .mk-lives .mk-heart-lost { opacity: .22; filter: grayscale(1); }
+      .mk-count { font-weight: 800; color: var(--mk-ink-soft); }
+      .mk-count strong { color: var(--mk-ink); }
+
+      .mk-board-frame {
+        background: var(--mk-card); border: 2px solid var(--mk-line);
+        border-radius: 22px; padding: 10px; margin-bottom: 12px;
+      }
+      .mk-board {
+        display: grid; width: 100%; aspect-ratio: 1 / 1;
+        border: 3px solid var(--mk-board-edge); border-radius: 12px; overflow: hidden;
+        touch-action: manipulation; user-select: none; -webkit-user-select: none;
+      }
+      .mk-cell {
+        position: relative; border: 0; padding: 0; margin: 0;
+        display: grid; place-items: center; cursor: pointer;
+        font-family: inherit; min-width: 0; min-height: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .mk-cell .mk-x {
+        width: 46%; height: 46%; color: rgba(43, 35, 80, .55);
+        pointer-events: none;
+      }
+      .mk-cell .mk-piece {
+        width: 86%; height: 86%; pointer-events: none;
+        display: grid; place-items: center;
+        animation: mk-pop .18s ease;
+      }
+      .mk-cell .mk-piece svg { width: 100%; height: 100%; display: block; }
+      .mk-cell .mk-piece img {
+        width: 100%; height: 100%; object-fit: cover; display: block;
+        border-radius: 50%; border: 2px solid rgba(255,255,255,.9);
+        box-shadow: 0 1px 4px rgba(43,35,80,.35);
+      }
+      .mk-cell.mk-conflict {
+        box-shadow: inset 0 0 0 100px rgba(226, 59, 59, .58), inset 0 0 0 3px #d92b2b;
+      }
+      .mk-cell.mk-conflict .mk-piece { animation: mk-shake .3s ease; }
+      @keyframes mk-pop { from { transform: scale(.4); } to { transform: scale(1); } }
+      @keyframes mk-shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-3px); }
+        75% { transform: translateX(3px); }
+      }
+      .mk-status {
+        min-height: 1.5em; text-align: center; font-weight: 800;
+        color: var(--mk-ink-soft); margin: 0 0 12px; padding: 0 6px;
+      }
+      .mk-status.mk-status-bad { color: var(--mk-bad); }
+      .mk-status.mk-status-good { color: var(--mk-good); }
+      .mk-game-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+      .mk-game-actions .mk-btn { flex: 1 1 140px; }
+
+      /* ---------- Modal ---------- */
+      .mk-overlay {
+        position: fixed; inset: 0; z-index: 50;
+        background: rgba(23, 18, 48, .62);
+        display: grid; place-items: center; padding: 18px;
+      }
+      .mk-modal {
+        position: relative; overflow: hidden;
+        background: var(--mk-card); color: var(--mk-ink);
+        border-radius: 24px; border: 2px solid var(--mk-line);
+        padding: 28px 22px 22px; max-width: 400px; width: 100%;
+        text-align: center; animation: mk-pop .22s ease;
+      }
+      .mk-modal .mk-modal-piece { width: 92px; height: 92px; margin: 0 auto 8px; display: grid; place-items: center; }
+      .mk-modal .mk-modal-piece svg { width: 92px; height: 92px; }
+      .mk-modal .mk-modal-piece img {
+        width: 92px; height: 92px; object-fit: cover; border-radius: 50%;
+        border: 3px solid var(--mk-accent);
+      }
+      .mk-modal h2 { font-family: "Baloo 2", "Nunito", sans-serif; font-size: 1.7rem; margin: 0 0 6px; }
+      .mk-modal p { margin: 0 0 18px; color: var(--mk-ink-soft); font-weight: 700; }
+      .mk-modal .mk-modal-actions { display: grid; gap: 10px; }
+      .mk-confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+      .mk-confetti i {
+        position: absolute; top: -12px; width: 9px; height: 14px; border-radius: 3px;
+        animation: mk-fall 1.6s ease-in forwards;
+      }
+      @keyframes mk-fall {
+        to { transform: translateY(460px) rotate(560deg); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .mk-cell .mk-piece, .mk-cell.mk-conflict .mk-piece, .mk-modal { animation: none; }
+        .mk-confetti { display: none; }
+        .mk-progress-fill { transition: none; }
+      }
+
+      /* Cartão do jogo na Biblioteca e vista do jogo aberto */
+      #cadeMinhaFotoView, #bibliotecaTitle { scroll-margin-top: 84px; }
+      .cmp-cover { position: relative; background: #e8e4fb; padding: 18px; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) .cmp-cover { background: #241d45; }
+      }
+      :root[data-theme="dark"] .cmp-cover { background: #241d45; }
+      .cmp-cover-grid {
+        display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+        width: min(150px, 62%); aspect-ratio: 1 / 1;
+      }
+      .cmp-cover-grid i { display: block; border-radius: 5px; }
+      .cmp-cover-piece {
+        position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+        width: 76px; height: 76px; border-radius: 50%; overflow: hidden;
+        background: #ffffff; border: 3px solid #7c5cff;
+        display: grid; place-items: center;
+        box-shadow: 0 4px 14px rgba(43, 35, 80, .28);
+      }
+      .cmp-cover-piece svg { width: 64px; height: 64px; display: block; }
+      .cmp-cover-piece img { width: 100%; height: 100%; object-fit: cover; display: block; }
 </style>
 </head>
 <body class="on-inicio">
@@ -247,6 +610,7 @@ a{color:var(--green);font-weight:700}
 <button class="tab" data-tab="info">Jornal</button>
 <button class="tab" data-tab="favoritos">Favoritos ★</button>
 <button class="tab" data-tab="arquivos">Arquivos</button>
+<button class="tab" data-tab="jogos">Jogos</button>
 <button class="tab" data-tab="sobre">Sobre</button>
 </nav>
 
@@ -479,7 +843,7 @@ a{color:var(--green);font-weight:700}
 
 <!-- DESEMPENHO -->
 <section class="panel" id="panel-desempenho">
-<div class="card"><h2 id="perfTitle">Desempenho — profissão, saúde e projetos</h2><p class="muted" id="perfIntro">Três frentes, do seu jeito: conte qual é a sua profissão para receber dicas de como melhorar nela, conte o físico que você quer atingir para receber treino, proteína, carboidratos e o cuidado completo com a sua saúde — e monte projetos novos para ganhar dinheiro, com ideias feitas para o seu perfil e acompanhamento dos seus projetos. Tudo fica salvo na sua conta.</p></div>
+<div class="card"><h2 id="perfTitle">Desempenho — profissão, saúde, projetos e estudo</h2><p class="muted" id="perfIntro">Quatro frentes, do seu jeito: conte qual é a sua profissão para receber dicas de como melhorar nela, conte o físico que você quer atingir para receber treino, proteína, carboidratos e o cuidado completo com a sua saúde, monte projetos novos para ganhar dinheiro, com ideias feitas para o seu perfil — e crie seus planos de estudo na sub-aba Estudo, nomeando o que você está estudando e acompanhando tópicos e sessões. Tudo fica salvo na sua conta.</p></div>
 <div class="card"><h2>Vida</h2><p><strong>Foco do dia:</strong> uma coisa importante por vez. Feche o dia escrevendo 3 linhas: o que avançou, o que travou e o próximo passo.</p><p class="muted">Sono regular, luz do dia de manhã e celular longe na última hora mudam mais o rendimento do que qualquer aplicativo.</p></div>
 
 <div class="card"><h2 id="careerTitle">Sua profissão — como melhorar nela</h2><p class="muted">Responda: o que você leva como profissão hoje? A partir das suas respostas, o app monta dicas feitas para a sua área, o seu objetivo e a sua maior dificuldade — e a dica do dia troca a cada dia, para você ir sempre atualizando o seu jeito de trabalhar e estudar.</p>
@@ -570,6 +934,42 @@ a{color:var(--green);font-weight:700}
 <div><label for="mpProjNext">Próxima etapa concreta</label><input id="mpProjNext" placeholder="Ex.: falar com 5 possíveis clientes esta semana, montar a primeira versão…"></div>
 <div style="margin-top:12px"><button class="btn" type="submit" id="mpProjSubmit">Adicionar projeto</button> <span class="small muted" id="mpProjMsg" role="status"></span></div></form>
 <div id="mpProjectList"></div><p class="muted small" id="mpProjectEmpty">Nenhum projeto ainda. Use as ideias sugeridas acima ou adicione o seu no formulário — ele aparece aqui e fica salvo na sua conta.</p></div>
+
+<div class="card" id="studyCard"><h2 id="studyTitle">Estudo — monte seus planos de estudo</h2><p class="muted" id="studyIntro">Dê nome ao que você está estudando — Inglês, um concurso, Programação, o que for — e monte um plano do seu jeito: objetivo, dias e horário da semana, tempo por sessão, método e os tópicos que você quer vencer. Você pode criar quantos planos quiser, um para cada estudo, e todos ficam salvos na sua conta, neste aparelho.</p>
+
+<div id="studyListWrap">
+<div class="kpi"><div><span class="muted small">Planos de estudo</span><b id="studyTotalPlans">0</b></div><div><span class="muted small">Horas de estudo por semana</span><b id="studyTotalHours">0 h</b></div><div><span class="muted small">Sessões já estudadas</span><b id="studyTotalSessions">0</b></div></div>
+<div class="row" style="margin-top:14px"><button class="btn" id="studyNewBtn" type="button">+ Novo plano de estudo</button><span class="small muted" id="studyMsg" role="status"></span></div>
+<div id="studyEmpty" class="games-empty" style="display:none">
+<h3 id="studyEmptyTitle">Nenhum plano de estudo ainda</h3>
+<p id="studyEmptyText">Comece nomeando o que você quer estudar e o app monta a sua grade da semana, os tópicos e o acompanhamento dia a dia.</p>
+<button class="btn" id="studyFirstBtn" type="button">Criar meu primeiro plano</button>
+</div>
+<div id="studyList"></div>
+</div>
+
+<form id="studyForm" style="display:none">
+<h3 id="studyFormTitle" style="margin-top:18px;font-size:1.25rem">Novo plano de estudo</h3>
+<div class="grid"><div><label for="stName">O que você está estudando? *</label><input required id="stName" placeholder="Ex.: Inglês, Concurso do Banco do Brasil, Programação, Violão…" autocomplete="off"></div>
+<div><label for="stGoal">Seu objetivo com esse estudo</label><input id="stGoal" placeholder="Ex.: conversar sem travar, ser aprovado, conseguir um emprego na área…" autocomplete="off"></div></div>
+<div class="grid"><div><label for="stLevel">Seu nível atual</label><select id="stLevel"><option value="iniciante">Iniciante — estou começando do zero</option><option value="intermediario">Intermediário — já sei o básico</option><option value="avancado">Avançado — quero aprofundar e revisar</option></select></div>
+<div><label for="stTarget">Data-meta (opcional)</label><input type="date" id="stTarget"></div></div>
+<label>Dias da semana de estudo</label>
+<div class="study-days" id="stDays" role="group" aria-label="Dias da semana de estudo"></div>
+<div class="grid"><div><label for="stMinutes">Tempo por sessão</label><select id="stMinutes"><option value="15">15 minutos</option><option value="25">25 minutos (um pomodoro)</option><option value="30" selected>30 minutos</option><option value="45">45 minutos</option><option value="60">1 hora</option><option value="90">1 hora e meia</option><option value="120">2 horas</option></select></div>
+<div><label for="stTime">Horário preferido</label><input type="time" id="stTime" value="19:00"></div></div>
+<label>Método / recursos que você vai usar</label>
+<div class="study-methods" id="stMethods" role="group" aria-label="Método e recursos de estudo"></div>
+<label for="stResources">Quais cursos, livros ou materiais? (opcional)</label><input id="stResources" placeholder="Ex.: curso X, livro Y, canal Z, apostila do cursinho…" autocomplete="off">
+<label for="stTopics">Tópicos / etapas que você quer estudar — um por linha</label>
+<textarea id="stTopics" rows="5" placeholder="Ex.:&#10;Verbo to be e pronomes&#10;Presente simples&#10;Vocabulário de viagem&#10;Conversação: apresentação pessoal"></textarea>
+<div class="row" style="margin-top:10px"><input id="stTopicAdd" placeholder="Adicionar um tópico de cada vez…" autocomplete="off" style="flex:1;min-width:200px"><button class="btn secondary" id="stTopicAddBtn" type="button">Adicionar tópico</button></div>
+<p class="small muted">Ao salvar, o app monta o seu plano: grade da semana, horas por semana, ritmo até a sua data-meta e a lista de tópicos para ir marcando conforme avança.</p>
+<div class="row" style="margin-top:12px"><button class="btn" type="submit" id="stSubmit">Salvar e montar meu plano</button><button class="btn secondary" id="stCancel" type="button">Cancelar</button><span class="small muted" id="stFormMsg" role="status"></span></div>
+</form>
+
+<div id="studyDetail" style="display:none"></div>
+</div>
 </section>
 
 <!-- PRIMÍCIA -->
@@ -606,17 +1006,167 @@ a{color:var(--green);font-weight:700}
 <p class="small muted" id="importMsg"></p></div>
 </section>
 
+<!-- JOGOS -->
+<section class="panel" id="panel-jogos">
+<div class="card"><h2 id="jogosTitle">Benefícios — por que jogar faz bem</h2>
+<p class="muted" id="jogosIntro">Jogo de lógica não é só passatempo: é um treino curto e prazeroso para a mente. Aqui você entende o que ele faz pela sua atenção, pela sua memória e pelo seu humor — incluindo o que a neurociência realmente diz sobre isso, sem exagero.</p>
+
+<h3 style="margin-top:20px">O que os jogos de lógica fazem por você</h3>
+<div class="bene-grid">
+<div class="bene"><h3>Atenção e foco</h3><p>Para vencer, você precisa sustentar a atenção numa regra só e ignorar o resto. É um exercício de concentração: quanto mais você pratica focar numa coisa de cada vez, mais fácil fica fazer isso fora do jogo também.</p></div>
+<div class="bene"><h3>Memória de trabalho</h3><p>Enquanto joga, você segura várias informações na cabeça ao mesmo tempo — posições, regras, o que já tentou. Essa é a memória de trabalho, a “mesa” mental que você usa para estudar, trabalhar e resolver problemas do dia a dia.</p></div>
+<div class="bene"><h3>Raciocínio e resolução de problemas</h3><p>Cada fase pede testar hipóteses, eliminar possibilidades e pensar nas consequências antes de agir. É o mesmo raciocínio de quem planeja, organiza e encontra saída para um problema real.</p></div>
+<div class="bene"><h3>Paciência e controle de impulsos</h3><p>Jogo de lógica pune a pressa: quem toca sem pensar, erra. Você treina esperar, conferir antes de decidir e recalcular com calma depois de um erro, em vez de desistir ou agir no impulso.</p></div>
+<div class="bene"><h3>Humor e alívio do estresse</h3><p>Um desafio na medida certa — nem fácil demais, nem impossível — distrai a mente das preocupações e dá uma sensação boa de relaxamento. É uma pausa leve que ajuda a recarregar.</p></div>
+<div class="bene"><h3>Sensação de progresso e conquista</h3><p>Fase vencida é prova visível de evolução. Ver o próprio progresso, um nível de cada vez, motiva a continuar — e essa confiança de “eu consigo” transborda para os outros planos da vida.</p></div>
+<div class="bene wide"><h3>Uma pausa saudável na rotina</h3><p>Diferente da rolagem infinita das redes sociais, o jogo tem começo, meio e fim. Você para, respira, desafia a mente por alguns minutos e volta para o seu dia com a cabeça mais leve.</p></div>
+</div>
+
+<h3 style="margin-top:24px">O que a neurociência diz</h3>
+<ul class="neuro-list">
+<li><strong>Neuroplasticidade:</strong> o cérebro se adapta ao uso. As conexões entre neurônios que você usa com frequência ficam mais fortes e eficientes — é assim que qualquer habilidade melhora com a prática, do jogo de lógica ao instrumento musical.</li>
+<li><strong>Córtex pré-frontal:</strong> a região da frente do cérebro é a responsável por planejar, manter a atenção e controlar impulsos. Jogos de lógica exigem muito dela: é ela que segura as regras, prevê o próximo passo e freia o toque apressado.</li>
+<li><strong>Sistema de recompensa e dopamina:</strong> ao vencer um desafio, o cérebro libera dopamina, o mensageiro químico da sensação de conquista. É esse “gostinho de vitória” que motiva você a tentar a próxima fase — e é também o motivo de manter as sessões curtas, para o prazer não virar compulsão.</li>
+<li><strong>Com honestidade:</strong> a ciência mostra que o treino melhora principalmente as habilidades treinadas — você fica melhor naquele tipo de raciocínio, atenção e memória que o jogo exige. Nenhum jogo promete deixar você “mais inteligente em tudo” nem prevenir doenças. O benefício real é exercitar habilidades específicas, cuidar do humor e criar um hábito saudável de pausa.</li>
+</ul>
+
+<div class="tip-box"><h3 style="margin-top:0">Como aproveitar bem</h3>
+<p>Jogue em <strong>sessões curtas, de 10 a 15 minutos</strong>, uma vez por dia ou algumas vezes por semana. Escolha uma dificuldade que desafie sem frustrar: é no limite do que você já sabe que o cérebro mais trabalha.</p>
+<p>E lembre: jogo é complemento, não substituto. Ele não troca uma boa noite de sono, o exercício físico nem o estudo — é a pausa inteligente entre eles. Se um dia o jogo começar a atrapalhar sua rotina, diminua o tempo sem culpa: o benefício está no equilíbrio.</p>
+</div>
+</div>
+
+<div class="card">
+<div id="bibliotecaHome">
+<h2 id="bibliotecaTitle">Biblioteca de Jogos</h2>
+<p class="muted" id="bibliotecaIntro">É aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.</p>
+<div class="games-grid" id="gamesGrid">
+<article class="game-card">
+<div class="game-cover cmp-cover" aria-hidden="true"><div class="cmp-cover-grid"><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#95d5a2"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i></div><span class="cmp-cover-piece" id="cmpCardPiece"></span></div>
+<div class="game-body">
+<h3>Cadê Minha Foto?</h3>
+<p>Coloque uma peça em cada linha, coluna e cor, sem encostar em outra — nem na diagonal. Escolha uma foto da sua galeria para ser a peça, ou jogue com o gato.</p>
+<div class="row"><span class="pill">Lógica</span><span class="pill">90 fases</span><span class="pill" id="cmpCardProgress">Comece na fase 1</span></div>
+<button class="btn" type="button" id="cmpPlayBtn">Jogar</button>
+</div>
+</article>
+</div>
+</div>
+<div id="cadeMinhaFotoView" class="mk-hidden">
+<button class="btn secondary" type="button" id="cmpBackBtn">‹ Voltar à Biblioteca de Jogos</button>
+<div id="meowdoku-app">
+      <div class="mk-wrap">
+
+        <!-- ======== TELA: MAPA DE FASES ======== -->
+        <section id="mk-screen-map">
+          <header class="mk-hero">
+            <button type="button" class="mk-avatar" id="mk-avatar" aria-label="Escolher foto da galeria como peça" title="Escolher foto da galeria">
+              <span class="mk-avatar-conteudo" id="mk-avatar-conteudo" aria-hidden="true">?</span>
+              <span class="mk-avatar-editar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="14" r="3.5"/></svg></span>
+            </button>
+            <h1>Cadê Minha Foto?</h1>
+            <p id="mk-hero-sub">Coloque uma peça em cada linha, coluna e cor — sem nenhuma encostar na outra, nem na diagonal.</p>
+            <div class="mk-progress">
+              <div class="mk-progress-label">
+                <span>Seu progresso</span>
+                <span id="mk-progress-text">0 de 90 fases</span>
+              </div>
+              <div class="mk-progress-bar" role="progressbar" aria-label="Progresso nas fases"
+                   aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" id="mk-progress-bar">
+                <div class="mk-progress-fill" id="mk-progress-fill"></div>
+              </div>
+            </div>
+          </header>
+
+          <button type="button" class="mk-btn mk-btn-primary mk-btn-block" id="mk-btn-continue"
+                  style="margin-bottom:16px; font-size:1.1rem; min-height:56px;">Jogar fase 1</button>
+
+          <div class="mk-card">
+            <h2>Sua peça</h2>
+            <p class="mk-sub" id="mk-piece-sub">Hoje quem se esconde no tabuleiro é o gato. Quer trocar por uma foto sua?</p>
+            <div class="mk-piece-row">
+              <div class="mk-piece-preview" id="mk-piece-preview" aria-hidden="true"></div>
+              <div class="mk-piece-actions">
+                <button type="button" class="mk-btn mk-btn-primary" id="mk-btn-photo">Escolher foto da galeria</button>
+                <button type="button" class="mk-btn mk-hidden" id="mk-btn-cat">Voltar ao gato</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="mk-levels"></div>
+
+          <div class="mk-card">
+            <h2>Como jogar</h2>
+            <ul class="mk-rules">
+              <li><span class="mk-rule-ico">1</span><span>Toque numa casa para marcar <strong>✕</strong>, toque de novo para colocar a peça e mais uma vez para limpar.</span></li>
+              <li><span class="mk-rule-ico">2</span><span>Vale <strong>uma peça por linha, coluna e região colorida</strong>.</span></li>
+              <li><span class="mk-rule-ico">3</span><span>Nenhuma peça pode <strong>encostar</strong> em outra — nem na diagonal.</span></li>
+              <li><span class="mk-rule-ico">4</span><span>Se colocar a peça na <strong>casa errada</strong>, ela fica vermelha e você perde <strong>1 das 3 vidas</strong> na hora — mesmo sem encostar em outra. Marcar ✕ não perde vida.</span></li>
+              <li><span class="mk-rule-ico">5</span><span>Vencer uma fase <strong>libera a próxima</strong>. São 90 fases, 30 em cada nível: Fácil, Normal e Difícil.</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ======== TELA: JOGO ======== -->
+        <section id="mk-screen-game" class="mk-hidden">
+          <div class="mk-game-top">
+            <button type="button" class="mk-btn mk-btn-small" id="mk-btn-back">‹ Fases</button>
+            <div class="mk-game-title">
+              <h2 id="mk-game-title">Fase 1</h2>
+              <span id="mk-game-subtitle">Fácil · 5×5</span>
+            </div>
+            <button type="button" class="mk-btn mk-btn-small" id="mk-btn-photo-game">Trocar foto</button>
+          </div>
+
+          <div class="mk-hud">
+            <div class="mk-lives" id="mk-lives" aria-label="Vidas restantes"></div>
+            <div class="mk-count">Peças: <strong id="mk-count">0/5</strong></div>
+          </div>
+
+          <div class="mk-board-frame">
+            <div class="mk-board" id="mk-board" role="grid" aria-label="Tabuleiro do jogo Cadê Minha Foto?"></div>
+          </div>
+
+          <p class="mk-status" id="mk-status" role="status" aria-live="polite"></p>
+
+          <div class="mk-game-actions">
+            <button type="button" class="mk-btn" id="mk-btn-restart">Reiniciar fase</button>
+            <button type="button" class="mk-btn" id="mk-btn-back-2">Voltar às fases</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======== MODAL ======== -->
+      <div class="mk-overlay mk-hidden" id="mk-overlay">
+        <div class="mk-modal" role="dialog" aria-modal="true" aria-labelledby="mk-modal-title">
+          <div class="mk-confetti" id="mk-confetti" aria-hidden="true"></div>
+          <div class="mk-modal-piece" id="mk-modal-piece" aria-hidden="true"></div>
+          <h2 id="mk-modal-title">Você venceu!</h2>
+          <p id="mk-modal-text"></p>
+          <div class="mk-modal-actions">
+            <button type="button" class="mk-btn mk-btn-primary mk-btn-block" id="mk-btn-modal-main">Próxima fase</button>
+            <button type="button" class="mk-btn mk-btn-block" id="mk-btn-modal-map">Voltar às fases</button>
+          </div>
+        </div>
+      </div>
+
+      <input type="file" id="mk-file" accept="image/*" class="mk-hidden" aria-hidden="true" tabindex="-1" />
+    </div>
+</div>
+</div>
+</section>
+
 <!-- SOBRE -->
 <section class="panel" id="panel-sobre">
 <div class="card"><h2>Sobre o O plano perfeito</h2>
 <p>O <strong>O plano perfeito</strong> é o seu organizador pessoal completo, reunindo em um só lugar tudo o que você precisa para planejar a vida e acompanhar o seu progresso: sonhos, dinheiro, leitura, agenda, carreira, saúde e projetos.</p>
 <p>Na aba <strong>Início</strong>, você vê o resumo do dia: sonhos ativos, livros lidos, saldo do mês, favoritos e total investido. Em <strong>Sonhos</strong>, seus projetos são organizados por prazo — curto prazo (até 1 ano), médio prazo (de 1 a 5 anos), longo prazo (de 5 a 10 anos) e para vida (mais de 10 anos) — com custo estimado, próxima etapa e envio para a Agenda; e na sub-aba <strong>Ikigai</strong> você responde às perguntas das quatro áreas — o que ama fazer, o que faz bem, o que o mundo precisa e pelo que pode ser pago — e o app formula o seu Ikigai a partir das suas respostas, salvo na sua conta, com opções de editar e excluir quando quiser. Em <strong>Finanças</strong>, a visão geral mostra no topo os dados gerais do seu mês — total de entradas, total de saídas e saldo — vindos da sub-aba <strong>Entradas e Saídas</strong>, e logo abaixo a sua própria regra de divisão da renda (como 50/30/20 ou qualquer divisão que você criar), calculada sobre o total de entradas do mês, com metas e gráficos sincronizados; você acompanha os gastos do mês — inclusive os recorrentes —, lança na sub-aba <strong>Entradas e Saídas</strong> quanto entra e quanto sai, mês a mês — escolhendo adicionar os dados diariamente, semanalmente ou mensalmente, com cada lançamento visível na lista, com Editar e Excluir, e os totais de entradas, saídas e saldo aparecendo de forma geral no topo da visão geral —, anota em Devedores quem está te devendo, com categoria, dinheiro ou cartão, vencimento e recorrência — cada anotação fica salva com os botões Marcar como pago, Editar e Excluir, e cada parcela mostra o mês a que pertence, cadastra aplicações com projeção de juros compostos, define sua meta de liberdade financeira e baixa planilhas (CSV) e gráficos do seu progresso.</p>
-<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — e ideias de projetos para ganhar dinheiro. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>.</p>
+<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, começando pelo <strong>Cadê Minha Foto?</strong>, com 90 fases e uma foto da sua galeria como peça, com progresso salvo na sua conta.</p>
 <p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro.</p>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.7.6</b></div>
+<div><span class="muted small">Versão do app</span><b>1.10.0</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -664,15 +1214,15 @@ a{color:var(--green);font-weight:700}
 
 <script>
 var BRL=function(v){return (Number(v)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
-var state={dreams:[],expenses:[],debtors:[],flow:[],flowFreq:'mensal',apps:[],books:[],favs:[],events:{},files:[],habits:{},selDay:4,expFilter:'all',expMonthOffset:0,debFilter:'all',debMonthOffset:0,flowFilter:'all',flowMonthOffset:0,infoFilter:'all',dreamFilter:'all',budgetRule:{name:'50/30/20',preset:'50-30-20',buckets:[{pct:50,label:'Essencial'},{pct:30,label:'Estilo de vida'},{pct:20,label:'Investimentos'}]},profile:{name:'',login:'',photo:'',notifications:false,theme:'system'},prefs:{genres:{},authors:{}},finance:{salary:0,extra:0,ess:0,life:0,inv:0,incomeFreq:'mensal',expenseFreq:'mensal'},goal:{type:'patrimonio',value:1000000,now:0,monthly:1000,rate:10},perf:{profession:'',area:'',level:'',goal:'',study:'',challenge:''},health:{goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},well:{waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},moneyProfile:{skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},moneyProjects:[],foodLog:[],ikigai:{love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''}};
+var state={dreams:[],expenses:[],debtors:[],flow:[],flowFreq:'mensal',apps:[],books:[],favs:[],events:{},files:[],habits:{},selDay:4,expFilter:'all',expMonthOffset:0,debFilter:'all',debMonthOffset:0,flowFilter:'all',flowMonthOffset:0,infoFilter:'all',dreamFilter:'all',budgetRule:{name:'50/30/20',preset:'50-30-20',buckets:[{pct:50,label:'Essencial'},{pct:30,label:'Estilo de vida'},{pct:20,label:'Investimentos'}]},profile:{name:'',login:'',photo:'',notifications:false,theme:'system'},prefs:{genres:{},authors:{}},finance:{salary:0,extra:0,ess:0,life:0,inv:0,incomeFreq:'mensal',expenseFreq:'mensal'},goal:{type:'patrimonio',value:1000000,now:0,monthly:1000,rate:10},perf:{profession:'',area:'',level:'',goal:'',study:'',challenge:''},health:{goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},well:{waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},moneyProfile:{skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},moneyProjects:[],studyPlans:[],foodLog:[],ikigai:{love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''}};
 /* Conta, nome e preferencias — guardados localmente neste aparelho */
 var ACC_KEY='opp_accounts_v1',SES_KEY='opp_session_v1';
 function hashPw(s){var h=5381;for(var r=0;r<3;r++){for(var i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt(i))|0}}return 'h'+(h>>>0).toString(36)}
 function loadAccounts(){try{return JSON.parse(localStorage.getItem(ACC_KEY)||'{}')}catch(e){return{}}}
 function saveAccounts(a){try{localStorage.setItem(ACC_KEY,JSON.stringify(a))}catch(e){}}
 function dataKey(login){return 'opp_data_v1_'+login}
-function saveLocal(){if(!state.profile.login)return;try{var d={dreams:state.dreams,expenses:state.expenses,debtors:state.debtors,apps:state.apps,books:state.books,favs:state.favs,events:state.events,habits:state.habits,prefs:state.prefs,profile:state.profile,budgetRule:state.budgetRule,finance:state.finance,goal:state.goal,perf:state.perf,health:state.health,well:state.well,moneyProfile:state.moneyProfile,moneyProjects:state.moneyProjects,foodLog:state.foodLog,ikigai:state.ikigai,flow:state.flow,flowFreq:state.flowFreq};localStorage.setItem(dataKey(state.profile.login),JSON.stringify(d))}catch(e){}}
-function loadDataFor(login){try{var d=JSON.parse(localStorage.getItem(dataKey(login))||'null');if(!d)return false;state.dreams=d.dreams||[];state.expenses=d.expenses||[];state.debtors=d.debtors||[];state.apps=d.apps||[];state.books=d.books||[];state.favs=d.favs||[];state.events=d.events||{};state.habits=d.habits||{};if(d.budgetRule&&d.budgetRule.buckets&&d.budgetRule.buckets.length)state.budgetRule=d.budgetRule;if(d.finance){state.finance={salary:+d.finance.salary||0,extra:+d.finance.extra||0,ess:+d.finance.ess||0,life:+d.finance.life||0,inv:+d.finance.inv||0,incomeFreq:validFreq(d.finance.incomeFreq),expenseFreq:validFreq(d.finance.expenseFreq)};applyFinanceInputs()}if(d.goal){state.goal={type:d.goal.type||'patrimonio',value:+d.goal.value||0,now:+d.goal.now||0,monthly:+d.goal.monthly||0,rate:(d.goal.rate==null?10:+d.goal.rate)};applyGoalInputs()}if(d.profile){if(d.profile.photo)state.profile.photo=d.profile.photo;if(typeof d.profile.notifications==='boolean')state.profile.notifications=d.profile.notifications;if(d.profile.theme)state.profile.theme=d.profile.theme}if(d.prefs)state.prefs=d.prefs;if(d.perf)state.perf=Object.assign({profession:'',area:'',level:'',goal:'',study:'',challenge:''},d.perf);if(d.health)state.health=Object.assign({goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},d.health);if(d.well)state.well=Object.assign({waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},d.well);if(d.moneyProfile)state.moneyProfile=Object.assign({skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},d.moneyProfile);if(d.moneyProjects)state.moneyProjects=d.moneyProjects||[];if(d.foodLog)state.foodLog=d.foodLog||[];if(d.ikigai)state.ikigai=Object.assign({love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''},d.ikigai);if(d.flow)state.flow=d.flow||[];if(d.flowFreq)state.flowFreq=validFreq(d.flowFreq);return true}catch(e){return false}}
+function saveLocal(){if(!state.profile.login)return;try{var d={dreams:state.dreams,expenses:state.expenses,debtors:state.debtors,apps:state.apps,books:state.books,favs:state.favs,events:state.events,habits:state.habits,prefs:state.prefs,profile:state.profile,budgetRule:state.budgetRule,finance:state.finance,goal:state.goal,perf:state.perf,health:state.health,well:state.well,moneyProfile:state.moneyProfile,moneyProjects:state.moneyProjects,studyPlans:state.studyPlans,foodLog:state.foodLog,ikigai:state.ikigai,flow:state.flow,flowFreq:state.flowFreq};localStorage.setItem(dataKey(state.profile.login),JSON.stringify(d))}catch(e){}}
+function loadDataFor(login){try{var d=JSON.parse(localStorage.getItem(dataKey(login))||'null');if(!d)return false;state.dreams=d.dreams||[];state.expenses=d.expenses||[];state.debtors=d.debtors||[];state.apps=d.apps||[];state.books=d.books||[];state.favs=d.favs||[];state.events=d.events||{};state.habits=d.habits||{};if(d.budgetRule&&d.budgetRule.buckets&&d.budgetRule.buckets.length)state.budgetRule=d.budgetRule;if(d.finance){state.finance={salary:+d.finance.salary||0,extra:+d.finance.extra||0,ess:+d.finance.ess||0,life:+d.finance.life||0,inv:+d.finance.inv||0,incomeFreq:validFreq(d.finance.incomeFreq),expenseFreq:validFreq(d.finance.expenseFreq)};applyFinanceInputs()}if(d.goal){state.goal={type:d.goal.type||'patrimonio',value:+d.goal.value||0,now:+d.goal.now||0,monthly:+d.goal.monthly||0,rate:(d.goal.rate==null?10:+d.goal.rate)};applyGoalInputs()}if(d.profile){if(d.profile.photo)state.profile.photo=d.profile.photo;if(typeof d.profile.notifications==='boolean')state.profile.notifications=d.profile.notifications;if(d.profile.theme)state.profile.theme=d.profile.theme}if(d.prefs)state.prefs=d.prefs;if(d.perf)state.perf=Object.assign({profession:'',area:'',level:'',goal:'',study:'',challenge:''},d.perf);if(d.health)state.health=Object.assign({goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},d.health);if(d.well)state.well=Object.assign({waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},d.well);if(d.moneyProfile)state.moneyProfile=Object.assign({skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},d.moneyProfile);if(d.moneyProjects)state.moneyProjects=d.moneyProjects||[];state.studyPlans=Array.isArray(d.studyPlans)?d.studyPlans:[];if(d.foodLog)state.foodLog=d.foodLog||[];if(d.ikigai)state.ikigai=Object.assign({love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''},d.ikigai);if(d.flow)state.flow=d.flow||[];if(d.flowFreq)state.flowFreq=validFreq(d.flowFreq);return true}catch(e){return false}}
 function firstName(){var n=(state.profile.name||'').trim();return n?n.split(' ')[0]:''}
 function recomputePrefs(){var g={},a={};state.books.forEach(function(b){var w=0;if(b.read)w+=2;if(b.fav)w+=3;if(b.rating)w+=(b.rating-3);if(w===0)return;g[b.c]=(g[b.c]||0)+w;if(b.a)a[b.a]=(a[b.a]||0)+w});state.prefs={genres:g,authors:a}}
 function affinity(b){var g=state.prefs.genres[b.c]||0,a=state.prefs.authors[b.a]||0;return g+a*1.5}
@@ -686,8 +1236,12 @@ if($('dreamsIntro'))$('dreamsIntro').textContent=n?(n+', monte esta lista do seu
 if($('booksTitle'))$('booksTitle').textContent=n?('Livros — feitos para você, '+n):'Livros — feitos para você';
 if($('myBooksTitle'))$('myBooksTitle').textContent=n?('Sua lista, '+n):'Minha lista';
 if($('catalogTitle'))$('catalogTitle').textContent=hasTaste()?(n?('Indicações no seu estilo, '+n):'Indicações no seu estilo'):'Indicações para começar';
+if($('jogosTitle'))$('jogosTitle').textContent=n?('Benefícios — por que jogar faz bem, '+n):'Benefícios — por que jogar faz bem';
+if($('jogosIntro'))$('jogosIntro').textContent=n?(n+', jogo de lógica não é só passatempo: é um treino curto e prazeroso para a mente. Aqui você entende o que ele faz pela sua atenção, pela sua memória e pelo seu humor — incluindo o que a neurociência realmente diz sobre isso, sem exagero.'):'Jogo de lógica não é só passatempo: é um treino curto e prazeroso para a mente. Aqui você entende o que ele faz pela sua atenção, pela sua memória e pelo seu humor — incluindo o que a neurociência realmente diz sobre isso, sem exagero.';
+if($('bibliotecaTitle'))$('bibliotecaTitle').textContent=n?('Biblioteca de Jogos — seus jogos, '+n):'Biblioteca de Jogos';
+if($('bibliotecaIntro'))$('bibliotecaIntro').textContent=n?(n+', é aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.'):'É aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.';
 if($('editNameInput')&&full)$('editNameInput').value=full;
-if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(typeof renderInicio==='function')renderInicio()}
+if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(typeof renderInicio==='function')renderInicio()}
 function renderTaste(){var box=$('tasteBox');if(!box)return;var title=$('tasteTitle'),intro=$('tasteIntro'),n=firstName();
 if(!hasTaste()){if(title)title.textContent=n?('Seu estilo de leitura, '+n):'Seu estilo de leitura';if(intro)intro.textContent=(n?n+', ainda ':'Ainda ')+'estou aprendendo o seu gosto. Marque livros como lidos, avalie com estrelas e favorite os que você mais gostar — aí passo a priorizar os gêneros e autores parecidos com eles, em vez de sugestões genéricas.';box.innerHTML='';return}
 var tg=topEntries(state.prefs.genres,3),ta=topEntries(state.prefs.authors,3);var maxG=Math.max.apply(null,tg.map(function(k){return state.prefs.genres[k]}).concat([1]));
@@ -697,7 +1251,7 @@ var h='<p style="margin:6px 0"><strong>Gêneros que são a sua cara:</strong> '+
 tg.forEach(function(k){h+='<div class="bar-row"><span>'+k.replace(/</g,'')+'</span><div class="prefbar"><i style="width:'+Math.round(state.prefs.genres[k]/maxG*100)+'%"></i></div><b>'+state.prefs.genres[k]+' pts</b></div>'});
 if(ta.length)h+='<p style="margin:10px 0 0"><strong>Autores que você curte:</strong> '+ta.join(', ')+'</p>';
 box.innerHTML=h}
-function renderAll(){renderRuleEditor();finCalc();renderDreams();if(typeof renderIkigai==='function')renderIkigai();renderExpenses();renderDebtors();if(typeof renderFlow==='function')renderFlow();renderApps();goalCalc();renderCatalog();renderBooks();renderCal();renderHabits();if(typeof renderPerf==='function')renderPerf();renderPrimicia();renderInfo();renderFavs();stats()}
+function renderAll(){renderRuleEditor();finCalc();renderDreams();if(typeof renderIkigai==='function')renderIkigai();renderExpenses();renderDebtors();if(typeof renderFlow==='function')renderFlow();renderApps();goalCalc();renderCatalog();renderBooks();renderCal();renderHabits();if(typeof renderPerf==='function')renderPerf();if(typeof renderStudy==='function')renderStudy();renderPrimicia();renderInfo();renderFavs();stats()}
 function $(id){return document.getElementById(id)}
 var addToastTimer=null;function showAddToast(msg){var t=$('addToast');if(!t)return;if(msg)t.textContent=msg;t.classList.add('show');if(addToastTimer)clearTimeout(addToastTimer);addToastTimer=setTimeout(function(){t.classList.remove('show')},2100)}
 function flashAdded(btn,label){if(!btn)return;btn.classList.remove('secondary');btn.classList.add('added-confirm');btn.textContent=label||'✓ Adicionado!';btn.disabled=true;showAddToast('✓ Livro adicionado à sua lista')}
@@ -1148,7 +1702,7 @@ if(w.mood&&moodMap[w.mood])parts.push('<p class="small" style="margin:10px 0 0">
 if(w.stress==='alto')parts.push('<p class="small" style="margin:10px 0 0"><strong>Estresse alto hoje:</strong> corte uma pendência não urgente, faça uma pausa de 10 minutos sem tela e proteja o horário de dormir — estresse se paga com sono.</p>');
 fb.innerHTML=parts.length?('<div class="calc-note"><strong>Leitura do seu cuidado de hoje</strong>'+parts.join('')+'</div>'):''}
 function calcHealthSilent(){var h=state.health||{};var w=+h.weight||0;if(!w)return null;return{waterMl:Math.round(w*35+((h.activity==='intenso'||h.activity==='pesado')?500:0))}}
-function renderPerf(){applyHealthInputs();renderCareer();calcHealth();renderWell();renderFoodLog();if(typeof renderMoney==='function')renderMoney();var n=firstName();var t=$('perfTitle');if(t)t.textContent=n?('Desempenho — profissão, saúde e projetos, '+n):'Desempenho — profissão, saúde e projetos';var ht=$('healthTitle');if(ht)ht.textContent=n?('Saúde — o físico que você quer atingir, '+n):'Saúde — o físico que você quer atingir'}
+function renderPerf(){applyHealthInputs();renderCareer();calcHealth();renderWell();renderFoodLog();if(typeof renderMoney==='function')renderMoney();var n=firstName();var t=$('perfTitle');if(t)t.textContent=n?('Desempenho — profissão, saúde, projetos e estudo, '+n):'Desempenho — profissão, saúde, projetos e estudo';var ht=$('healthTitle');if(ht)ht.textContent=n?('Saúde — o físico que você quer atingir, '+n):'Saúde — o físico que você quer atingir'}
 if($('perfSave'))$('perfSave').addEventListener('click',function(){state.perf={profession:($('perfProfession').value||'').trim(),area:$('perfArea').value,level:$('perfLevel').value,goal:$('perfGoal').value,study:$('perfStudy').value,challenge:$('perfChallenge').value};saveLocal();renderCareer();var msg=$('perfMsg');var btn=$('perfSave');if(!state.perf.profession&&!state.perf.area){if(msg)msg.textContent='Conte pelo menos a sua profissão ou a sua área para eu montar as dicas.';return}if(msg)msg.textContent='Salvo'+(firstName()?', '+firstName():'')+'! Suas dicas de '+ (state.perf.profession||'profissão') +' estão logo abaixo — e a dica do dia troca amanhã.';if(btn){btn.classList.add('added-confirm');btn.textContent='✓ Profissão salva!';setTimeout(function(){btn.classList.remove('added-confirm');btn.textContent='Salvar e ver minhas dicas'},1700)}});
 if($('hSave'))$('hSave').addEventListener('click',function(){state.health={goal:$('hGoal').value,sex:$('hSex').value,age:+$('hAge').value||0,weight:+$('hWeight').value||0,height:+$('hHeight').value||0,activity:$('hActivity').value,place:$('hPlace').value,days:+$('hDays').value||0,minutes:+$('hMinutes').value||0,restriction:($('hRestriction').value||'').trim()};saveLocal();var r=calcHealth();renderWell();var msg=$('hMsg');var btn=$('hSave');if(msg)msg.textContent=r?('Pronto'+(firstName()?', '+firstName():'')+': seus números e seu treino estão logo abaixo — e ficam salvos.'):'Salvo! Complete os dados que faltam para eu fechar os cálculos.';if(btn){btn.classList.add('added-confirm');btn.textContent='✓ Objetivo salvo!';setTimeout(function(){btn.classList.remove('added-confirm');btn.textContent='Salvar e calcular'},1700)}});
 ['hGoal','hSex','hAge','hWeight','hHeight','hActivity','hPlace','hDays','hMinutes','hRestriction'].forEach(function(id){var el=$(id);if(el)el.addEventListener('change',function(){if(id==='hAge'||id==='hWeight'||id==='hHeight'||id==='hMinutes'||id==='hDays'){state.health[id==='hAge'?'age':id==='hWeight'?'weight':id==='hHeight'?'height':id==='hMinutes'?'minutes':'days']=+el.value||0}else if(id==='hRestriction'){state.health.restriction=el.value}else{state.health[id==='hGoal'?'goal':id==='hSex'?'sex':id==='hActivity'?'activity':'place']=el.value}})});
@@ -1366,7 +1920,7 @@ $('fileInput').addEventListener('change',function(e){Array.prototype.forEach.cal
 function renderFiles(){var list=$('fileList');list.innerHTML='';state.files.forEach(function(f){var div=document.createElement('div');div.className='item';div.innerHTML='<strong></strong><p class="muted small">'+(f.type||'arquivo')+' · '+(f.size/1024).toFixed(1)+' KB — nesta sessão; guarde o original no seu Drive/celular.</p>';div.querySelector('strong').textContent=f.name;list.appendChild(div)})}
 $('tplBudget').onclick=function(){download('modelo-orcamento-mensal.csv','Categoria;Item;Valor (R$);Pago?\nEssencial;Aluguel;;Não\nEssencial;Mercado;;Não\nEstilo de vida;Lazer;;Não\nInvestimento;Aporte do mês;;Não\n','text/csv')};
 $('exportJson').onclick=function(){download('o-plano-perfeito-backup.json',JSON.stringify(state,null,2),'application/json')};
-$('importJson').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var d=JSON.parse(r.result);state.dreams=d.dreams||[];state.expenses=d.expenses||[];state.debtors=d.debtors||[];state.apps=d.apps||[];state.books=d.books||[];state.favs=d.favs||[];state.events=d.events||{};if(d.budgetRule&&d.budgetRule.buckets&&d.budgetRule.buckets.length)state.budgetRule=d.budgetRule;if(d.finance){state.finance={salary:+d.finance.salary||0,extra:+d.finance.extra||0,ess:+d.finance.ess||0,life:+d.finance.life||0,inv:+d.finance.inv||0,incomeFreq:validFreq(d.finance.incomeFreq),expenseFreq:validFreq(d.finance.expenseFreq)};applyFinanceInputs()}if(d.goal){state.goal={type:d.goal.type||'patrimonio',value:+d.goal.value||0,now:+d.goal.now||0,monthly:+d.goal.monthly||0,rate:(d.goal.rate==null?10:+d.goal.rate)};applyGoalInputs()}if(d.profile&&d.profile.name)state.profile.name=d.profile.name;if(d.profile&&d.profile.photo)state.profile.photo=d.profile.photo;if(d.profile&&typeof d.profile.notifications==='boolean')state.profile.notifications=d.profile.notifications;if(d.profile&&d.profile.theme)state.profile.theme=d.profile.theme;if(d.perf)state.perf=Object.assign({profession:'',area:'',level:'',goal:'',study:'',challenge:''},d.perf);if(d.health)state.health=Object.assign({goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},d.health);if(d.well)state.well=Object.assign({waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},d.well);if(d.moneyProfile)state.moneyProfile=Object.assign({skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},d.moneyProfile);if(d.moneyProjects)state.moneyProjects=d.moneyProjects||[];if(d.foodLog)state.foodLog=d.foodLog||[];if(d.ikigai)state.ikigai=Object.assign({love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''},d.ikigai);if(d.flow)state.flow=d.flow||[];if(d.flowFreq)state.flowFreq=validFreq(d.flowFreq);if(d.habits)state.habits=d.habits;recomputePrefs();saveLocal();applyName();renderAll();renderTaste();renderPersonal();$('importMsg').textContent='Backup importado com sucesso.'}catch(err){$('importMsg').textContent='Não consegui ler esse arquivo. Confira se é o backup JSON do app.'}};r.readAsText(f)});
+$('importJson').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var d=JSON.parse(r.result);state.dreams=d.dreams||[];state.expenses=d.expenses||[];state.debtors=d.debtors||[];state.apps=d.apps||[];state.books=d.books||[];state.favs=d.favs||[];state.events=d.events||{};if(d.budgetRule&&d.budgetRule.buckets&&d.budgetRule.buckets.length)state.budgetRule=d.budgetRule;if(d.finance){state.finance={salary:+d.finance.salary||0,extra:+d.finance.extra||0,ess:+d.finance.ess||0,life:+d.finance.life||0,inv:+d.finance.inv||0,incomeFreq:validFreq(d.finance.incomeFreq),expenseFreq:validFreq(d.finance.expenseFreq)};applyFinanceInputs()}if(d.goal){state.goal={type:d.goal.type||'patrimonio',value:+d.goal.value||0,now:+d.goal.now||0,monthly:+d.goal.monthly||0,rate:(d.goal.rate==null?10:+d.goal.rate)};applyGoalInputs()}if(d.profile&&d.profile.name)state.profile.name=d.profile.name;if(d.profile&&d.profile.photo)state.profile.photo=d.profile.photo;if(d.profile&&typeof d.profile.notifications==='boolean')state.profile.notifications=d.profile.notifications;if(d.profile&&d.profile.theme)state.profile.theme=d.profile.theme;if(d.perf)state.perf=Object.assign({profession:'',area:'',level:'',goal:'',study:'',challenge:''},d.perf);if(d.health)state.health=Object.assign({goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},d.health);if(d.well)state.well=Object.assign({waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},d.well);if(d.moneyProfile)state.moneyProfile=Object.assign({skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},d.moneyProfile);if(d.moneyProjects)state.moneyProjects=d.moneyProjects||[];state.studyPlans=Array.isArray(d.studyPlans)?d.studyPlans:[];if(d.foodLog)state.foodLog=d.foodLog||[];if(d.ikigai)state.ikigai=Object.assign({love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''},d.ikigai);if(d.flow)state.flow=d.flow||[];if(d.flowFreq)state.flowFreq=validFreq(d.flowFreq);if(d.habits)state.habits=d.habits;recomputePrefs();saveLocal();applyName();renderAll();renderTaste();renderPersonal();$('importMsg').textContent='Backup importado com sucesso.'}catch(err){$('importMsg').textContent='Não consegui ler esse arquivo. Confira se é o backup JSON do app.'}};r.readAsText(f)});
 /* PWA — instalar no celular, manifesto, service worker e kit para o Cloudflare */
 var PWA_MANIFEST={name:'O plano perfeito',short_name:'O plano perfeito',description:'Sonhos, finanças, livros, agenda e alto desempenho em um só lugar.',lang:'pt-BR',start_url:'./index.html',scope:'./',display:'standalone',orientation:'portrait',background_color:'#f4f6f3',theme_color:'#0a4d34',icons:[{src:'icon-192.png',sizes:'192x192',type:'image/png',purpose:'any'},{src:'icon-512.png',sizes:'512x512',type:'image/png',purpose:'any'},{src:'icon-512.png',sizes:'512x512',type:'image/png',purpose:'maskable'}]};
 var PWA_SW_LINES=[
@@ -1450,18 +2004,967 @@ $('logoutBtn').addEventListener('click',function(){saveLocal();try{localStorage.
 $('editNameBtn').addEventListener('click',function(){var b=$('editNameBox');b.style.display=b.style.display==='none'?'':'none';if(state.profile.name)$('editNameInput').value=state.profile.name});
 $('saveNameBtn').addEventListener('click',function(){var v=$('editNameInput').value.trim();if(v.length<2)return;state.profile.name=v;var acc=loadAccounts();if(state.profile.login&&acc[state.profile.login]){acc[state.profile.login].name=v;saveAccounts(acc)}saveLocal();applyName();renderTaste();renderPersonal();renderCatalog();$('editNameBox').style.display='none'});
 function initAuth(){var ses=null;try{ses=localStorage.getItem(SES_KEY)}catch(e){}var acc=loadAccounts();if(ses&&acc[ses]){enterApp(acc[ses])}else{applyName();showAuth(Object.keys(acc).length?'login':'register')}}
+/* Desempenho — Estudo: planos de estudo personalizados, vários por usuário */
+var STUDY_DAYS=[{v:1,label:'Segunda-feira',short:'Seg'},{v:2,label:'Terça-feira',short:'Ter'},{v:3,label:'Quarta-feira',short:'Qua'},{v:4,label:'Quinta-feira',short:'Qui'},{v:5,label:'Sexta-feira',short:'Sex'},{v:6,label:'Sábado',short:'Sáb'},{v:0,label:'Domingo',short:'Dom'}];
+var STUDY_METHODS=['Curso online','Livro / apostila','Vídeos','Questões e exercícios','Aulas presenciais','Aplicativo','Podcasts / áudios','Grupo de estudo','Resumos e mapas mentais'];
+var STUDY_LEVELS={iniciante:'Iniciante',intermediario:'Intermediário',avancado:'Avançado'};
+var studyView={mode:'list',openId:null,editId:null,confirmDelId:null,formDays:[1,3,5],formMethods:[]};
+function studyEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function studyPlans(){if(!Array.isArray(state.studyPlans))state.studyPlans=[];return state.studyPlans}
+function studyById(id){var r=null;studyPlans().forEach(function(x){if(x.id===id)r=x});return r}
+function studyKey(d){var m=d.getMonth()+1,dd=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd}
+function studyToday(){return studyKey(new Date())}
+function studyFmtKey(key){var p=String(key||'').split('-');if(p.length!==3)return key||'';return p[2]+'/'+p[1]+'/'+p[0]}
+function studyDayLabel(v){var r='';STUDY_DAYS.forEach(function(d){if(d.v===v)r=d.label});return r}
+function studyDayShort(v){var r='';STUDY_DAYS.forEach(function(d){if(d.v===v)r=d.short});return r}
+function studyFmtDur(min){min=+min||0;if(min<60)return min+' min';var h=Math.floor(min/60),r=min%60;return r?(h+' h '+r+' min'):(h+' h')}
+function studyWeeklyMin(plan){return (plan.days||[]).length*(+plan.minutes||0)}
+function studyProgress(plan){var t=plan.topics||[];if(!t.length)return 0;return Math.round(t.filter(function(x){return x.done}).length/t.length*100)}
+function studyStudiedToday(plan){return (plan.sessions||[]).indexOf(studyToday())>=0}
+function studyNextSession(plan){
+  var days=plan.days||[];if(!days.length)return null;
+  var now=new Date();
+  for(var i=0;i<8;i++){
+    var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);
+    if(days.indexOf(d.getDay())<0)continue;
+    if(i===0&&studyStudiedToday(plan))continue;
+    var when=i===0?'Hoje':(i===1?'Amanhã':studyDayLabel(d.getDay()));
+    var dateTxt=(d.getDate()<10?'0':'')+d.getDate()+'/'+((d.getMonth()+1)<10?'0':'')+(d.getMonth()+1);
+    return{label:when+(i>1?', '+dateTxt:'')+(plan.time?', às '+plan.time:''),today:i===0};
+  }
+  return null;
+}
+function studyStreak(plan){
+  var days=plan.days||[];if(!days.length)return 0;
+  var sessions={};(plan.sessions||[]).forEach(function(k){sessions[k]=1});
+  var now=new Date(),count=0;
+  for(var i=0;i<370;i++){
+    var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-i);
+    if(days.indexOf(d.getDay())<0)continue;
+    if(sessions[studyKey(d)])count++;
+    else if(i===0)continue;
+    else break;
+  }
+  return count;
+}
+function studySessionsUntil(plan,targetKey){
+  var days=plan.days||[];if(!days.length||!targetKey)return 0;
+  var p=targetKey.split('-');var end=new Date(+p[0],+p[1]-1,+p[2]);
+  var now=new Date();var cur=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var count=0;
+  while(cur<=end&&count<5000){if(days.indexOf(cur.getDay())>=0)count++;cur.setDate(cur.getDate()+1)}
+  return count;
+}
+function studySessionStructure(min){
+  min=+min||30;
+  if(min<=25)return 'Sessão curta e direta: abra o material e vá direto ao tópico do dia, sem revisar o celular. Nos últimos 3 minutos, anote em uma frase o que você aprendeu.';
+  if(min<=45)return 'Comece com 5 minutos revisando o que estudou na sessão anterior, dedique o bloco principal ao tópico do dia e feche com 5 minutos de questões ou de resumo com as suas palavras.';
+  if(min<=75)return 'Divida em blocos de foco de 25 minutos com 5 de pausa: revisão rápida, conteúdo novo, pausa, questões/exercícios e um resumo final de 5 minutos.';
+  return 'Trabalhe em ciclos de 25 minutos de foco e 5 de pausa (a cada 3 ciclos, pausa maior de 15): revisão, conteúdo novo, exercícios/questões e fechamento com resumo e a anotação do próximo passo.';
+}
+function studySummaryHtml(plan){
+  var n=firstName();
+  var daysTxt=(plan.days||[]).map(studyDayShort).join(', ');
+  var html='<div class="study-summary"><strong>Seu plano de '+studyEsc(plan.name)+(n?', '+studyEsc(n):'')+'</strong>';
+  html+='<p>Você vai estudar <strong>'+studyEsc(plan.name)+'</strong> ('+studyEsc(STUDY_LEVELS[plan.level]||plan.level||'Iniciante').toLowerCase()+')'+(plan.goal?' com o objetivo de <strong>'+studyEsc(plan.goal)+'</strong>':'')+', em <strong>'+(plan.days||[]).length+' dia(s) por semana</strong> ('+studyEsc(daysTxt)+'), <strong>'+studyFmtDur(plan.minutes)+' por sessão</strong>'+(plan.time?', às <strong>'+studyEsc(plan.time)+'</strong>':'')+' — um total de <strong>'+studyFmtDur(studyWeeklyMin(plan))+' por semana</strong>.</p>';
+  if((plan.methods||[]).length||plan.resources){
+    html+='<p>Seu método: <strong>'+studyEsc((plan.methods||[]).join(', '))+'</strong>'+(plan.resources?' — '+studyEsc(plan.resources):'')+'. Alterne o método dentro da semana (por exemplo, conteúdo novo em um dia, questões e revisão no seguinte) para fixar melhor.</p>';
+  }
+  html+='<p><strong>Como usar cada sessão:</strong> '+studyEsc(studySessionStructure(plan.minutes))+'</p>';
+  var topics=plan.topics||[];
+  if(topics.length){
+    var next=null;topics.forEach(function(t){if(!next&&!t.done)next=t});
+    html+='<p>São <strong>'+topics.length+' tópico(s)</strong> na sua lista'+(next?'; o próximo é <strong>'+studyEsc(next.t)+'</strong>':' — e você já venceu todos, parabéns!')+'. Marque cada tópico ao concluir e o progresso sobe na hora.</p>';
+  }
+  if(plan.targetDate){
+    var p=plan.targetDate.split('-');var end=new Date(+p[0],+p[1]-1,+p[2]);
+    var now=new Date();var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var diffDays=Math.round((end-today)/86400000);
+    var sessionsLeft=studySessionsUntil(plan,plan.targetDate);
+    if(diffDays>=0){
+      html+='<p>Sua data-meta é <strong>'+studyFmtKey(plan.targetDate)+'</strong> — faltam <strong>'+diffDays+' dia(s)</strong>. Mantendo a grade, são cerca de <strong>'+sessionsLeft+' sessão(ões)</strong> e <strong>'+studyFmtDur(sessionsLeft*(+plan.minutes||0))+'</strong> de estudo até lá'+(topics.length&&sessionsLeft>0?': dá para vencer os '+topics.length+' tópico(s) num ritmo de aproximadamente 1 tópico a cada '+Math.max(1,Math.round(sessionsLeft/topics.length))+' sessão(ões)':'')+'.</p>';
+    }else{
+      html+='<p>Sua data-meta ('+studyFmtKey(plan.targetDate)+') já passou. Edite o plano e escolha uma nova data para recalcular o ritmo.</p>';
+    }
+  }
+  html+='</div>';
+  return html;
+}
+function studyPlanCardHtml(plan){
+  var pct=studyProgress(plan);
+  var next=studyNextSession(plan);
+  var streak=studyStreak(plan);
+  var html='<div class="study-plan" data-plan="'+studyEsc(plan.id)+'">';
+  html+='<h3>'+studyEsc(plan.name)+'</h3>';
+  if(plan.goal)html+='<p class="muted" style="margin:0">'+studyEsc(plan.goal)+'</p>';
+  html+='<div class="study-meta"><span class="pill">'+studyEsc(STUDY_LEVELS[plan.level]||'Iniciante')+'</span>'
+    +'<span class="pill">'+studyEsc((plan.days||[]).map(studyDayShort).join(' · '))+(plan.time?' · '+studyEsc(plan.time):'')+'</span>'
+    +'<span class="pill">'+studyFmtDur(studyWeeklyMin(plan))+'/semana</span>'
+    +(plan.targetDate?'<span class="pill amber">Meta: '+studyFmtKey(plan.targetDate)+'</span>':'')
+    +'<span class="pill">'+(plan.sessions||[]).length+' sessão(ões)'+(streak>1?' · sequência de '+streak:'')+'</span></div>';
+  html+='<div class="progress" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso dos tópicos"><i style="width:'+pct+'%"></i></div>';
+  html+='<p class="small muted" style="margin:0">'+((plan.topics||[]).length?('Tópicos: '+(plan.topics||[]).filter(function(t){return t.done}).length+' de '+(plan.topics||[]).length+' ('+pct+'%)'):'Sem tópicos cadastrados — edite o plano para adicionar.')+(next?' · Próxima sessão: <strong>'+studyEsc(next.label)+'</strong>':'')+'</p>';
+  if(studyView.confirmDelId===plan.id){
+    html+='<div class="study-confirm"><strong>Excluir o plano “'+studyEsc(plan.name)+'”?</strong><p class="small muted" style="margin:6px 0 10px">Os tópicos, o progresso e o histórico de sessões desse plano serão apagados da sua conta neste aparelho.</p><div class="row"><button class="btn danger" type="button" data-act="del-confirm">Sim, excluir</button><button class="btn secondary" type="button" data-act="del-cancel">Manter o plano</button></div></div>';
+  }else{
+    html+='<div class="row" style="margin-top:12px"><button class="btn" type="button" data-act="open">Abrir</button>'
+      +(studyStudiedToday(plan)?'<button class="btn secondary" type="button" data-act="undo-today">✓ Estudado hoje (desfazer)</button>':'<button class="btn amber" type="button" data-act="studied">Estudei hoje</button>')
+      +'<button class="btn secondary" type="button" data-act="edit">Editar</button><button class="btn danger" type="button" data-act="del">Excluir</button></div>';
+  }
+  html+='</div>';
+  return html;
+}
+function studyDetailHtml(plan){
+  var pct=studyProgress(plan);
+  var next=studyNextSession(plan);
+  var streak=studyStreak(plan);
+  var todayDow=new Date().getDay();
+  var html='<div class="row" style="margin-top:16px"><button class="btn secondary" type="button" data-act="back">← Meus planos</button><span class="spacer"></span>'
+    +'<button class="btn secondary" type="button" data-act="edit">Editar plano</button><button class="btn danger" type="button" data-act="del">Excluir</button></div>';
+  html+='<h3 style="font-size:1.5rem;margin:14px 0 2px">'+studyEsc(plan.name)+'</h3>';
+  if(plan.goal)html+='<p class="muted" style="margin:0">Objetivo: '+studyEsc(plan.goal)+'</p>';
+  html+=studySummaryHtml(plan);
+  html+='<div class="kpi"><div><span class="muted small">Horas por semana</span><b>'+studyFmtDur(studyWeeklyMin(plan))+'</b></div>'
+    +'<div><span class="muted small">Sessões registradas</span><b>'+(plan.sessions||[]).length+'</b></div>'
+    +'<div><span class="muted small">Sequência nos dias marcados</span><b>'+streak+(streak===1?' sessão':' sessões')+'</b></div></div>';
+  html+='<h3 style="margin-top:20px">Sua grade da semana</h3><div class="study-week">';
+  STUDY_DAYS.forEach(function(d){
+    var on=(plan.days||[]).indexOf(d.v)>=0;
+    html+='<div class="study-day'+(on?' on':'')+(d.v===todayDow?' today':'')+'"><b>'+studyEsc(d.short)+(d.v===todayDow?' · hoje':'')+'</b>'
+      +(on?'<span>'+(plan.time?studyEsc(plan.time)+' · ':'')+studyFmtDur(plan.minutes)+'</span><span>'+studyEsc(plan.name)+'</span>':'<span>Descanso</span>')
+      +'</div>';
+  });
+  html+='</div>';
+  html+='<p class="small muted" style="margin-top:0">'+(next?('Próxima sessão: <strong>'+studyEsc(next.label)+'</strong> — '+studyFmtDur(plan.minutes)+' de '+studyEsc(plan.name)+'.'):'Escolha dias da semana no plano para montar a grade.')+'</p>';
+  html+='<div class="row" style="margin-top:12px">'
+    +(studyStudiedToday(plan)
+      ?'<button class="btn secondary" type="button" data-act="undo-today">✓ Você já estudou hoje — desfazer registro</button>'
+      :'<button class="btn amber" type="button" data-act="studied">Estudei hoje ✓</button>')
+    +'<span class="small muted" role="status" data-study-msg></span></div>';
+  html+='<h3 style="margin-top:22px">Tópicos do plano — '+pct+'% concluído</h3>';
+  html+='<div class="progress" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso dos tópicos"><i style="width:'+pct+'%"></i></div>';
+  if((plan.topics||[]).length){
+    (plan.topics||[]).forEach(function(t,i){
+      html+='<label class="study-topic'+(t.done?' done':'')+'"><input type="checkbox" data-topic="'+i+'" aria-label="Marcar tópico '+studyEsc(t.t)+' como concluído"'+(t.done?' checked':'')+'><span>'+(i+1)+'. '+studyEsc(t.t)+'</span></label>';
+    });
+  }else{
+    html+='<p class="muted small">Nenhum tópico ainda. Toque em “Editar plano” e liste os tópicos/etapas, um por linha — eles viram esta lista para você ir marcando.</p>';
+  }
+  var sessions=(plan.sessions||[]).slice().sort().reverse();
+  html+='<h3 style="margin-top:22px">Histórico de sessões</h3>';
+  if(sessions.length){
+    html+='<p class="small muted" style="margin-top:0">'+sessions.length+' sessão(ões) registrada(s)'+(streak>1?', com sequência atual de '+streak+' nos dias marcados':'')+'. Últimas sessões:</p><ul class="study-history">';
+    sessions.slice(0,10).forEach(function(k){
+      var p=k.split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);
+      html+='<li>'+studyEsc(studyDayLabel(d.getDay()))+', '+studyFmtKey(k)+(k===studyToday()?' (hoje)':'')+' — '+studyFmtDur(plan.minutes)+'</li>';
+    });
+    html+='</ul>';
+  }else{
+    html+='<p class="muted small">Nenhuma sessão registrada ainda. Estudou hoje? Toque em “Estudei hoje” e comece a sua sequência.</p>';
+  }
+  if(studyView.confirmDelId===plan.id){
+    html+='<div class="study-confirm"><strong>Excluir o plano “'+studyEsc(plan.name)+'”?</strong><p class="small muted" style="margin:6px 0 10px">Os tópicos, o progresso e o histórico de sessões desse plano serão apagados da sua conta neste aparelho.</p><div class="row"><button class="btn danger" type="button" data-act="del-confirm">Sim, excluir</button><button class="btn secondary" type="button" data-act="del-cancel">Manter o plano</button></div></div>';
+  }
+  return html;
+}
+function studyBindActions(root,plan){
+  if(!root)return;
+  root.querySelectorAll('[data-act]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var act=btn.getAttribute('data-act');
+      if(act==='open'){studyView.mode='detail';studyView.openId=plan.id;studyView.confirmDelId=null;renderStudy();studyScrollToCard()}
+      else if(act==='back'){studyView.mode='list';studyView.openId=null;studyView.confirmDelId=null;renderStudy()}
+      else if(act==='edit'){openStudyForm(plan)}
+      else if(act==='del'){studyView.confirmDelId=plan.id;renderStudy()}
+      else if(act==='del-cancel'){studyView.confirmDelId=null;renderStudy()}
+      else if(act==='del-confirm'){
+        state.studyPlans=studyPlans().filter(function(x){return x.id!==plan.id});
+        studyView.confirmDelId=null;studyView.mode='list';studyView.openId=null;
+        saveLocal();renderStudy();showAddToast('Plano de estudo excluído');
+      }
+      else if(act==='studied'){
+        if(!Array.isArray(plan.sessions))plan.sessions=[];
+        if(plan.sessions.indexOf(studyToday())<0)plan.sessions.push(studyToday());
+        saveLocal();renderStudy();showAddToast('✓ Sessão de hoje registrada — parabéns'+(firstName()?', '+firstName():'')+'!');
+      }
+      else if(act==='undo-today'){
+        plan.sessions=(plan.sessions||[]).filter(function(k){return k!==studyToday()});
+        saveLocal();renderStudy();showAddToast('Registro de hoje desfeito');
+      }
+    });
+  });
+  root.querySelectorAll('[data-topic]').forEach(function(cb){
+    cb.addEventListener('change',function(){
+      var i=+cb.getAttribute('data-topic');
+      if(plan.topics&&plan.topics[i]){plan.topics[i].done=cb.checked;saveLocal();renderStudy();
+        if(cb.checked)showAddToast('✓ Tópico concluído — '+studyProgress(plan)+'% do plano');}
+    });
+  });
+}
+function studyScrollToCard(){var c=$('studyCard');if(c&&c.scrollIntoView)c.scrollIntoView({behavior:'smooth',block:'start'})}
+function renderStudy(){
+  var listWrap=$('studyListWrap'),form=$('studyForm'),detail=$('studyDetail');
+  if(!listWrap||!form||!detail)return;
+  var plans=studyPlans();
+  var n=firstName();
+  var title=$('studyTitle');if(title)title.textContent=n?('Estudo — seus planos de estudo, '+n):'Estudo — monte seus planos de estudo';
+  var tp=$('studyTotalPlans');if(tp)tp.textContent=plans.length;
+  var th=$('studyTotalHours');if(th)th.textContent=studyFmtDur(plans.reduce(function(s,x){return s+studyWeeklyMin(x)},0));
+  var ts=$('studyTotalSessions');if(ts)ts.textContent=plans.reduce(function(s,x){return s+(x.sessions||[]).length},0);
+  var empty=$('studyEmpty');
+  if(empty){
+    empty.style.display=plans.length?'none':'block';
+    var et=$('studyEmptyTitle');if(et)et.textContent=n?('Nenhum plano de estudo ainda, '+n):'Nenhum plano de estudo ainda';
+    var ex=$('studyEmptyText');if(ex)ex.textContent=(n?n+', comece':'Comece')+' nomeando o que você quer estudar — Inglês, um concurso, Programação — e o app monta a sua grade da semana, os tópicos e o acompanhamento dia a dia. Dá para criar vários planos, um para cada estudo.';
+  }
+  var list=$('studyList');
+  if(list){
+    list.innerHTML=plans.map(studyPlanCardHtml).join('');
+    plans.forEach(function(plan){
+      var el=list.querySelector('[data-plan="'+plan.id+'"]');
+      if(el)studyBindActions(el,plan);
+    });
+  }
+  if(studyView.mode==='detail'){
+    var plan=studyById(studyView.openId);
+    if(!plan){studyView.mode='list';studyView.openId=null}
+    else{
+      listWrap.style.display='none';form.style.display='none';detail.style.display='block';
+      detail.innerHTML=studyDetailHtml(plan);
+      studyBindActions(detail,plan);
+      return;
+    }
+  }
+  if(studyView.mode==='form'){
+    listWrap.style.display='none';detail.style.display='none';form.style.display='block';
+    return;
+  }
+  detail.style.display='none';form.style.display='none';listWrap.style.display='block';
+}
+function studySyncChips(){
+  var daysBox=$('stDays');
+  if(daysBox)daysBox.querySelectorAll('[data-day]').forEach(function(b){
+    var on=studyView.formDays.indexOf(+b.getAttribute('data-day'))>=0;
+    b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');
+  });
+  var mBox=$('stMethods');
+  if(mBox)mBox.querySelectorAll('[data-method]').forEach(function(b){
+    var on=studyView.formMethods.indexOf(b.getAttribute('data-method'))>=0;
+    b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');
+  });
+}
+function openStudyForm(plan){
+  studyView.mode='form';studyView.editId=plan?plan.id:null;studyView.confirmDelId=null;
+  var t=$('studyFormTitle');if(t)t.textContent=plan?('Editar plano — '+plan.name):'Novo plano de estudo';
+  var sub=$('stSubmit');if(sub)sub.textContent=plan?'Salvar alterações do plano':'Salvar e montar meu plano';
+  $('stName').value=plan?plan.name:'';
+  $('stGoal').value=plan?(plan.goal||''):'';
+  $('stLevel').value=plan?(plan.level||'iniciante'):'iniciante';
+  $('stTarget').value=plan?(plan.targetDate||''):'';
+  $('stMinutes').value=String(plan?(plan.minutes||30):30);
+  $('stTime').value=plan?(plan.time||'19:00'):'19:00';
+  $('stResources').value=plan?(plan.resources||''):'';
+  $('stTopics').value=plan?(plan.topics||[]).map(function(x){return x.t}).join('\n'):'';
+  $('stTopicAdd').value='';
+  var msg=$('stFormMsg');if(msg)msg.textContent='';
+  studyView.formDays=plan?(plan.days||[]).slice():[1,3,5];
+  studyView.formMethods=plan?(plan.methods||[]).slice():[];
+  studySyncChips();
+  renderStudy();
+  studyScrollToCard();
+  var nameInput=$('stName');if(nameInput&&!plan)nameInput.focus();
+}
+(function initStudy(){
+  var daysBox=$('stDays'),mBox=$('stMethods');
+  if(daysBox){
+    daysBox.innerHTML=STUDY_DAYS.map(function(d){return '<button class="study-chip" type="button" data-day="'+d.v+'" aria-pressed="false">'+studyEsc(d.short)+'</button>'}).join('');
+    daysBox.querySelectorAll('[data-day]').forEach(function(b){
+      b.addEventListener('click',function(){
+        var v=+b.getAttribute('data-day');var i=studyView.formDays.indexOf(v);
+        if(i>=0)studyView.formDays.splice(i,1);else studyView.formDays.push(v);
+        studySyncChips();
+      });
+    });
+  }
+  if(mBox){
+    mBox.innerHTML=STUDY_METHODS.map(function(m){return '<button class="study-chip" type="button" data-method="'+studyEsc(m)+'" aria-pressed="false">'+studyEsc(m)+'</button>'}).join('');
+    mBox.querySelectorAll('[data-method]').forEach(function(b){
+      b.addEventListener('click',function(){
+        var v=b.getAttribute('data-method');var i=studyView.formMethods.indexOf(v);
+        if(i>=0)studyView.formMethods.splice(i,1);else studyView.formMethods.push(v);
+        studySyncChips();
+      });
+    });
+  }
+  var newBtn=$('studyNewBtn');if(newBtn)newBtn.addEventListener('click',function(){openStudyForm(null)});
+  var firstBtn=$('studyFirstBtn');if(firstBtn)firstBtn.addEventListener('click',function(){openStudyForm(null)});
+  var cancel=$('stCancel');if(cancel)cancel.addEventListener('click',function(){
+    studyView.mode=studyView.editId?'detail':'list';
+    if(studyView.editId)studyView.openId=studyView.editId;
+    studyView.editId=null;renderStudy();
+  });
+  var addBtn=$('stTopicAddBtn');
+  function addTopicLine(){
+    var input=$('stTopicAdd'),area=$('stTopics');
+    var v=(input.value||'').trim();if(!v)return;
+    area.value=(area.value.trim()?area.value.replace(/\s+$/,'')+'\n':'')+v;
+    input.value='';input.focus();
+  }
+  if(addBtn)addBtn.addEventListener('click',addTopicLine);
+  var addInput=$('stTopicAdd');
+  if(addInput)addInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addTopicLine()}});
+  var form=$('studyForm');
+  if(form)form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=($('stName').value||'').trim();
+    var msg=$('stFormMsg');
+    if(!name){if(msg)msg.textContent='Dê um nome ao que você está estudando para montar o plano.';$('stName').focus();return}
+    if(!studyView.formDays.length){if(msg)msg.textContent='Escolha pelo menos um dia da semana de estudo.';return}
+    var existing=studyView.editId?studyById(studyView.editId):null;
+    var doneByText={};
+    if(existing)(existing.topics||[]).forEach(function(t){doneByText[t.t.toLowerCase()]=!!t.done});
+    var topics=($('stTopics').value||'').split('\n').map(function(x){return x.trim()}).filter(Boolean)
+      .map(function(t){return{t:t,done:!!doneByText[t.toLowerCase()]}});
+    var data={
+      name:name,
+      goal:($('stGoal').value||'').trim(),
+      level:$('stLevel').value||'iniciante',
+      targetDate:$('stTarget').value||'',
+      days:studyView.formDays.slice().sort(function(a,b){return ((a+6)%7)-((b+6)%7)}),
+      minutes:+$('stMinutes').value||30,
+      time:$('stTime').value||'',
+      methods:studyView.formMethods.slice(),
+      resources:($('stResources').value||'').trim(),
+      topics:topics
+    };
+    var plan;
+    if(existing){
+      Object.keys(data).forEach(function(k){existing[k]=data[k]});
+      plan=existing;
+    }else{
+      plan=data;
+      plan.id='estudo-'+Date.now().toString(36)+'-'+Math.floor(Math.random()*1e6).toString(36);
+      plan.sessions=[];
+      plan.createdAt=studyToday();
+      studyPlans().push(plan);
+    }
+    saveLocal();
+    studyView.mode='detail';studyView.openId=plan.id;studyView.editId=null;
+    renderStudy();
+    showAddToast(existing?'✓ Plano de estudo atualizado':'✓ Plano de '+plan.name+' criado'+(firstName()?', '+firstName():'')+'!');
+    studyScrollToCard();
+  });
+})();
+
 /* Subtópicos — Opção 1: sub-abas no topo de cada aba */
-var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Ikigai'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Vida','Profissão','Saúde — o físico','Saúde por inteiro','Projetos — ideias','Meus projetos'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência']};
+var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Ikigai'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Vida','Profissão','Saúde — o físico','Saúde por inteiro','Projetos — ideias','Meus projetos','Estudo'],'panel-jogos':['Benefícios','Biblioteca de Jogos'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência']};
 function splitLivrosCard(){var form=$('bookForm');if(!form)return;var card=form.parentElement;if(!card||!card.classList.contains('card'))return;var cardAdd=document.createElement('div');cardAdd.className='card';card.parentElement.insertBefore(cardAdd,card.nextSibling);cardAdd.appendChild(form);var cardList=document.createElement('div');cardList.className='card';card.parentElement.insertBefore(cardList,cardAdd.nextSibling);var title=$('myBooksTitle');if(title)cardList.appendChild(title);var mb=$('myBooks');if(mb){var prev=mb.previousElementSibling;if(prev&&prev.tagName==='P')cardList.appendChild(prev);cardList.appendChild(mb)}}
 function subtabLabel(card,i,panelId){var map=SUBTAB_LABELS[panelId];if(map&&map[i])return map[i];var h=card.querySelector('h2,h3');if(!h)return 'Tópico '+(i+1);var t=h.textContent.trim();if(t.length>30)t=t.split('—')[0].trim();return t}
-function initSubtabs(){splitLivrosCard();document.querySelectorAll('section.panel').forEach(function(panel){var cards=Array.prototype.filter.call(panel.children,function(el){return el.classList&&el.classList.contains('card')});if(cards.length<2)return;var nav=document.createElement('div');nav.className='subtabs';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','Subtópicos desta aba');cards.forEach(function(card,i){var btn=document.createElement('button');btn.type='button';btn.className='subtab'+(i===0?' on':'');btn.textContent=subtabLabel(card,i,panel.id);btn.setAttribute('role','tab');btn.addEventListener('click',function(){cards.forEach(function(c,j){c.style.display=(j===i?'':'none');nav.children[j].classList.toggle('on',j===i)});window.scrollTo({top:0,behavior:'smooth'})});nav.appendChild(btn);if(i>0)card.style.display='none'});panel.insertBefore(nav,panel.firstChild)})}
+function initSubtabs(){splitLivrosCard();document.querySelectorAll('section.panel').forEach(function(panel){var cards=Array.prototype.filter.call(panel.children,function(el){return el.classList&&el.classList.contains('card')});if(cards.length<2)return;var nav=document.createElement('div');nav.className='subtabs';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','Subtópicos desta aba');cards.forEach(function(card,i){var btn=document.createElement('button');btn.type='button';btn.className='subtab'+(i===0?' on':'');btn.textContent=subtabLabel(card,i,panel.id);btn.setAttribute('role','tab');btn.setAttribute('aria-selected',i===0?'true':'false');btn.addEventListener('click',function(){cards.forEach(function(c,j){c.style.display=(j===i?'':'none');nav.children[j].classList.toggle('on',j===i);nav.children[j].setAttribute('aria-selected',j===i?'true':'false')});window.scrollTo({top:0,behavior:'smooth'})});nav.appendChild(btn);if(i>0)card.style.display='none'});panel.insertBefore(nav,panel.firstChild)})}
 /* Init */
 initSubtabs();
 (function(){var panel=$('panel-sonhos');if(panel){var nav=panel.querySelector('.subtabs');if(nav)Array.prototype.forEach.call(nav.children,function(btn,i){btn.addEventListener('click',function(){sonhosView=(i===1)?'ikigai':'dreams';syncSonhosNav()})})}setSonhosView('dreams')})();
-recomputePrefs();renderRuleEditor();finCalc();renderDreams();renderIkigai();renderExpenses();renderDebtors();renderApps();goalCalc();renderCatalog();renderBooks();renderCal();renderHabits();renderPerf();renderPrimicia();renderInfo();renderFavs();stats();renderTaste();renderPersonal();initAuth();
+recomputePrefs();renderRuleEditor();finCalc();renderDreams();renderIkigai();renderExpenses();renderDebtors();renderApps();goalCalc();renderCatalog();renderBooks();renderCal();renderHabits();renderPerf();if(typeof renderStudy==='function')renderStudy();renderPrimicia();renderInfo();renderFavs();stats();renderTaste();renderPersonal();initAuth();
 if(isStandalone()){hideInstallButtons();setPwaStatus('App instalado neste aparelho — abrindo como aplicativo.')}
 loadLatestNews();
 registerServiceWorker();
+</script>
+<script>
+/* Cadê Minha Foto? — incorporado na Biblioteca de Jogos (aba Jogos).
+   Progresso e foto salvos por login, neste aparelho. */
+      (function () {
+        "use strict";
+
+        /* 90 fases, 30 por nível: 1-30 Fácil 5x5, 31-60 Normal 7x7,
+           61-90 Difícil 9x9. "regioes" é a grade de regiões coloridas;
+           "solucao" é a coluna da peça em cada linha (usada só
+           internamente, nunca exibida). Cada fase tem solução única. */
+        var FASES = [{"fase":1,"dificuldade":"Fácil","tamanho":5,"regioes":["10000","11000","11002","31102","44444"],"solucao":[3,1,4,0,2]},{"fase":2,"dificuldade":"Fácil","tamanho":5,"regioes":["00011","00011","00211","33111","34444"],"solucao":[1,4,2,0,3]},{"fase":3,"dificuldade":"Fácil","tamanho":5,"regioes":["11100","22111","22231","24433","24444"],"solucao":[4,2,0,3,1]},{"fase":4,"dificuldade":"Fácil","tamanho":5,"regioes":["11203","12203","14233","44433","44443"],"solucao":[3,0,2,4,1]},{"fase":5,"dificuldade":"Fácil","tamanho":5,"regioes":["00002","01332","11332","13322","44333"],"solucao":[3,1,4,2,0]},{"fase":6,"dificuldade":"Fácil","tamanho":5,"regioes":["10000","10300","33302","33342","33344"],"solucao":[2,0,4,1,3]},{"fase":7,"dificuldade":"Fácil","tamanho":5,"regioes":["10022","13022","13022","33022","33224"],"solucao":[2,0,3,1,4]},{"fase":8,"dificuldade":"Fácil","tamanho":5,"regioes":["11002","11102","10002","13002","13444"],"solucao":[2,0,4,1,3]},{"fase":9,"dificuldade":"Fácil","tamanho":5,"regioes":["11000","11100","11002","13042","13042"],"solucao":[2,0,4,1,3]},{"fase":10,"dificuldade":"Fácil","tamanho":5,"regioes":["00044","20114","24444","22433","24444"],"solucao":[1,3,0,4,2]},{"fase":11,"dificuldade":"Fácil","tamanho":5,"regioes":["10011","11111","21114","23314","33444"],"solucao":[1,3,0,2,4]},{"fase":12,"dificuldade":"Fácil","tamanho":5,"regioes":["11000","11222","31124","31224","11444"],"solucao":[4,1,3,0,2]},{"fase":13,"dificuldade":"Fácil","tamanho":5,"regioes":["13000","13330","33220","33422","33444"],"solucao":[2,0,3,1,4]},{"fase":14,"dificuldade":"Fácil","tamanho":5,"regioes":["20014","20114","22334","33344","33444"],"solucao":[1,3,0,2,4]},{"fase":15,"dificuldade":"Fácil","tamanho":5,"regioes":["00001","00011","20223","22243","24443"],"solucao":[1,3,0,4,2]},{"fase":16,"dificuldade":"Fácil","tamanho":5,"regioes":["00000","13000","13002","33332","44442"],"solucao":[2,0,4,1,3]},{"fase":17,"dificuldade":"Fácil","tamanho":5,"regioes":["22011","22111","24133","44433","44444"],"solucao":[2,4,0,3,1]},{"fase":18,"dificuldade":"Fácil","tamanho":5,"regioes":["00111","30111","31112","33142","33144"],"solucao":[0,2,4,1,3]},{"fase":19,"dificuldade":"Fácil","tamanho":5,"regioes":["00011","22231","32231","33331","44333"],"solucao":[2,4,1,3,0]},{"fase":20,"dificuldade":"Fácil","tamanho":5,"regioes":["11100","11222","11224","33444","44444"],"solucao":[4,1,3,0,2]},{"fase":21,"dificuldade":"Fácil","tamanho":5,"regioes":["00022","01112","11422","13422","13444"],"solucao":[0,2,4,1,3]},{"fase":22,"dificuldade":"Fácil","tamanho":5,"regioes":["00000","00100","11112","13322","33344"],"solucao":[0,2,4,1,3]},{"fase":23,"dificuldade":"Fácil","tamanho":5,"regioes":["20011","22011","22044","22334","22234"],"solucao":[1,3,0,2,4]},{"fase":24,"dificuldade":"Fácil","tamanho":5,"regioes":["11302","11332","11322","43322","43222"],"solucao":[3,1,4,2,0]},{"fase":25,"dificuldade":"Fácil","tamanho":5,"regioes":["00111","22211","24213","24113","24444"],"solucao":[1,3,0,4,2]},{"fase":26,"dificuldade":"Fácil","tamanho":5,"regioes":["00000","22111","22333","43333","43333"],"solucao":[2,4,1,3,0]},{"fase":27,"dificuldade":"Fácil","tamanho":5,"regioes":["11000","11110","24000","44333","44433"],"solucao":[4,2,0,3,1]},{"fase":28,"dificuldade":"Fácil","tamanho":5,"regioes":["00011","00011","02011","22243","24443"],"solucao":[0,3,1,4,2]},{"fase":29,"dificuldade":"Fácil","tamanho":5,"regioes":["11103","11203","13233","13333","44443"],"solucao":[3,0,2,4,1]},{"fase":30,"dificuldade":"Fácil","tamanho":5,"regioes":["11100","12133","42233","42233","44233"],"solucao":[3,0,2,4,1]},{"fase":31,"dificuldade":"Normal","tamanho":7,"regioes":["0000011","0000111","0020011","0222333","0002334","5053334","5556633"],"solucao":[1,5,2,4,6,0,3]},{"fase":32,"dificuldade":"Normal","tamanho":7,"regioes":["0002222","1022255","1003225","0043255","4442225","4552555","4455566"],"solucao":[2,0,5,3,1,4,6]},{"fase":33,"dificuldade":"Normal","tamanho":7,"regioes":["2222000","1112220","1311220","1312220","1333440","3335540","6666644"],"solucao":[6,2,4,1,5,3,0]},{"fase":34,"dificuldade":"Normal","tamanho":7,"regioes":["0000012","0001112","0111222","0031224","3333524","3663526","3666666"],"solucao":[0,3,5,2,6,4,1]},{"fase":35,"dificuldade":"Normal","tamanho":7,"regioes":["1111000","3111002","3111112","3313222","4333332","4355532","6655555"],"solucao":[5,2,6,3,0,4,1]},{"fase":36,"dificuldade":"Normal","tamanho":7,"regioes":["1133330","1113330","2411333","2455355","4455555","4555655","6666655"],"solucao":[6,2,0,4,1,5,3]},{"fase":37,"dificuldade":"Normal","tamanho":7,"regioes":["4444200","4114200","1144240","3144444","3114444","6111145","6611445"],"solucao":[5,2,4,0,3,6,1]},{"fase":38,"dificuldade":"Normal","tamanho":7,"regioes":["1000244","1120224","3322224","3222544","3335544","3635545","6666555"],"solucao":[3,1,5,0,6,4,2]},{"fase":39,"dificuldade":"Normal","tamanho":7,"regioes":["0000022","1100002","5000002","5503322","5556644","5555646","5555666"],"solucao":[2,0,6,3,5,1,4]},{"fase":40,"dificuldade":"Normal","tamanho":7,"regioes":["1110022","1112222","1113252","1443255","1452255","1455555","6655555"],"solucao":[4,2,6,3,1,5,0]},{"fase":41,"dificuldade":"Normal","tamanho":7,"regioes":["1002222","1022222","3032242","3335542","3555546","3355666","3555566"],"solucao":[2,0,4,1,5,3,6]},{"fase":42,"dificuldade":"Normal","tamanho":7,"regioes":["0000011","2222213","5552233","5442433","5444466","5454446","5555666"],"solucao":[1,5,3,6,2,0,4]},{"fase":43,"dificuldade":"Normal","tamanho":7,"regioes":["1111000","1100020","3130420","3334444","3533444","3555454","6555555"],"solucao":[4,1,5,2,6,3,0]},{"fase":44,"dificuldade":"Normal","tamanho":7,"regioes":["3300122","3331122","3433222","3444444","6644455","6646555","6666666"],"solucao":[2,4,6,0,3,5,1]},{"fase":45,"dificuldade":"Normal","tamanho":7,"regioes":["3311000","3311100","3331200","3441455","3344445","6336645","6666655"],"solucao":[5,2,4,0,3,6,1]},{"fase":46,"dificuldade":"Normal","tamanho":7,"regioes":["2222200","1222200","1112220","5312200","5312400","5552466","5222446"],"solucao":[5,0,3,1,4,2,6]},{"fase":47,"dificuldade":"Normal","tamanho":7,"regioes":["2200011","2221011","2421111","2441311","4444511","4445511","4444556"],"solucao":[2,5,0,4,1,3,6]},{"fase":48,"dificuldade":"Normal","tamanho":7,"regioes":["0055552","3111152","3333352","3363555","3466655","6465655","6665555"],"solucao":[0,4,6,3,1,5,2]},{"fase":49,"dificuldade":"Normal","tamanho":7,"regioes":["0000000","1055000","1055200","1355222","3355524","5556664","5555566"],"solucao":[3,0,4,1,6,2,5]},{"fase":50,"dificuldade":"Normal","tamanho":7,"regioes":["1110002","1166022","6666022","6336222","6662224","6564444","5566444"],"solucao":[4,0,5,2,6,1,3]},{"fase":51,"dificuldade":"Normal","tamanho":7,"regioes":["2222303","1123303","4223333","4263353","4465553","4665655","6666655"],"solucao":[5,0,2,4,1,6,3]},{"fase":52,"dificuldade":"Normal","tamanho":7,"regioes":["4000111","4211111","4266133","4261113","4465133","6465533","6665333"],"solucao":[3,5,1,6,0,4,2]},{"fase":53,"dificuldade":"Normal","tamanho":7,"regioes":["3002221","3332221","6322222","6322444","6224455","6626655","6666665"],"solucao":[2,6,4,1,3,5,0]},{"fase":54,"dificuldade":"Normal","tamanho":7,"regioes":["1100222","1120222","2222222","6222533","6224553","6264553","6664555"],"solucao":[2,0,4,6,3,5,1]},{"fase":55,"dificuldade":"Normal","tamanho":7,"regioes":["2200222","2202211","2202221","3222211","3332264","3555564","3356664"],"solucao":[2,5,3,0,6,1,4]},{"fase":56,"dificuldade":"Normal","tamanho":7,"regioes":["0001222","0111112","0312212","3322222","3344522","3555552","5555662"],"solucao":[2,4,6,0,3,1,5]},{"fase":57,"dificuldade":"Normal","tamanho":7,"regioes":["1111100","1111110","1221000","1241330","4444430","4444335","6633335"],"solucao":[5,3,1,4,2,6,0]},{"fase":58,"dificuldade":"Normal","tamanho":7,"regioes":["0000000","0020011","0022011","0222231","4226631","4554661","4444666"],"solucao":[1,6,3,5,0,2,4]},{"fase":59,"dificuldade":"Normal","tamanho":7,"regioes":["3311000","3311111","2333333","2433233","2433233","2255266","2222226"],"solucao":[4,2,0,5,1,3,6]},{"fase":60,"dificuldade":"Normal","tamanho":7,"regioes":["0000000","0000001","0042011","0442031","0444531","0664541","0064441"],"solucao":[0,6,3,5,1,4,2]},{"fase":61,"dificuldade":"Difícil","tamanho":9,"regioes":["222222200","211110007","226610777","222633347","266633447","266553477","266655577","222665557","666688557"],"solucao":[7,2,0,4,6,3,1,8,5]},{"fase":62,"dificuldade":"Difícil","tamanho":9,"regioes":["155550422","115330422","555334422","533334444","533777774","563377777","566378778","667778778","667778888"],"solucao":[5,1,7,3,8,0,2,4,6]},{"fase":63,"dificuldade":"Difícil","tamanho":9,"regioes":["111000022","111100002","111102022","314122222","364444242","664554244","666554444","886655477","885557777"],"solucao":[6,3,5,0,7,4,2,8,1]},{"fase":64,"dificuldade":"Difícil","tamanho":9,"regioes":["600000211","632222221","633322222","633332442","666633442","657633422","757633444","777633444","788666664"],"solucao":[5,8,6,4,7,1,3,0,2]},{"fase":65,"dificuldade":"Difícil","tamanho":9,"regioes":["333330011","323233313","323222333","322233333","462236353","463336553","463666555","466685587","448888887"],"solucao":[5,7,1,4,0,6,3,8,2]},{"fase":66,"dificuldade":"Difícil","tamanho":9,"regioes":["200000001","222220001","220000405","223040405","333344405","336334455","366344485","363377885","666668885"],"solucao":[3,8,0,2,5,7,1,4,6]},{"fase":67,"dificuldade":"Difícil","tamanho":9,"regioes":["220000111","200111161","222211361","255111366","554416666","511116888","877886688","887888688","888888888"],"solucao":[4,8,1,6,3,0,5,2,7]},{"fase":68,"dificuldade":"Difícil","tamanho":9,"regioes":["333000000","133000000","113000020","133300022","446333322","486333555","486663555","885566577","888555555"],"solucao":[5,0,7,3,1,6,4,8,2]},{"fase":69,"dificuldade":"Difícil","tamanho":9,"regioes":["442022221","452022221","452222231","455553331","444453331","455555311","555553366","755555568","777555888"],"solucao":[3,8,2,5,1,4,7,0,6]},{"fase":70,"dificuldade":"Difícil","tamanho":9,"regioes":["444100022","451102022","455552223","445555523","745775522","775575556","777777666","777777668","777776688"],"solucao":[4,2,5,8,1,3,6,0,7]},{"fase":71,"dificuldade":"Difícil","tamanho":9,"regioes":["111111100","111111175","211111775","213331775","273447775","677777775","666777775","677777777","666677888"],"solucao":[7,5,0,2,4,8,1,3,6]},{"fase":72,"dificuldade":"Difícil","tamanho":9,"regioes":["225505555","255505115","222555315","222275311","422275551","422275111","427775166","887755555","888855555"],"solucao":[4,7,2,6,0,5,8,3,1]},{"fase":73,"dificuldade":"Difícil","tamanho":9,"regioes":["122330044","122333447","222344447","333333347","553555347","555556777","555656677","656666777","666777788"],"solucao":[5,0,2,4,7,1,3,6,8]},{"fase":74,"dificuldade":"Difícil","tamanho":9,"regioes":["111000333","111203333","221200003","222233333","242223883","255588886","228888786","277778788","222277788"],"solucao":[5,2,0,6,1,3,8,4,7]},{"fase":75,"dificuldade":"Difícil","tamanho":9,"regioes":["000000111","004444441","322477441","327777744","328774444","888744455","668777445","688777745","888874445"],"solucao":[4,8,2,0,5,7,1,6,3]},{"fase":76,"dificuldade":"Difícil","tamanho":9,"regioes":["100122222","111111112","333141222","334141111","334441414","335544444","333566644","338887744","888888844"],"solucao":[1,5,7,0,8,2,4,6,3]},{"fase":77,"dificuldade":"Difícil","tamanho":9,"regioes":["001111113","551211313","511233333","555533373","555334373","583334377","886667377","866677777","888877777"],"solucao":[1,7,3,8,5,0,4,6,2]},{"fase":78,"dificuldade":"Difícil","tamanho":9,"regioes":["111000000","111102000","100002220","103000000","113005554","111105444","155555566","155875777","188877777"],"solucao":[3,0,6,2,8,5,7,4,1]},{"fase":79,"dificuldade":"Difícil","tamanho":9,"regioes":["333004122","333304122","337304422","737704424","777774444","777554848","776655888","777685888","777788888"],"solucao":[3,6,8,1,7,4,2,0,5]},{"fase":80,"dificuldade":"Difícil","tamanho":9,"regioes":["222222000","111122230","171112230","771112233","741722653","741766656","771768666","777788888","777888888"],"solucao":[6,2,5,8,1,7,4,0,3]},{"fase":81,"dificuldade":"Difícil","tamanho":9,"regioes":["000000001","203330331","203333333","443333553","444333353","443335553","744365555","774466855","766666855"],"solucao":[3,8,0,5,2,7,4,1,6]},{"fase":82,"dificuldade":"Difícil","tamanho":9,"regioes":["111100066","152335006","552335406","555335446","575555466","577558446","577788846","777777888","777777788"],"solucao":[5,0,2,4,6,3,8,1,7]},{"fase":83,"dificuldade":"Difícil","tamanho":9,"regioes":["111112200","122212222","222222772","444332772","454452277","555555277","555665577","885888777","888888887"],"solucao":[7,0,8,4,2,5,3,6,1]},{"fase":84,"dificuldade":"Difícil","tamanho":9,"regioes":["100022333","112222223","142423333","442433333","444444733","644555773","644777733","444777777","444448877"],"solucao":[3,1,4,7,2,5,0,8,6]},{"fase":85,"dificuldade":"Difícil","tamanho":9,"regioes":["200222113","222222213","222422233","222452233","224455553","224445533","224645333","724665555","724445885"],"solucao":[1,7,4,8,2,5,3,0,6]},{"fase":86,"dificuldade":"Difícil","tamanho":9,"regioes":["333333000","331333322","351113422","354443442","554444444","554444446","584447746","584847444","588888444"],"solucao":[6,2,7,0,4,1,8,5,3]},{"fase":87,"dificuldade":"Difícil","tamanho":9,"regioes":["222211400","252111444","252514444","755513348","755118848","775668888","777766688","777777668","777778888"],"solucao":[8,3,0,5,7,2,4,1,6]},{"fase":88,"dificuldade":"Difícil","tamanho":9,"regioes":["111111100","114113000","114113002","114433302","444432222","433332527","666333577","677377777","677778877"],"solucao":[7,3,8,4,1,6,0,2,5]},{"fase":89,"dificuldade":"Difícil","tamanho":9,"regioes":["222203331","222203111","222553114","222253554","222255544","255554444","666654447","555555547","555885555"],"solucao":[4,6,1,5,7,2,0,8,3]},{"fase":90,"dificuldade":"Difícil","tamanho":9,"regioes":["000000000","002200011","442200000","442233000","544260006","546666006","846666066","844776066","884766666"],"solucao":[6,8,3,5,2,0,7,4,1]}];
+
+        var CORES = [
+          "#ffd93d", "#6bcbef", "#ff9fb2", "#95d5a2", "#c3a6ff",
+          "#ffb26b", "#7fe0d4", "#f7a8e0", "#b8c7ff"
+        ];
+        var TOTAL_FASES = FASES.length; /* 90 */
+        var NIVEIS = [
+          { nome: "Fácil",   detalhe: "5×5 · fases 1 a 30",   cor: "#95d5a2", de: 1,  ate: 30 },
+          { nome: "Normal",  detalhe: "7×7 · fases 31 a 60",  cor: "#6bcbef", de: 31, ate: 60 },
+          { nome: "Difícil", detalhe: "9×9 · fases 61 a 90",  cor: "#ff9fb2", de: 61, ate: 90 }
+        ];
+
+        /* Dentro do app, progresso e foto são da conta logada neste
+           aparelho: a chave leva o login, nada é compartilhado entre
+           contas. O nome do avatar vem do usuário do app. */
+        var loginAtual = null;
+        var nomeUsuario = "";
+        function loginDoApp() {
+          return (window.state && state.profile && state.profile.login) || "";
+        }
+        function nomeDoApp() {
+          return ((window.state && state.profile && state.profile.name) || "").trim().slice(0, 40);
+        }
+        function chaveProgresso() { return "opp_cade_minha_foto_progresso_" + loginAtual; }
+        function chaveFoto() { return "opp_cade_minha_foto_foto_" + loginAtual; }
+
+        /* ---------- Peça padrão: gato desenhado em SVG ---------- */
+        function gatoSVG() {
+          return '<svg viewBox="0 0 100 100" role="img" aria-label="Gato">' +
+            '<path d="M22 38 L16 12 L42 26 Z" fill="#f59e42"/>' +
+            '<path d="M78 38 L84 12 L58 26 Z" fill="#f59e42"/>' +
+            '<path d="M25 33 L21 19 L36 27 Z" fill="#ffc4d1"/>' +
+            '<path d="M75 33 L79 19 L64 27 Z" fill="#ffc4d1"/>' +
+            '<circle cx="50" cy="56" r="34" fill="#ffa94d"/>' +
+            '<path d="M38 26 q3 6 0 11 M50 23 q3 6 0 11 M62 26 q3 6 0 11" stroke="#e07f2e" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+            '<circle cx="38" cy="54" r="4.5" fill="#2b2350"/>' +
+            '<circle cx="62" cy="54" r="4.5" fill="#2b2350"/>' +
+            '<path d="M46 64 h8 l-4 5 z" fill="#e5638c"/>' +
+            '<path d="M50 69 q0 5 -6 5 M50 69 q0 5 6 5" stroke="#2b2350" stroke-width="3" fill="none" stroke-linecap="round"/>' +
+            '<path d="M14 60 h16 M16 70 l15 -3 M86 60 H70 M84 70 l-15 -3" stroke="#2b2350" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>' +
+            '<circle cx="30" cy="66" r="5" fill="#ffb3c2" opacity=".8"/>' +
+            '<circle cx="70" cy="66" r="5" fill="#ffb3c2" opacity=".8"/>' +
+            '</svg>';
+        }
+        function xSVG() {
+          return '<svg class="mk-x" viewBox="0 0 24 24" aria-hidden="true">' +
+            '<path d="M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" fill="none"/></svg>';
+        }
+        function coracaoSVG(perdido) {
+          return '<svg viewBox="0 0 24 24" class="' + (perdido ? "mk-heart-lost" : "") + '" aria-hidden="true">' +
+            '<path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.6 6.7C19.5 16.1 12 21 12 21z" ' +
+            'fill="#ff5a76" transform="scale(.92) translate(1,0)"/></svg>';
+        }
+        function cadeadoSVG() {
+          return '<svg class="mk-lock" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4">' +
+            '<rect x="5" y="11" width="14" height="9" rx="2" fill="currentColor" stroke="none"/>' +
+            '<path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+        }
+        function checkSVG() {
+          return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">' +
+            '<path d="M4 12.5 L9.5 18 L20 6"/></svg>';
+        }
+
+        /* ---------- Estado salvo no navegador ---------- */
+        function lerJSON(chave, padrao) {
+          try {
+            var bruto = window.localStorage.getItem(chave);
+            return bruto ? JSON.parse(bruto) : padrao;
+          } catch (e) { return padrao; }
+        }
+        function salvar(chave, valor) {
+          try { window.localStorage.setItem(chave, valor); } catch (e) { /* sem espaço/permissão: segue sem salvar */ }
+        }
+        function apagar(chave) {
+          try { window.localStorage.removeItem(chave); } catch (e) {}
+        }
+
+        var progresso = { desbloqueada: 1, concluidas: [] };
+        var foto = null;
+
+        /* Carrega progresso e foto da conta logada (e o nome do app).
+           Chamado na abertura e sempre que a conta muda. */
+        function carregarUsuario() {
+          loginAtual = loginDoApp() || null;
+          nomeUsuario = nomeDoApp();
+          progresso = { desbloqueada: 1, concluidas: [] };
+          foto = null;
+          if (loginAtual) {
+            var salvo = lerJSON(chaveProgresso(), null);
+            if (salvo && typeof salvo.desbloqueada === "number" && Array.isArray(salvo.concluidas)) {
+              progresso = salvo;
+            }
+            try { foto = window.localStorage.getItem(chaveFoto()); } catch (e) { foto = null; }
+            if (foto && foto.indexOf("data:image/") !== 0) foto = null;
+          }
+          progresso.concluidas = progresso.concluidas.filter(function (n, i, lista) {
+            return Number.isInteger(n) && n >= 1 && n <= TOTAL_FASES && lista.indexOf(n) === i;
+          });
+          progresso.desbloqueada = Math.min(TOTAL_FASES, Math.max(1, progresso.desbloqueada));
+          progresso.concluidas.forEach(function (n) {
+            if (n < TOTAL_FASES && progresso.desbloqueada < n + 1) progresso.desbloqueada = n + 1;
+          });
+        }
+
+        function salvarProgresso() {
+          if (!loginAtual) return;
+          salvar(chaveProgresso(), JSON.stringify(progresso));
+        }
+        function faseConcluida(n) { return progresso.concluidas.indexOf(n) !== -1; }
+        function faseLiberada(n) { return n <= progresso.desbloqueada; }
+        function proximaFaseParaJogar() {
+          for (var n = 1; n <= TOTAL_FASES; n++) {
+            if (faseLiberada(n) && !faseConcluida(n)) return n;
+          }
+          return TOTAL_FASES;
+        }
+
+        /* ---------- Elementos ---------- */
+        function $(id) { return document.getElementById(id); }
+        var telaMapa = $("mk-screen-map"), telaJogo = $("mk-screen-game");
+        var overlay = $("mk-overlay");
+
+        /* ---------- Peça (foto ou gato) ---------- */
+        function pecaHTML() {
+          if (foto) return '<img src="' + foto + '" alt="" draggable="false" />';
+          return gatoSVG();
+        }
+        /* Avatar acima do título: a foto escolhida, ou a inicial do nome. */
+        function inicialDoNome() {
+          var limpo = nomeUsuario.trim();
+          return limpo ? Array.from(limpo)[0].toUpperCase() : "?";
+        }
+        function atualizarAvatar() {
+          var conteudo = $("mk-avatar-conteudo");
+          if (foto) {
+            conteudo.innerHTML = '<img src="' + foto + '" alt="" draggable="false" />';
+          } else {
+            conteudo.textContent = inicialDoNome();
+          }
+          $("mk-avatar").setAttribute("aria-label", foto
+            ? "Sua foto é a peça do jogo. Trocar foto da galeria"
+            : "Avatar de " + (nomeUsuario || "você") + ". Escolher foto da galeria como peça");
+          var primeiroNome = nomeUsuario ? nomeUsuario.split(" ")[0] : "";
+          $("mk-hero-sub").textContent = (primeiroNome ? "Olá, " + primeiroNome + "! " : "") +
+            "Coloque uma peça em cada linha, coluna e cor — sem nenhuma encostar na outra, nem na diagonal.";
+        }
+        function atualizarPreviewPeca() {
+          $("mk-piece-preview").innerHTML = pecaHTML();
+          $("mk-btn-cat").classList.toggle("mk-hidden", !foto);
+          $("mk-piece-sub").textContent = foto
+            ? "Sua foto é a peça do tabuleiro. Pode trocar por outra quando quiser."
+            : "Hoje quem se esconde no tabuleiro é o gato. Quer trocar por uma foto sua?";
+          atualizarAvatar();
+          atualizarCartao();
+        }
+
+        var entradaArquivo = $("mk-file");
+        function pedirFoto() { entradaArquivo.click(); }
+        $("mk-btn-photo").addEventListener("click", pedirFoto);
+        $("mk-btn-photo-game").addEventListener("click", pedirFoto);
+        $("mk-btn-cat").addEventListener("click", function () {
+          foto = null;
+          if (loginAtual) apagar(chaveFoto());
+          atualizarPreviewPeca();
+          redesenharPecas();
+        });
+
+        entradaArquivo.addEventListener("change", function () {
+          var arquivo = entradaArquivo.files && entradaArquivo.files[0];
+          entradaArquivo.value = "";
+          if (!arquivo) return;
+          var url = URL.createObjectURL(arquivo);
+          var img = new Image();
+          img.onload = function () {
+            URL.revokeObjectURL(url);
+            /* Recorta o quadrado central e comprime para caber no navegador. */
+            var lado = Math.min(img.naturalWidth, img.naturalHeight);
+            var canvas = document.createElement("canvas");
+            canvas.width = 256; canvas.height = 256;
+            var ctx = canvas.getContext("2d");
+            ctx.drawImage(img,
+              (img.naturalWidth - lado) / 2, (img.naturalHeight - lado) / 2, lado, lado,
+              0, 0, 256, 256);
+            foto = canvas.toDataURL("image/jpeg", 0.85);
+            if (loginAtual) salvar(chaveFoto(), foto);
+            atualizarPreviewPeca();
+            redesenharPecas();
+          };
+          img.onerror = function () { URL.revokeObjectURL(url); };
+          img.src = url;
+        });
+
+        /* ---------- Mapa de fases ---------- */
+        function renderizarMapa() {
+          var feitas = progresso.concluidas.length;
+          $("mk-progress-text").textContent = feitas + " de " + TOTAL_FASES + " fases";
+          $("mk-progress-fill").style.width = (feitas / TOTAL_FASES * 100) + "%";
+          $("mk-progress-bar").setAttribute("aria-valuemax", String(TOTAL_FASES));
+          $("mk-progress-bar").setAttribute("aria-valuenow", String(feitas));
+
+          var alvo = proximaFaseParaJogar();
+          $("mk-btn-continue").textContent = feitas === TOTAL_FASES
+            ? "Você zerou o jogo! Jogar a fase " + TOTAL_FASES + " de novo"
+            : (feitas === 0 && progresso.desbloqueada === 1 ? "Jogar fase 1" : "Continuar na fase " + alvo);
+
+          var html = "";
+          NIVEIS.forEach(function (nivel) {
+            var feitasNivel = 0;
+            for (var k = nivel.de; k <= nivel.ate; k++) if (faseConcluida(k)) feitasNivel++;
+            html += '<div class="mk-level">' +
+              '<div class="mk-level-head">' +
+              '<span class="mk-level-dot" style="background:' + nivel.cor + '"></span>' +
+              "<h2>" + nivel.nome + "</h2><span>" + nivel.detalhe + "</span>" +
+              "<span>" + feitasNivel + "/" + (nivel.ate - nivel.de + 1) + "</span></div>" +
+              '<div class="mk-phases">';
+            for (var n = nivel.de; n <= nivel.ate; n++) {
+              var liberada = faseLiberada(n), feita = faseConcluida(n);
+              var classes = "mk-phase" + (feita ? " mk-done" : "") +
+                (!liberada ? " mk-locked" : "") +
+                (liberada && !feita && n === alvo ? " mk-current" : "");
+              var rotulo = "Fase " + n + ", " + nivel.nome +
+                (feita ? ", concluída" : liberada ? "" : ", bloqueada. Vença a fase anterior para liberar");
+              html += '<button type="button" class="' + classes + '" data-fase="' + n + '"' +
+                (liberada ? "" : " disabled") + ' aria-label="' + rotulo + '">' +
+                (liberada ? String(n) : cadeadoSVG()) +
+                (feita ? '<span class="mk-badge">' + checkSVG() + "</span>" : "") +
+                "</button>";
+            }
+            html += "</div></div>";
+          });
+          $("mk-levels").innerHTML = html;
+
+          var botoes = $("mk-levels").querySelectorAll("[data-fase]");
+          Array.prototype.forEach.call(botoes, function (b) {
+            b.addEventListener("click", function () { abrirFase(Number(b.getAttribute("data-fase"))); });
+          });
+        }
+
+        $("mk-btn-continue").addEventListener("click", function () {
+          abrirFase(proximaFaseParaJogar());
+        });
+
+        /* ---------- Jogo ---------- */
+        var faseAtual = null;      /* objeto da fase aberta */
+        var grade = [];            /* 0 vazio, 1 ✕, 2 peça */
+        var vidas = 3;
+        var encerrado = false;
+        var celulas = [];          /* botões do tabuleiro */
+
+        function rolarParaJogo() {
+          var vista = $("cadeMinhaFotoView");
+          if (vista && !vista.classList.contains("mk-hidden")) {
+            vista.scrollIntoView({ block: "start" });
+          }
+        }
+        function mostrarMapa(rolar) {
+          telaJogo.classList.add("mk-hidden");
+          telaMapa.classList.remove("mk-hidden");
+          fecharModal();
+          renderizarMapa();
+          if (rolar !== false) rolarParaJogo();
+        }
+        function mostrarJogo() {
+          telaMapa.classList.add("mk-hidden");
+          telaJogo.classList.remove("mk-hidden");
+          rolarParaJogo();
+        }
+
+        function abrirFase(n) {
+          faseAtual = FASES[n - 1];
+          reiniciar();
+          mostrarJogo();
+        }
+
+        function reiniciar() {
+          var tam = faseAtual.tamanho;
+          grade = [];
+          for (var i = 0; i < tam * tam; i++) grade.push(0);
+          vidas = 3;
+          encerrado = false;
+          fecharModal();
+          $("mk-game-title").textContent = "Fase " + faseAtual.fase;
+          $("mk-game-subtitle").textContent = faseAtual.dificuldade + " · " + tam + "×" + tam;
+          montarTabuleiro();
+          atualizarHUD();
+          definirStatus("Toque numa casa: ✕, depois a peça. Uma por linha, coluna e cor.", "");
+        }
+
+        function regiaoDe(linha, coluna) {
+          return faseAtual.regioes[linha].charAt(coluna);
+        }
+
+        function montarTabuleiro() {
+          var tam = faseAtual.tamanho;
+          var tabuleiro = $("mk-board");
+          /* Linhas e colunas travadas na mesma medida: todos os
+             quadrados exatamente do mesmo tamanho. */
+          tabuleiro.style.gridTemplateColumns = "repeat(" + tam + ", minmax(0, 1fr))";
+          tabuleiro.style.gridTemplateRows = "repeat(" + tam + ", minmax(0, 1fr))";
+          tabuleiro.innerHTML = "";
+          celulas = [];
+
+          for (var l = 0; l < tam; l++) {
+            for (var c = 0; c < tam; c++) {
+              (function (linha, coluna) {
+                var regiao = regiaoDe(linha, coluna);
+                var btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "mk-cell";
+                btn.setAttribute("role", "gridcell");
+                btn.style.background = CORES[Number(regiao) % CORES.length];
+                /* Borda grossa onde a região muda; fina dentro da região. */
+                var grossa = "3px solid var(--mk-board-edge)";
+                var fina = "1px solid rgba(43,35,80,.18)";
+                btn.style.borderTop = (linha === 0 || regiaoDe(linha - 1, coluna) !== regiao) ? grossa : fina;
+                btn.style.borderLeft = (coluna === 0 || regiaoDe(linha, coluna - 1) !== regiao) ? grossa : fina;
+                btn.style.borderRight = (coluna === tam - 1 || regiaoDe(linha, coluna + 1) !== regiao) ? grossa : fina;
+                btn.style.borderBottom = (linha === tam - 1 || regiaoDe(linha + 1, coluna) !== regiao) ? grossa : fina;
+                btn.addEventListener("click", function () { tocar(linha, coluna); });
+                tabuleiro.appendChild(btn);
+                celulas.push(btn);
+              })(l, c);
+            }
+          }
+          redesenharPecas();
+        }
+
+        function pecasColocadas() {
+          var lista = [], tam = faseAtual.tamanho;
+          for (var l = 0; l < tam; l++) {
+            for (var c = 0; c < tam; c++) {
+              if (grade[l * tam + c] === 2) lista.push({ l: l, c: c });
+            }
+          }
+          return lista;
+        }
+
+        /* Conflito: mesma linha, coluna ou região, ou encostando
+           (inclusive na diagonal). */
+        function conflitos() {
+          var pecas = pecasColocadas(), tam = faseAtual.tamanho, marcadas = {};
+          for (var i = 0; i < pecas.length; i++) {
+            for (var j = i + 1; j < pecas.length; j++) {
+              var a = pecas[i], b = pecas[j];
+              var conflito =
+                a.l === b.l || a.c === b.c ||
+                regiaoDe(a.l, a.c) === regiaoDe(b.l, b.c) ||
+                (Math.abs(a.l - b.l) <= 1 && Math.abs(a.c - b.c) <= 1);
+              if (conflito) {
+                marcadas[a.l * tam + a.c] = true;
+                marcadas[b.l * tam + b.c] = true;
+              }
+            }
+          }
+          return marcadas;
+        }
+
+        /* Casa certa é a da solução da fase. Peça fora dela é erro
+           imediato, mesmo que ainda não brigue com nenhuma outra. */
+        function casaCerta(linha, coluna) {
+          return faseAtual.solucao[linha] === coluna;
+        }
+        function pecasErradas() {
+          var marcadas = {}, tam = faseAtual.tamanho;
+          pecasColocadas().forEach(function (p) {
+            if (!casaCerta(p.l, p.c)) marcadas[p.l * tam + p.c] = true;
+          });
+          return marcadas;
+        }
+
+        function redesenharPecas() {
+          if (!faseAtual) return;
+          var tam = faseAtual.tamanho;
+          var emConflito = conflitos();
+          var erradas = pecasErradas();
+          for (var l = 0; l < tam; l++) {
+            for (var c = 0; c < tam; c++) {
+              var idx = l * tam + c, btn = celulas[idx];
+              if (!btn) continue;
+              var estado = grade[idx];
+              /* Vermelho tanto para casa errada quanto para conflito. */
+              btn.classList.toggle("mk-conflict", !!(emConflito[idx] || erradas[idx]));
+              btn.innerHTML =
+                estado === 1 ? xSVG() :
+                estado === 2 ? '<span class="mk-piece">' + pecaHTML() + "</span>" : "";
+              btn.setAttribute("aria-label",
+                "Linha " + (l + 1) + ", coluna " + (c + 1) + ": " +
+                (estado === 1 ? "marcado com X" :
+                 estado === 2 ? (foto ? "sua foto" : "gato") +
+                   (erradas[idx] ? ", em casa errada" : emConflito[idx] ? ", em conflito" : "") :
+                 "vazio"));
+            }
+          }
+          atualizarHUD();
+        }
+
+        function atualizarHUD() {
+          if (!faseAtual) return;
+          var html = "";
+          for (var i = 0; i < 3; i++) html += coracaoSVG(i >= vidas);
+          $("mk-lives").innerHTML = html;
+          $("mk-lives").setAttribute("aria-label", vidas + (vidas === 1 ? " vida restante" : " vidas restantes"));
+          $("mk-count").textContent = pecasColocadas().length + "/" + faseAtual.tamanho;
+        }
+
+        function definirStatus(texto, tipo) {
+          var el = $("mk-status");
+          el.textContent = texto;
+          el.className = "mk-status" + (tipo ? " mk-status-" + tipo : "");
+        }
+
+        function tocar(linha, coluna) {
+          if (encerrado) return;
+          var tam = faseAtual.tamanho, idx = linha * tam + coluna;
+          grade[idx] = (grade[idx] + 1) % 3; /* vazio -> ✕ -> peça -> vazio */
+
+          if (grade[idx] === 2) {
+            var emConflito = conflitos();
+            var errada = !casaCerta(linha, coluna);
+            redesenharPecas();
+            if (errada) {
+              /* Casa errada tira 1 vida na hora, com ou sem conflito —
+                 e só 1, mesmo se também estiver brigando com outra. */
+              vidas--;
+              atualizarHUD();
+              if (vidas <= 0) {
+                encerrado = true;
+                definirStatus("Sem vidas! As peças em casa errada ficaram vermelhas.", "bad");
+                setTimeout(mostrarDerrota, 700);
+              } else if (emConflito[idx]) {
+                definirStatus("Ops, casa errada e em conflito! Você perdeu 1 vida.", "bad");
+              } else {
+                definirStatus("Ops, essa não é a casa certa! Você perdeu 1 vida.", "bad");
+              }
+              return;
+            }
+            /* Casa certa nunca perde vida. Se ela briga com alguma peça,
+               a errada é a outra, que já custou a vida dela. */
+            if (pecasColocadas().length === tam &&
+                Object.keys(emConflito).length === 0 &&
+                Object.keys(pecasErradas()).length === 0) {
+              vencer();
+              return;
+            }
+            if (emConflito[idx]) {
+              definirStatus("Essa casa está certa, mas briga com uma peça vermelha — tire a outra.", "bad");
+            } else if (Object.keys(pecasErradas()).length > 0) {
+              definirStatus("Boa, essa está certa! Ainda há peça vermelha para tirar.", "good");
+            } else {
+              definirStatus("Boa! Continue: uma peça por linha, coluna e cor.", "good");
+            }
+          } else {
+            /* Marcar ✕ ou retirar a peça não perde vida — e retirar
+               uma peça errada também não devolve a vida perdida. */
+            redesenharPecas();
+            if (Object.keys(pecasErradas()).length > 0) {
+              definirStatus("Ainda há peça em casa errada, em vermelho. Tire ela para continuar.", "bad");
+            } else if (Object.keys(conflitos()).length === 0) {
+              definirStatus("Toque numa casa: ✕, depois a peça. Uma por linha, coluna e cor.", "");
+            }
+          }
+        }
+
+        function vencer() {
+          encerrado = true;
+          var n = faseAtual.fase;
+          if (!faseConcluida(n)) progresso.concluidas.push(n);
+          if (n < TOTAL_FASES && progresso.desbloqueada < n + 1) progresso.desbloqueada = n + 1;
+          salvarProgresso();
+          atualizarCartao();
+          definirStatus("Perfeito! Todas as peças no lugar, sem encostar.", "good");
+          setTimeout(function () { mostrarVitoria(n); }, 450);
+        }
+
+        /* ---------- Modal ---------- */
+        var acaoModalPrincipal = null;
+        function abrirModal(titulo, texto, rotuloPrincipal, acao, comConfete) {
+          $("mk-modal-piece").innerHTML = pecaHTML();
+          $("mk-modal-title").textContent = titulo;
+          $("mk-modal-text").textContent = texto;
+          var btn = $("mk-btn-modal-main");
+          btn.textContent = rotuloPrincipal;
+          acaoModalPrincipal = acao;
+          var confete = $("mk-confetti");
+          confete.innerHTML = "";
+          if (comConfete) {
+            for (var i = 0; i < 42; i++) {
+              var pedaco = document.createElement("i");
+              pedaco.style.left = Math.random() * 100 + "%";
+              pedaco.style.background = CORES[i % CORES.length];
+              pedaco.style.animationDelay = (Math.random() * 0.5) + "s";
+              pedaco.style.transform = "rotate(" + Math.random() * 180 + "deg)";
+              confete.appendChild(pedaco);
+            }
+          }
+          overlay.classList.remove("mk-hidden");
+          btn.focus();
+        }
+        function fecharModal() { overlay.classList.add("mk-hidden"); }
+
+        function mostrarVitoria(n) {
+          if (n >= TOTAL_FASES) {
+            abrirModal("Você zerou o “Cadê Minha Foto?”!",
+              "Todas as " + TOTAL_FASES + " fases vencidas. Pode rejogar qualquer fase quando quiser.",
+              "Voltar às fases", mostrarMapa, true);
+          } else {
+            abrirModal("Fase " + n + " vencida!",
+              "A fase " + (n + 1) + " foi liberada. Bora continuar?",
+              "Próxima fase", function () { abrirFase(n + 1); }, true);
+          }
+        }
+        function mostrarDerrota() {
+          abrirModal("Acabaram as vidas",
+            "Três casas erradas na fase " + faseAtual.fase + ". Respire, olhe as cores e tente de novo.",
+            "Tentar de novo", reiniciar, false);
+        }
+
+        $("mk-btn-modal-main").addEventListener("click", function () {
+          fecharModal();
+          if (acaoModalPrincipal) acaoModalPrincipal();
+        });
+        $("mk-btn-modal-map").addEventListener("click", mostrarMapa);
+        $("mk-btn-back").addEventListener("click", mostrarMapa);
+        $("mk-btn-back-2").addEventListener("click", mostrarMapa);
+        $("mk-btn-restart").addEventListener("click", reiniciar);
+
+        /* ---------- Avatar: toque para escolher a foto da peça ---------- */
+        $("mk-avatar").addEventListener("click", pedirFoto);
+
+        /* ---------- Biblioteca de Jogos: abrir e voltar ---------- */
+        function atualizarCartao() {
+          var peca = $("cmpCardPiece");
+          if (peca) peca.innerHTML = pecaHTML();
+          var feitas = progresso.concluidas.length;
+          var prog = $("cmpCardProgress");
+          if (prog) {
+            prog.textContent = feitas === 0 ? "Comece na fase 1"
+              : feitas + " de " + TOTAL_FASES + " fases concluídas";
+          }
+          var btn = $("cmpPlayBtn");
+          if (btn) btn.textContent = feitas > 0 ? "Continuar jogando" : "Jogar";
+        }
+        function voltarBiblioteca() {
+          var vista = $("cadeMinhaFotoView"), casa = $("bibliotecaHome");
+          if (vista) vista.classList.add("mk-hidden");
+          if (casa) casa.classList.remove("mk-hidden");
+          atualizarCartao();
+        }
+        function abrirJogo() {
+          sincronizarUsuario();
+          var vista = $("cadeMinhaFotoView"), casa = $("bibliotecaHome");
+          if (casa) casa.classList.add("mk-hidden");
+          if (vista) vista.classList.remove("mk-hidden");
+          mostrarMapa();
+        }
+        $("cmpPlayBtn").addEventListener("click", abrirJogo);
+        $("cmpBackBtn").addEventListener("click", function () {
+          voltarBiblioteca();
+          var titulo = $("bibliotecaTitle");
+          if (titulo) titulo.scrollIntoView({ block: "start" });
+        });
+
+        /* O app chama isto quando a conta ou o nome muda (entrar, sair,
+           trocar o nome): recarrega progresso/foto da conta logada e,
+           se trocou de conta, volta para a Biblioteca. */
+        function sincronizarUsuario() {
+          var loginAntes = loginAtual;
+          carregarUsuario();
+          atualizarPreviewPeca();
+          renderizarMapa();
+          atualizarCartao();
+          if (loginAntes !== loginAtual) {
+            fecharModal();
+            mostrarMapa(false);
+            voltarBiblioteca();
+          }
+        }
+        window.cmpSyncUser = sincronizarUsuario;
+
+        /* ---------- Início ---------- */
+        carregarUsuario();
+        atualizarPreviewPeca();
+        renderizarMapa();
+        atualizarCartao();
+      })();
 </script>
 </body>
 </html>
