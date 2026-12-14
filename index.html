@@ -315,6 +315,31 @@ a{color:var(--green);font-weight:700}
         }
       .mk-wrap { max-width: 560px; margin: 0 auto; }
       .mk-hidden { display: none !important; }
+      .mk-toolbar { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+      .mk-toolbar .mk-btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+
+      /* Tela cheia (Fullscreen API) e modo expandido de reserva
+         (onde a API não existe, ex. Safari no iPhone): só a área do
+         jogo ocupa a tela, com rolagem própria. */
+      #meowdoku-app:fullscreen, #meowdoku-app:-webkit-full-screen,
+      #meowdoku-app.mk-expanded {
+        overflow-y: auto; border-radius: 0; margin: 0;
+        padding: 16px 12px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 20px);
+      }
+      #meowdoku-app.mk-expanded {
+        position: fixed; inset: 0; z-index: 80;
+      }
+      #meowdoku-app:fullscreen .mk-wrap, #meowdoku-app:-webkit-full-screen .mk-wrap,
+      #meowdoku-app.mk-expanded .mk-wrap { max-width: min(94vw, 680px); }
+      /* O tabuleiro cresce com a tela, sem passar da altura útil;
+         os quadrados seguem todos do mesmo tamanho. */
+      #meowdoku-app:fullscreen .mk-board-frame,
+      #meowdoku-app:-webkit-full-screen .mk-board-frame,
+      #meowdoku-app.mk-expanded .mk-board-frame {
+        width: min(100%, max(300px, calc(100vh - 240px)));
+        width: min(100%, max(300px, calc(100dvh - 240px)));
+        margin-left: auto; margin-right: auto;
+      }
 
       /* ---------- Cabeçalho / progresso ---------- */
       .mk-hero { text-align: center; margin: 6px 0 18px; }
@@ -487,8 +512,9 @@ a{color:var(--green);font-weight:700}
         pointer-events: none;
       }
       .mk-cell .mk-piece {
-        width: 86%; height: 86%; pointer-events: none;
+        width: 90%; height: 90%; pointer-events: none;
         display: grid; place-items: center;
+        grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr);
         animation: mk-pop .18s ease;
       }
       .mk-cell .mk-piece svg { width: 100%; height: 100%; display: block; }
@@ -1052,7 +1078,7 @@ a{color:var(--green);font-weight:700}
 <div class="game-cover cmp-cover" aria-hidden="true"><div class="cmp-cover-grid"><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#95d5a2"></i><i style="background:#6bcbef"></i><i style="background:#6bcbef"></i><i style="background:#ffd93d"></i><i style="background:#ff9fb2"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i><i style="background:#c3a6ff"></i></div><span class="cmp-cover-piece cmp-cover-initial" id="cmpCardPiece">?</span></div>
 <div class="game-body">
 <h3>Cadê Minha Foto?</h3>
-<p>Coloque uma peça em cada linha, coluna e cor, sem encostar em outra — nem na diagonal. Escolha uma foto da sua galeria para ser a peça, ou jogue com o gato.</p>
+<p>Coloque uma peça em cada linha, coluna e cor, sem encostar em outra — nem na diagonal. Escolha uma foto da sua galeria para ser a peça, ou jogue com a inicial do seu nome.</p>
 <div class="row"><span class="pill">Lógica</span><span class="pill">90 fases</span><span class="pill" id="cmpCardProgress">Comece na fase 1</span></div>
 <button class="btn" type="button" id="cmpPlayBtn">Jogar</button>
 </div>
@@ -1063,6 +1089,11 @@ a{color:var(--green);font-weight:700}
 <button class="btn secondary" type="button" id="cmpBackBtn">‹ Voltar à Biblioteca de Jogos</button>
 <div id="meowdoku-app">
       <div class="mk-wrap">
+        <div class="mk-toolbar">
+          <button type="button" class="mk-btn mk-btn-small" id="mk-btn-fullscreen" aria-pressed="false">
+            <span id="mk-fullscreen-icon" aria-hidden="true"></span><span id="mk-fullscreen-label">Tela cheia</span>
+          </button>
+        </div>
 
         <!-- ======== TELA: MAPA DE FASES ======== -->
         <section id="mk-screen-map">
@@ -1090,12 +1121,12 @@ a{color:var(--green);font-weight:700}
 
           <div class="mk-card">
             <h2>Sua peça</h2>
-            <p class="mk-sub" id="mk-piece-sub">Hoje quem se esconde no tabuleiro é o gato. Quer trocar por uma foto sua?</p>
+            <p class="mk-sub" id="mk-piece-sub">Sua peça é a inicial do seu nome. Quer trocar por uma foto sua?</p>
             <div class="mk-piece-row">
               <div class="mk-piece-preview" id="mk-piece-preview" aria-hidden="true"></div>
               <div class="mk-piece-actions">
                 <button type="button" class="mk-btn mk-btn-primary" id="mk-btn-photo">Escolher foto da galeria</button>
-                <button type="button" class="mk-btn mk-hidden" id="mk-btn-cat">Voltar ao gato</button>
+                <button type="button" class="mk-btn mk-hidden" id="mk-btn-remove-photo">Remover foto</button>
               </div>
             </div>
           </div>
@@ -1173,7 +1204,7 @@ a{color:var(--green);font-weight:700}
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.10.1</b></div>
+<div><span class="muted small">Versão do app</span><b>1.10.3</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -2413,24 +2444,6 @@ registerServiceWorker();
         function chaveProgresso() { return "opp_cade_minha_foto_progresso_" + loginAtual; }
         function chaveFoto() { return "opp_cade_minha_foto_foto_" + loginAtual; }
 
-        /* ---------- Peça padrão: gato desenhado em SVG ---------- */
-        function gatoSVG() {
-          return '<svg viewBox="0 0 100 100" role="img" aria-label="Gato">' +
-            '<path d="M22 38 L16 12 L42 26 Z" fill="#f59e42"/>' +
-            '<path d="M78 38 L84 12 L58 26 Z" fill="#f59e42"/>' +
-            '<path d="M25 33 L21 19 L36 27 Z" fill="#ffc4d1"/>' +
-            '<path d="M75 33 L79 19 L64 27 Z" fill="#ffc4d1"/>' +
-            '<circle cx="50" cy="56" r="34" fill="#ffa94d"/>' +
-            '<path d="M38 26 q3 6 0 11 M50 23 q3 6 0 11 M62 26 q3 6 0 11" stroke="#e07f2e" stroke-width="4" fill="none" stroke-linecap="round"/>' +
-            '<circle cx="38" cy="54" r="4.5" fill="#2b2350"/>' +
-            '<circle cx="62" cy="54" r="4.5" fill="#2b2350"/>' +
-            '<path d="M46 64 h8 l-4 5 z" fill="#e5638c"/>' +
-            '<path d="M50 69 q0 5 -6 5 M50 69 q0 5 6 5" stroke="#2b2350" stroke-width="3" fill="none" stroke-linecap="round"/>' +
-            '<path d="M14 60 h16 M16 70 l15 -3 M86 60 H70 M84 70 l-15 -3" stroke="#2b2350" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>' +
-            '<circle cx="30" cy="66" r="5" fill="#ffb3c2" opacity=".8"/>' +
-            '<circle cx="70" cy="66" r="5" fill="#ffb3c2" opacity=".8"/>' +
-            '</svg>';
-        }
         function xSVG() {
           return '<svg class="mk-x" viewBox="0 0 24 24" aria-hidden="true">' +
             '<path d="M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" fill="none"/></svg>';
@@ -2509,16 +2522,71 @@ registerServiceWorker();
         var telaMapa = $("mk-screen-map"), telaJogo = $("mk-screen-game");
         var overlay = $("mk-overlay");
 
-        /* ---------- Peça (foto ou gato) ---------- */
-        function pecaHTML() {
-          if (foto) return '<img src="' + foto + '" alt="" draggable="false" />';
-          return gatoSVG();
+        /* ---------- Tela cheia (só a área do jogo) ---------- */
+        var appJogo = $("meowdoku-app");
+        var iconeExpandir = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+        var iconeRecolher = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+        function emTelaCheia() {
+          return document.fullscreenElement === appJogo ||
+            document.webkitFullscreenElement === appJogo ||
+            appJogo.classList.contains("mk-expanded");
         }
-        /* Avatar acima do título: a foto escolhida, ou a inicial do nome. */
+        function atualizarBotaoTelaCheia() {
+          var ativo = emTelaCheia();
+          $("mk-fullscreen-icon").innerHTML = ativo ? iconeRecolher : iconeExpandir;
+          $("mk-fullscreen-label").textContent = ativo ? "Sair da tela cheia" : "Tela cheia";
+          $("mk-btn-fullscreen").setAttribute("aria-pressed", ativo ? "true" : "false");
+        }
+        function expandirJogo() { /* reserva sem Fullscreen API */
+          appJogo.classList.add("mk-expanded");
+          atualizarBotaoTelaCheia();
+        }
+        function sairTelaCheia() {
+          if (appJogo.classList.contains("mk-expanded")) {
+            appJogo.classList.remove("mk-expanded");
+            atualizarBotaoTelaCheia();
+          } else if (document.fullscreenElement || document.webkitFullscreenElement) {
+            var saida = document.exitFullscreen ? document.exitFullscreen()
+              : document.webkitExitFullscreen();
+            if (saida && saida.catch) saida.catch(function () {});
+          }
+        }
+        $("mk-btn-fullscreen").addEventListener("click", function () {
+          if (emTelaCheia()) { sairTelaCheia(); return; }
+          var pedir = appJogo.requestFullscreen || appJogo.webkitRequestFullscreen;
+          if (!pedir) { expandirJogo(); return; }
+          try {
+            var resultado = pedir.call(appJogo);
+            if (resultado && resultado.catch) resultado.catch(expandirJogo);
+          } catch (e) { expandirJogo(); }
+        });
+        document.addEventListener("fullscreenchange", atualizarBotaoTelaCheia);
+        document.addEventListener("webkitfullscreenchange", atualizarBotaoTelaCheia);
+        atualizarBotaoTelaCheia();
+
+        /* ---------- Peça (foto ou inicial do nome) ---------- */
         function inicialDoNome() {
           var limpo = nomeUsuario.trim();
           return limpo ? Array.from(limpo)[0].toUpperCase() : "?";
         }
+        /* Sem foto escolhida, a peça é a inicial do nome em círculo,
+           no mesmo roxo do avatar e da capa do cartão. SVG para a
+           inicial escalar igual na prévia, no tabuleiro e no modal. */
+        function inicialSVG() {
+          var letra = inicialDoNome()
+            .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+          return '<svg viewBox="0 0 100 100" role="img" aria-label="Inicial do seu nome">' +
+            '<circle cx="50" cy="50" r="46" style="fill:var(--mk-accent)" ' +
+            'stroke="rgba(255,255,255,.9)" stroke-width="4"/>' +
+            '<text x="50" y="52" text-anchor="middle" dominant-baseline="central" ' +
+            'font-family="Baloo 2, Nunito, sans-serif" font-size="54" font-weight="800" ' +
+            'style="fill:var(--mk-accent-ink)">' + letra + '</text></svg>';
+        }
+        function pecaHTML() {
+          if (foto) return '<img src="' + foto + '" alt="" draggable="false" />';
+          return inicialSVG();
+        }
+        /* Avatar acima do título: a foto escolhida, ou a inicial do nome. */
         function atualizarAvatar() {
           var conteudo = $("mk-avatar-conteudo");
           if (foto) {
@@ -2535,19 +2603,20 @@ registerServiceWorker();
         }
         function atualizarPreviewPeca() {
           $("mk-piece-preview").innerHTML = pecaHTML();
-          $("mk-btn-cat").classList.toggle("mk-hidden", !foto);
+          $("mk-btn-remove-photo").classList.toggle("mk-hidden", !foto);
           $("mk-piece-sub").textContent = foto
-            ? "Sua foto é a peça do tabuleiro. Pode trocar por outra quando quiser."
-            : "Hoje quem se esconde no tabuleiro é o gato. Quer trocar por uma foto sua?";
+            ? "Sua foto é a peça do tabuleiro. Pode trocar por outra quando quiser — ou remover e voltar para a inicial do seu nome."
+            : "Sua peça é a inicial do seu nome. Quer trocar por uma foto sua?";
           atualizarAvatar();
           atualizarCartao();
+          redesenharPecas(); /* a peça no tabuleiro acompanha foto/nome */
         }
 
         var entradaArquivo = $("mk-file");
         function pedirFoto() { entradaArquivo.click(); }
         $("mk-btn-photo").addEventListener("click", pedirFoto);
         $("mk-btn-photo-game").addEventListener("click", pedirFoto);
-        $("mk-btn-cat").addEventListener("click", function () {
+        $("mk-btn-remove-photo").addEventListener("click", function () {
           foto = null;
           if (loginAtual) apagar(chaveFoto());
           atualizarPreviewPeca();
@@ -2775,7 +2844,7 @@ registerServiceWorker();
               btn.setAttribute("aria-label",
                 "Linha " + (l + 1) + ", coluna " + (c + 1) + ": " +
                 (estado === 1 ? "marcado com X" :
-                 estado === 2 ? (foto ? "sua foto" : "gato") +
+                 estado === 2 ? (foto ? "sua foto" : "inicial do seu nome") +
                    (erradas[idx] ? ", em casa errada" : emConflito[idx] ? ", em conflito" : "") :
                  "vazio"));
             }
@@ -2920,8 +2989,8 @@ registerServiceWorker();
         function atualizarCartao() {
           var peca = $("cmpCardPiece");
           /* Capa do cartão na Biblioteca: a foto escolhida no jogo ou,
-             enquanto não houver foto, a inicial do nome do usuário.
-             O gato continua sendo só a peça padrão dentro do jogo. */
+             enquanto não houver foto, a inicial do nome do usuário —
+             a mesma peça usada dentro do jogo. */
           if (peca) {
             if (foto) {
               peca.classList.remove("cmp-cover-initial");
@@ -2941,6 +3010,7 @@ registerServiceWorker();
           if (btn) btn.textContent = feitas > 0 ? "Continuar jogando" : "Jogar";
         }
         function voltarBiblioteca() {
+          sairTelaCheia();
           var vista = $("cadeMinhaFotoView"), casa = $("bibliotecaHome");
           if (vista) vista.classList.add("mk-hidden");
           if (casa) casa.classList.remove("mk-hidden");
