@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-16T04:36:22.682809-03:00",
-  "updated_label": "16 de dezembro de 2026, 04:36 (Brasília)",
+  "updated_at": "2026-12-16T07:15:59.098122-03:00",
+  "updated_label": "16 de dezembro de 2026, 07:15 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Pela primeira vez, declaração do G20 não menciona guerra da Ucrânia",
+      "s": "Guerra da Ucrânia fica fora da declaração da cúpula mesmo tendo dominado encontro de líderes mundiais em Miami. Brasil não assina documento em protesto contra a exclusão de referências à crise climática.",
+      "src": "https://www.dw.com/pt-br/pela-primeira-vez-declaração-do-g20-não-menciona-guerra-da-ucrânia/a-80236912?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
+      "s": "Investigação da DW e Repórter Brasil mostra que siderúrgica alemã continuou importando minério mesmo após denúncias de contaminação de rios em território indígena.",
+      "src": "https://www.dw.com/pt-br/estanho-da-amazônia-sob-suspeita-abastece-gigante-alemã-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Lula critica G20 e Brasil não assina declaração final da cúpula",
@@ -10,80 +24,73 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Brasil, México e Canadá anunciam parceria estratégica no G20",
-      "s": "Países vão cooperar em comércio, minerais críticos, segurança alimentar, clima e combate ao crime organizado. Projeto desafia planos de Trump para assegurar hegemonia dos EUA nas Américas.",
-      "src": "https://www.dw.com/pt-br/brasil-méxico-e-canadá-anunciam-parceria-estratégica-no-g20/a-80234115?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "AfD anuncia escritório para \"remigração\" na Saxônia-Anhalt",
-      "s": "Termo é usado como eufemismo para deportação em massa de estrangeiros e descendentes. Segundo novo governador da ultradireita, alvo será \"imigração ilegal e descontrolada\".",
-      "src": "https://www.dw.com/pt-br/afd-anuncia-escritório-para-remigração-na-saxônia-anhalt/a-80232345?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
+      "s": "Brasil foi o único país a não assinar a declaração final da cúpula, marcada por críticas de Lula às políticas americanas e pelo distanciamento entre os dois.",
+      "src": "https://www.bbc.com/portuguese/articles/cmde18pj724jo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
+      "t": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump",
       "s": "Nesta terça-feira (15/12), líderes do Brasil, Canadá e México terão encontro em meio ao G20. Entenda o que isso pode mudar na relação desses países com os EUA de Donald Trump.",
       "src": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-      "s": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. STF concluiu julgamento da legislação nesta terça-feira (15/12).",
-      "src": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar",
-      "s": "Ministério da Saúde confimrou quatro moresto no país; número de casos da doença dobrou neste ano, mas ainda é inferior ao de 2022, quando ocorreu o último grande surto de mpox no país.",
-      "src": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss",
+      "t": "Fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos",
+      "s": "Primeiras mudanças da redução da jornada entram em vigor nesta quarta-feira, após o Supremo negar pedido de mais tempo feito pelos setores de bens e serviços.",
+      "src": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China",
-      "s": "Trump também tratou das relações com o presidente da Rússia, Vladimir Putin, dizendo que elas eram \"positivas\" The post Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China appeared first on InfoM",
-      "src": "https://www.infomoney.com.br/mundo/salvaguardas-para-ia-podem-ser-um-tema-chave-nas-discussoes-com-xi-da-china/",
+      "t": "Minidólar (WDOF27) mantém viés de alta, mas busca definição no curto prazo",
+      "s": "Contrato negocia próximo das médias móveis e precisa superar resistências para confirmar a retomada do fluxo comprador. The post Minidólar (WDOF27) mantém viés de alta, mas busca definição no curto prazo appeared first o",
+      "src": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-16122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "WEG redefine grupo de controle com saída de familiares de fundadores",
-      "s": "Familiares são titulares de 14,1% do capital da fabricante de motores elétricos, ao passo que a ​WPA Participações e Serviços detém 50,1% The post WEG redefine grupo de controle com saída de familiares de fundadores appe",
-      "src": "https://www.infomoney.com.br/business/weg-redefine-grupo-de-controle-com-saida-de-familiares-de-fundadores/",
+      "t": "Mini-índice (WINZ26) chega ao vencimento sob pressão vendedora",
+      "s": "Contrato de dezembro vence nesta quarta-feira (16), enquanto tendência de baixa mantém atenção voltada às regiões de suporte. The post Mini-índice (WINZ26) chega ao vencimento sob pressão vendedora appeared first on Info",
+      "src": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-16122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "WEG (WEGE3) aprova proventos no valor de R$ 367 mi; veja quem tem direito",
-      "s": "O pagamento dos JCP será realizado até o dia 10 de março de 2027 The post WEG (WEGE3) aprova proventos no valor de R$ 367 mi; veja quem tem direito appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/weg-wege3-aprova-proventos-no-valor-de-r-367-mi-veja-quem-tem-direito/",
+      "t": "Day Trade hoje (16): Ibovespa ameaça alta no ano e mini-índice tem vencimento",
+      "s": "Ibovespa se aproxima dos 160 mil pontos, dólar futuro mantém tendência de alta e Bitcoin testa importante região de suporte. The post Day Trade hoje (16): Ibovespa ameaça alta no ano e mini-índice tem vencimento appeared",
+      "src": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-16122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Além de Yuri Alberto, veja quem pode deixar o Corinthians em 2027",
-      "s": "Atacante entrou com uma ação na Justiça para rescindir unilateralmente com o Timão; outros jogadores do elenco podem seguir o mesmo caminho",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Day Trade hoje (16): Ibovespa ameaça alta no ano e mini-índice tem vencimento",
+      "s": "Ibovespa se aproxima dos 160 mil pontos, dólar futuro mantém tendência de alta e Bitcoin testa importante região de suporte. The post Day Trade hoje (16): Ibovespa ameaça alta no ano e mini-índice tem vencimento appeared",
+      "src": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-16122026/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Marinha diz que 2º maior navio de guerra do país será incorporado em 2027",
-      "s": "Navio Doca Multipropósito Oiapoque de 176 metros pode transportar mais de 700 militares, além de veículos e aeronaves com raio de ação de quase 15 mil quilômetros",
-      "src": "https://www.cnnbrasil.com.br/nacional/brasil/marinha-diz-que-2o-maior-navio-de-guerra-do-pais-sera-incorporado-em-2027/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Greer afirma que acordo entre Brasil, Canadá e México não influenciará os EUA",
+      "s": "Ele disse que as empresas norte-americanas têm grandes investimentos no setor ‌de minerais críticos do Brasil e que não foram observadas interrupções nessas atividades The post Greer afirma que acordo entre Brasil, Canad",
+      "src": "https://www.infomoney.com.br/mundo/greer-afirma-que-acordo-entre-brasil-canada-e-mexico-nao-influenciara-os-eua/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "EUA diz não estar preocupado com acordo entre Brasil, Canadá e México",
-      "s": "Segundo Jamieson Greer, empresas do país possui investimentos expressivos no setor de minerais críticos do Brasil e que não houve qualquer interrupção nessas operações",
-      "src": "https://www.cnnbrasil.com.br/infra/eua-diz-nao-estar-preocupado-com-acordo-entre-brasil-canada-e-mexico/",
+      "t": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
+      "s": "Ibovespa sobe 9,7% em média quando juros de dez anos caem; dividendos, bancos e elétricas se destacam The post Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA appeared first on InfoM",
+      "src": "https://www.infomoney.com.br/mercados/queda-da-selic-garante-alta-da-bolsa-itau-bba-aponta-o-que-realmente-move-o-ibovespa/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "Internacional negocia a contratação de atacante do Corinthians",
+      "s": "Colorado busca empréstimo com opção de compra do jovem para a Série B; Novorizontino e clubes estrangeiros também monitoram situação",
+      "src": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-negocia-a-contratacao-de-atacante-do-corinthians/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -98,13 +105,6 @@
       "t": "Dólar tem leve queda e fecha a R$ 5,77 com foco em ata do Copom, G20 e novos dados dos EUA; Ibovespa recua",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Ibovespa fecha no menor nível desde janeiro, pressionado pela Vale; dólar sobe e vai a R$ 5,77",
-      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
-      "src": "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
