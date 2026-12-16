@@ -843,6 +843,217 @@ a{color:var(--green);font-weight:700}
         .ra-device.ra-shake { animation: none; }
         .ra-pad, .ra-dot, .ra-btn-start { transition: none; }
       }
+
+      /* Sai da Frente! — jogo incorporado na Biblioteca de Jogos (aba Jogos).
+         Módulo autossuficiente: tudo dentro de #sai-da-frente-app com
+         classes prefixadas "sdf-", sem colidir com o app nem com os
+         outros jogos (mk- e ra-). */
+      #sai-da-frente-app {
+        --sdf-bg: #e9edff; --sdf-bg-2: #f7f3ff; --sdf-card: #ffffff;
+        --sdf-ink: #1d1b3a; --sdf-muted: #5d5a7d;
+        --sdf-line: #d9ddf5; --sdf-cell: #eef0ff; --sdf-cell-line: #dde1f7;
+        --sdf-up: #0aa79b; --sdf-right: #f59e0b; --sdf-down: #ef476f; --sdf-left: #7c5cff;
+        --sdf-primary: #5b4bdb; --sdf-gold: #ffb703; --sdf-bad: #e63950;
+        --sdf-shadow: 0 14px 34px rgba(45, 38, 120, .14);
+        font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--sdf-ink);
+        background:
+          radial-gradient(560px 380px at 12% -6%, color-mix(in srgb, var(--sdf-left) 26%, transparent), transparent 65%),
+          radial-gradient(520px 360px at 105% 8%, color-mix(in srgb, var(--sdf-up) 22%, transparent), transparent 65%),
+          linear-gradient(180deg, var(--sdf-bg-2), var(--sdf-bg));
+        border-radius: 16px;
+        padding: 18px 14px 24px;
+        margin-top: 14px;
+        -webkit-tap-highlight-color: transparent;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) #sai-da-frente-app {
+          --sdf-bg: #12102a; --sdf-bg-2: #1b1740; --sdf-card: #201c47;
+          --sdf-ink: #f2f1ff; --sdf-muted: #b6b2dd;
+          --sdf-line: #38316e; --sdf-cell: #282257; --sdf-cell-line: #38316e;
+          --sdf-shadow: 0 14px 34px rgba(0, 0, 0, .4);
+        }
+      }
+      :root[data-theme="dark"] #sai-da-frente-app {
+          --sdf-bg: #12102a; --sdf-bg-2: #1b1740; --sdf-card: #201c47;
+          --sdf-ink: #f2f1ff; --sdf-muted: #b6b2dd;
+          --sdf-line: #38316e; --sdf-cell: #282257; --sdf-cell-line: #38316e;
+          --sdf-shadow: 0 14px 34px rgba(0, 0, 0, .4);
+      }
+      #sai-da-frente-app button { font-family: inherit; cursor: pointer; min-height: 2.75rem; }
+      #sai-da-frente-app button:focus-visible { outline: 3px solid var(--sdf-gold); outline-offset: 2px; }
+      .sdf-wrap { max-width: 560px; margin: 0 auto; }
+      .sdf-hidden { display: none !important; }
+      .sdf-toolbar { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+      .sdf-btn {
+        border: 1.5px solid var(--sdf-line); border-radius: 999px;
+        background: var(--sdf-card); color: var(--sdf-ink);
+        font-weight: 800; font-size: .92rem; padding: 8px 14px; min-height: 44px;
+        display: inline-flex; align-items: center; gap: 8px;
+      }
+      .sdf-btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+      /* Tela cheia (Fullscreen API) e modo expandido de reserva,
+         igual aos outros jogos incorporados. */
+      #sai-da-frente-app:fullscreen, #sai-da-frente-app:-webkit-full-screen,
+      #sai-da-frente-app.sdf-expanded {
+        overflow-y: auto; border-radius: 0; margin: 0;
+        padding: 16px 14px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 24px);
+      }
+      #sai-da-frente-app.sdf-expanded { position: fixed; inset: 0; z-index: 80; }
+      #sai-da-frente-app:fullscreen .sdf-wrap, #sai-da-frente-app:-webkit-full-screen .sdf-wrap,
+      #sai-da-frente-app.sdf-expanded .sdf-wrap { max-width: min(94vw, 620px); }
+
+      /* ---------- Mapa ---------- */
+      .sdf-hero { background: var(--sdf-card); border: 1px solid var(--sdf-line); border-radius: 26px; box-shadow: var(--sdf-shadow); padding: 20px; }
+      .sdf-hero-top { display: flex; gap: 16px; align-items: center; }
+      .sdf-motif { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; flex: 0 0 auto; }
+      .sdf-motif span { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; color: #fff; }
+      .sdf-motif svg { width: 24px; height: 24px; }
+      .sdf-m-up { background: var(--sdf-up); } .sdf-m-right { background: var(--sdf-right); }
+      .sdf-m-down { background: var(--sdf-down); } .sdf-m-left { background: var(--sdf-left); }
+      .sdf-hero h2 { font-family: "Baloo 2", "Nunito", sans-serif; margin: 0; line-height: 1.08; font-size: 1.72rem; }
+      .sdf-hero p { margin: 6px 0 0; color: var(--sdf-muted); font-weight: 700; line-height: 1.45; }
+      .sdf-progress-row { display: flex; justify-content: space-between; align-items: baseline; margin: 18px 2px 7px; font-weight: 900; }
+      .sdf-progress-row .sdf-stars-total { color: var(--sdf-muted); font-size: .92rem; }
+      .sdf-stars-total b { color: var(--sdf-gold); }
+      .sdf-bar { height: 14px; border-radius: 99px; background: var(--sdf-cell); border: 1px solid var(--sdf-cell-line); overflow: hidden; }
+      .sdf-bar > i { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--sdf-up), var(--sdf-left), var(--sdf-down)); transition: width .5s ease; }
+      .sdf-play-btn {
+        width: 100%; margin-top: 16px; border: 0; border-radius: 18px; padding: 15px 18px;
+        background: linear-gradient(135deg, var(--sdf-primary), var(--sdf-left)); color: #fff;
+        font-family: "Baloo 2", sans-serif; font-size: 1.28rem; font-weight: 800;
+        box-shadow: 0 10px 22px color-mix(in srgb, var(--sdf-primary) 42%, transparent);
+      }
+      .sdf-play-btn:active { transform: scale(.985); }
+      .sdf-how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 14px; }
+      .sdf-how div { background: var(--sdf-cell); border: 1px solid var(--sdf-cell-line); border-radius: 16px; padding: 11px 10px; font-size: .86rem; font-weight: 800; color: var(--sdf-muted); line-height: 1.35; }
+      .sdf-how b { display: block; color: var(--sdf-ink); font-family: "Baloo 2", sans-serif; font-size: 1rem; margin-bottom: 2px; }
+      .sdf-section { margin-top: 26px; }
+      .sdf-section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 2px 10px; }
+      .sdf-section-head h3 { font-family: "Baloo 2", "Nunito", sans-serif; margin: 0; line-height: 1.08; font-size: 1.42rem; }
+      .sdf-section-head .sdf-range { color: var(--sdf-muted); font-weight: 800; font-size: .92rem; }
+      .sdf-section-head .sdf-count { font-weight: 900; white-space: nowrap; }
+      .sdf-dot { display: inline-block; width: 12px; height: 12px; border-radius: 4px; margin-right: 7px; vertical-align: -1px; }
+      .sdf-levels { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+      .sdf-level-btn {
+        position: relative; aspect-ratio: 1/1.08; border-radius: 16px; border: 1px solid var(--sdf-line);
+        background: var(--sdf-card); color: var(--sdf-ink); font-family: "Baloo 2", sans-serif;
+        font-size: 1.12rem; font-weight: 800; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+        padding: 4px 2px; box-shadow: 0 4px 12px rgba(45, 38, 120, .07);
+      }
+      .sdf-level-btn .sdf-lv-stars { font-size: .58rem; letter-spacing: 1px; color: var(--sdf-gold); line-height: 1; min-height: .62rem; }
+      .sdf-level-btn .sdf-lv-stars .sdf-off { color: var(--sdf-line); }
+      .sdf-level-btn.sdf-done { border-color: color-mix(in srgb, var(--sdf-up) 55%, var(--sdf-line)); background: color-mix(in srgb, var(--sdf-up) 12%, var(--sdf-card)); }
+      .sdf-level-btn.sdf-next { border: 2px solid var(--sdf-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--sdf-primary) 25%, transparent); }
+      .sdf-level-btn:disabled { cursor: default; color: var(--sdf-muted); background: color-mix(in srgb, var(--sdf-cell) 65%, var(--sdf-card)); box-shadow: none; opacity: .75; }
+      .sdf-level-btn svg { width: 15px; height: 15px; opacity: .65; }
+      .sdf-level-btn:not(:disabled):active { transform: scale(.95); }
+      .sdf-foot { margin: 26px 4px 0; color: var(--sdf-muted); font-weight: 700; font-size: .9rem; text-align: center; line-height: 1.5; }
+
+      /* ---------- Jogo ---------- */
+      .sdf-game-top { display: flex; align-items: center; gap: 10px; }
+      .sdf-icon-btn {
+        border: 1px solid var(--sdf-line); background: var(--sdf-card); color: var(--sdf-ink); border-radius: 14px;
+        padding: 9px 14px; font-weight: 900; font-size: .98rem; box-shadow: 0 4px 12px rgba(45, 38, 120, .08);
+      }
+      .sdf-icon-btn:active { transform: scale(.96); }
+      .sdf-game-title { flex: 1; text-align: center; }
+      .sdf-game-title h2 { font-family: "Baloo 2", "Nunito", sans-serif; margin: 0; line-height: 1.08; font-size: 1.55rem; }
+      .sdf-game-title p { margin: 1px 0 0; color: var(--sdf-muted); font-weight: 800; font-size: .9rem; }
+      .sdf-stats { display: flex; gap: 8px; margin: 16px 0 10px; }
+      .sdf-stat { flex: 1; background: var(--sdf-card); border: 1px solid var(--sdf-line); border-radius: 16px; padding: 9px 6px; text-align: center; }
+      .sdf-stat b { display: block; font-family: "Baloo 2", sans-serif; font-size: 1.35rem; line-height: 1.05; }
+      .sdf-stat span { color: var(--sdf-muted); font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+      .sdf-thin-bar { height: 9px; border-radius: 99px; background: var(--sdf-cell); border: 1px solid var(--sdf-cell-line); overflow: hidden; margin-bottom: 12px; }
+      .sdf-thin-bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--sdf-up), var(--sdf-left)); transition: width .35s ease; }
+      .sdf-board-shell {
+        position: relative; background: var(--sdf-card); border: 1px solid var(--sdf-line); border-radius: 24px;
+        box-shadow: var(--sdf-shadow); padding: 10px; overflow: hidden;
+      }
+      .sdf-board { display: grid; gap: 5px; width: 100%; aspect-ratio: 1/1; }
+      .sdf-cell {
+        position: relative; border-radius: 22%; background: var(--sdf-cell); border: 1px solid var(--sdf-cell-line);
+        display: grid; place-items: center; min-height: 0;
+      }
+      .sdf-cell.sdf-empty::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--sdf-line); }
+      .sdf-arrow {
+        position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 22%;
+        display: grid; place-items: center; padding: 0; min-height: 0; color: #fff;
+        transition: transform .38s cubic-bezier(.5, -0.1, .7, 1), opacity .38s ease;
+        will-change: transform;
+      }
+      .sdf-arrow svg { width: 72%; height: 72%; pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .22)); }
+      .sdf-arrow[data-dir="0"] { background: linear-gradient(160deg, color-mix(in srgb, var(--sdf-up) 78%, #fff), var(--sdf-up)); }
+      .sdf-arrow[data-dir="1"] { background: linear-gradient(160deg, color-mix(in srgb, var(--sdf-right) 78%, #fff), var(--sdf-right)); }
+      .sdf-arrow[data-dir="2"] { background: linear-gradient(160deg, color-mix(in srgb, var(--sdf-down) 78%, #fff), var(--sdf-down)); }
+      .sdf-arrow[data-dir="3"] { background: linear-gradient(160deg, color-mix(in srgb, var(--sdf-left) 78%, #fff), var(--sdf-left)); }
+      .sdf-arrow.sdf-leaving { z-index: 6; pointer-events: none; }
+      .sdf-arrow.sdf-blocked { animation: sdf-bump .36s ease; z-index: 5; box-shadow: inset 0 0 0 3px var(--sdf-bad); }
+      .sdf-arrow.sdf-blocker-flash { animation: sdf-flash .55s ease; }
+      .sdf-arrow.sdf-hint { animation: sdf-hint-pulse .55s ease-in-out 3; z-index: 5; box-shadow: 0 0 0 3px var(--sdf-gold), 0 0 18px var(--sdf-gold); }
+      @keyframes sdf-bump {
+        0% { transform: translate(0, 0); } 30% { transform: translate(var(--dx), var(--dy)); }
+        55% { transform: translate(calc(var(--dx) * -.45), calc(var(--dy) * -.45)); }
+        78% { transform: translate(calc(var(--dx) * .28), calc(var(--dy) * .28)); } 100% { transform: translate(0, 0); }
+      }
+      @keyframes sdf-flash { 0%, 100% { filter: none; } 35% { filter: brightness(1.55) saturate(1.4); } }
+      @keyframes sdf-hint-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+      .sdf-message { min-height: 1.55em; text-align: center; font-weight: 900; color: var(--sdf-muted); margin: 13px 6px 4px; line-height: 1.4; }
+      .sdf-message.sdf-warn { color: var(--sdf-bad); }
+      .sdf-controls { display: flex; gap: 10px; margin-top: 8px; }
+      .sdf-controls button {
+        flex: 1; border-radius: 17px; padding: 14px 10px; font-family: "Baloo 2", sans-serif;
+        font-size: 1.13rem; font-weight: 800; border: 1px solid var(--sdf-line); background: var(--sdf-card); color: var(--sdf-ink);
+        box-shadow: 0 6px 16px rgba(45, 38, 120, .09);
+      }
+      .sdf-controls .sdf-hint-btn { background: linear-gradient(135deg, #ffb703, #fb8500); color: #3a2400; border: 0; }
+      .sdf-controls button:active { transform: scale(.97); }
+
+      /* ---------- Vitória ---------- */
+      .sdf-overlay {
+        position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; padding: 18px;
+        background: rgba(16, 13, 44, .58); backdrop-filter: blur(3px);
+      }
+      .sdf-modal {
+        position: relative; width: min(420px, 100%); background: var(--sdf-card); color: var(--sdf-ink);
+        border-radius: 28px; padding: 28px 22px 22px; text-align: center; box-shadow: var(--sdf-shadow);
+        animation: sdf-pop .35s cubic-bezier(.2, 1.4, .4, 1); overflow: hidden;
+      }
+      @keyframes sdf-pop { from { transform: scale(.82); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      .sdf-modal h3 { font-family: "Baloo 2", "Nunito", sans-serif; margin: 0; line-height: 1.08; font-size: 2rem; }
+      .sdf-modal .sdf-big-stars { font-size: 2.5rem; letter-spacing: 6px; color: var(--sdf-gold); line-height: 1.25; text-shadow: 0 3px 0 rgba(0, 0, 0, .08); }
+      .sdf-modal .sdf-big-stars .sdf-off { color: var(--sdf-line); text-shadow: none; }
+      .sdf-modal p { color: var(--sdf-muted); font-weight: 800; line-height: 1.5; margin: 6px 0 18px; }
+      .sdf-modal .sdf-play-btn { margin-top: 0; }
+      .sdf-modal .sdf-row { display: flex; gap: 10px; margin-top: 10px; }
+      .sdf-modal .sdf-row button {
+        flex: 1; border-radius: 15px; padding: 12px 8px; font-weight: 900; font-size: 1rem;
+        border: 1px solid var(--sdf-line); background: var(--sdf-cell); color: var(--sdf-ink);
+      }
+      .sdf-confetti { position: absolute; top: -14px; width: 9px; height: 15px; border-radius: 3px; pointer-events: none; animation: sdf-fall linear forwards; }
+      @keyframes sdf-fall { to { transform: translateY(480px) rotate(680deg); opacity: .15; } }
+      /* Cartão do Sai da Frente! na Biblioteca: capa com as quatro setas */
+      #saiDaFrenteView { scroll-margin-top: 84px; }
+      .sdf-cover { background: #e9edff; padding: 14px; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) .sdf-cover { background: #1b1740; }
+      }
+      :root[data-theme="dark"] .sdf-cover { background: #1b1740; }
+      .sdf-cover-motif { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+      .sdf-cover-motif span { width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; color: #fff; box-shadow: 0 8px 18px rgba(45, 38, 120, .25); }
+      .sdf-cover-motif svg { width: 34px; height: 34px; }
+      .sdf-c-up { background: #0aa79b; } .sdf-c-right { background: #f59e0b; }
+      .sdf-c-down { background: #ef476f; } .sdf-c-left { background: #7c5cff; }
+      @media (max-width: 380px) {
+        .sdf-hero h2 { font-size: 1.45rem; } .sdf-motif span { width: 32px; height: 32px; }
+        .sdf-how { gap: 6px; } .sdf-how div { font-size: .78rem; padding: 9px 7px; }
+        .sdf-levels { gap: 6px; } .sdf-level-btn { font-size: 1rem; border-radius: 13px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sdf-arrow { transition: opacity .15s ease; }
+        .sdf-arrow.sdf-blocked, .sdf-arrow.sdf-hint, .sdf-modal, .sdf-confetti { animation: none; }
+        .sdf-bar > i, .sdf-thin-bar > i { transition: none; }
+      }
 </style>
 </head>
 <body class="on-inicio">
@@ -1330,6 +1541,15 @@ a{color:var(--green);font-weight:700}
 <button class="btn" type="button" id="raPlayBtn">Jogar</button>
 </div>
 </article>
+<article class="game-card">
+<div class="game-cover sdf-cover" aria-hidden="true"><div class="sdf-cover-motif"><span class="sdf-c-up"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(0deg)"><path d="M12 3 L20 12 L15.2 12 L15.2 21 L8.8 21 L8.8 12 L4 12 Z" fill="currentColor"/></svg></span><span class="sdf-c-right"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(90deg)"><path d="M12 3 L20 12 L15.2 12 L15.2 21 L8.8 21 L8.8 12 L4 12 Z" fill="currentColor"/></svg></span><span class="sdf-c-left"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(270deg)"><path d="M12 3 L20 12 L15.2 12 L15.2 21 L8.8 21 L8.8 12 L4 12 Z" fill="currentColor"/></svg></span><span class="sdf-c-down"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(180deg)"><path d="M12 3 L20 12 L15.2 12 L15.2 21 L8.8 21 L8.8 12 L4 12 Z" fill="currentColor"/></svg></span></div></div>
+<div class="game-body">
+<h3>Sai da Frente!</h3>
+<p>Limpe o tabuleiro: toque numa seta para ela deslizar para fora. Ela só sai se o caminho até a borda estiver livre — ache a ordem certa!</p>
+<div class="row"><span class="pill">Lógica</span><span class="pill">90 fases</span><span class="pill" id="sdfCardProgress">Comece na fase 1</span></div>
+<button class="btn" type="button" id="sdfPlayBtn">Jogar</button>
+</div>
+</article>
 </div>
 </div>
 <div id="cadeMinhaFotoView" class="mk-hidden">
@@ -1520,6 +1740,85 @@ a{color:var(--green);font-weight:700}
       </div>
     </div>
 </div>
+<div id="saiDaFrenteView" class="mk-hidden">
+<button class="btn secondary" type="button" id="sdfBackBtn">‹ Voltar à Biblioteca de Jogos</button>
+<div id="sai-da-frente-app">
+      <div class="sdf-wrap">
+        <div class="sdf-toolbar">
+          <button type="button" class="sdf-btn" id="sdf-btn-fullscreen" aria-pressed="false">
+            <span id="sdf-fullscreen-icon" aria-hidden="true"></span><span id="sdf-fullscreen-label">Tela cheia</span>
+          </button>
+        </div>
+
+        <!-- MAPA DE FASES -->
+        <section id="sdf-screen-map">
+          <div class="sdf-hero">
+            <div class="sdf-hero-top">
+              <div class="sdf-motif" aria-hidden="true">
+                <span class="sdf-m-up"></span><span class="sdf-m-right"></span>
+                <span class="sdf-m-left"></span><span class="sdf-m-down"></span>
+              </div>
+              <div>
+                <h2>Sai da Frente!</h2>
+                <p>Limpe o tabuleiro: toque numa seta para ela deslizar para fora. Ela só sai se o caminho até a borda estiver livre — ache a ordem certa!</p>
+              </div>
+            </div>
+            <div class="sdf-progress-row">
+              <span id="sdf-progress-text">0 de 90 fases</span>
+              <span class="sdf-stars-total"><b>★</b> <span id="sdf-stars-text">0/270</span></span>
+            </div>
+            <div class="sdf-bar" role="progressbar" aria-label="Progresso nas fases" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" id="sdf-progress-bar-wrap"><i id="sdf-progress-bar"></i></div>
+            <button class="sdf-play-btn" id="sdf-continue-btn" type="button">▶ Jogar fase 1</button>
+            <div class="sdf-how">
+              <div><b>1 · Toque</b>Numa seta para tentar tirar ela do tabuleiro.</div>
+              <div><b>2 · Caminho livre</b>Se outra seta estiver na frente, ela trava.</div>
+              <div><b>3 · Limpe tudo</b>Tire todas as setas para vencer a fase.</div>
+            </div>
+          </div>
+          <div id="sdf-sections"></div>
+          <p class="sdf-foot">São 90 fases: 30 no Fácil, 30 no Normal e 30 no Difícil.<br />Seu progresso fica salvo na sua conta.</p>
+        </section>
+
+        <!-- JOGO -->
+        <section id="sdf-screen-game" class="sdf-hidden">
+          <div class="sdf-game-top">
+            <button class="sdf-icon-btn" id="sdf-back-btn" type="button">← Mapa</button>
+            <div class="sdf-game-title">
+              <h2 id="sdf-game-title">Fase 1</h2>
+              <p id="sdf-game-sub">Fácil</p>
+            </div>
+            <button class="sdf-icon-btn" id="sdf-sound-btn" type="button" aria-pressed="true">Som: ligado</button>
+          </div>
+          <div class="sdf-stats">
+            <div class="sdf-stat"><b id="sdf-stat-left">0</b><span>Restam</span></div>
+            <div class="sdf-stat"><b id="sdf-stat-errors">0</b><span>Erros</span></div>
+            <div class="sdf-stat"><b id="sdf-stat-hints">0</b><span>Dicas</span></div>
+          </div>
+          <div class="sdf-thin-bar"><i id="sdf-level-bar"></i></div>
+          <div class="sdf-board-shell"><div class="sdf-board" id="sdf-board"></div></div>
+          <p class="sdf-message" id="sdf-message" aria-live="polite">Toque numa seta com o caminho livre até a borda.</p>
+          <div class="sdf-controls">
+            <button class="sdf-hint-btn" id="sdf-hint-btn" type="button">💡 Dica</button>
+            <button id="sdf-restart-btn" type="button">↻ Reiniciar</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- VITÓRIA -->
+      <div class="sdf-overlay sdf-hidden" id="sdf-win-overlay" role="dialog" aria-modal="true" aria-labelledby="sdf-win-title">
+        <div class="sdf-modal" id="sdf-win-modal">
+          <h3 id="sdf-win-title">Fase concluída!</h3>
+          <div class="sdf-big-stars" id="sdf-win-stars" aria-hidden="true">★★★</div>
+          <p id="sdf-win-text"></p>
+          <button class="sdf-play-btn" id="sdf-next-btn" type="button">Próxima fase →</button>
+          <div class="sdf-row">
+            <button id="sdf-replay-btn" type="button">↻ Repetir</button>
+            <button id="sdf-win-map-btn" type="button">Mapa de fases</button>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
 </div>
 </section>
 
@@ -1528,12 +1827,12 @@ a{color:var(--green);font-weight:700}
 <div class="card"><h2>Sobre o O plano perfeito</h2>
 <p>O <strong>O plano perfeito</strong> é o seu organizador pessoal completo, reunindo em um só lugar tudo o que você precisa para planejar a vida e acompanhar o seu progresso: sonhos, dinheiro, leitura, agenda, carreira, saúde e projetos.</p>
 <p>Na aba <strong>Início</strong>, você vê o resumo do dia: sonhos ativos, livros lidos, saldo do mês, favoritos e total investido. Em <strong>Sonhos</strong>, seus projetos são organizados por prazo — curto prazo (até 1 ano), médio prazo (de 1 a 5 anos), longo prazo (de 5 a 10 anos) e para vida (mais de 10 anos) — com custo estimado, próxima etapa e envio para a Agenda; e na sub-aba <strong>Ikigai</strong> você responde às perguntas das quatro áreas — o que ama fazer, o que faz bem, o que o mundo precisa e pelo que pode ser pago — e o app formula o seu Ikigai a partir das suas respostas, salvo na sua conta, com opções de editar e excluir quando quiser. Em <strong>Finanças</strong>, a visão geral mostra no topo os dados gerais do seu mês — total de entradas, total de saídas e saldo — vindos da sub-aba <strong>Entradas e Saídas</strong>, e logo abaixo a sua própria regra de divisão da renda (como 50/30/20 ou qualquer divisão que você criar), calculada sobre o total de entradas do mês, com metas e gráficos sincronizados; você acompanha os gastos do mês — inclusive os recorrentes —, lança na sub-aba <strong>Entradas e Saídas</strong> quanto entra e quanto sai, mês a mês — escolhendo adicionar os dados diariamente, semanalmente ou mensalmente, com cada lançamento visível na lista, com Editar e Excluir, e os totais de entradas, saídas e saldo aparecendo de forma geral no topo da visão geral —, anota em Devedores quem está te devendo, com categoria, dinheiro ou cartão, vencimento e recorrência — cada anotação fica salva com os botões Marcar como pago, Editar e Excluir, e cada parcela mostra o mês a que pertence, cadastra aplicações com projeção de juros compostos, define sua meta de liberdade financeira e baixa planilhas (CSV) e gráficos do seu progresso.</p>
-<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, e o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada — os dois com progresso e recorde salvos na sua conta.</p>
+<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, e o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre — os três com progresso, estrelas e recorde salvos na sua conta.</p>
 <p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro.</p>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.12.0</b></div>
+<div><span class="muted small">Versão do app</span><b>1.13.0</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -1608,7 +1907,7 @@ if($('jogosIntro'))$('jogosIntro').textContent=n?(n+', jogo de lógica não é s
 if($('bibliotecaTitle'))$('bibliotecaTitle').textContent=n?('Biblioteca de Jogos — seus jogos, '+n):'Biblioteca de Jogos';
 if($('bibliotecaIntro'))$('bibliotecaIntro').textContent=n?(n+', é aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.'):'É aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.';
 if($('editNameInput')&&full)$('editNameInput').value=full;
-if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(window.raSyncUser)window.raSyncUser();if(typeof renderInicio==='function')renderInicio()}
+if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(window.raSyncUser)window.raSyncUser();if(window.sdfSyncUser)window.sdfSyncUser();if(typeof renderInicio==='function')renderInicio()}
 function renderTaste(){var box=$('tasteBox');if(!box)return;var title=$('tasteTitle'),intro=$('tasteIntro'),n=firstName();
 if(!hasTaste()){if(title)title.textContent=n?('Seu estilo de leitura, '+n):'Seu estilo de leitura';if(intro)intro.textContent=(n?n+', ainda ':'Ainda ')+'estou aprendendo o seu gosto. Marque livros como lidos, avalie com estrelas e favorite os que você mais gostar — aí passo a priorizar os gêneros e autores parecidos com eles, em vez de sugestões genéricas.';box.innerHTML='';return}
 var tg=topEntries(state.prefs.genres,3),ta=topEntries(state.prefs.authors,3);var maxG=Math.max.apply(null,tg.map(function(k){return state.prefs.genres[k]}).concat([1]));
@@ -3355,7 +3654,10 @@ registerServiceWorker();
         function abrirJogo() {
           sincronizarUsuario();
           var vista = $("cadeMinhaFotoView"), casa = $("bibliotecaHome");
+          var outra1 = $("repeteAiView"), outra2 = $("saiDaFrenteView");
           if (casa) casa.classList.add("mk-hidden");
+          if (outra1) outra1.classList.add("mk-hidden");
+          if (outra2) outra2.classList.add("mk-hidden");
           if (vista) vista.classList.remove("mk-hidden");
           mostrarMapa();
         }
@@ -3733,9 +4035,10 @@ registerServiceWorker();
         }
         function abrirJogo() {
           sincronizarUsuario();
-          var vista = $("repeteAiView"), casa = $("bibliotecaHome"), outra = $("cadeMinhaFotoView");
+          var vista = $("repeteAiView"), casa = $("bibliotecaHome"), outra = $("cadeMinhaFotoView"), outra2 = $("saiDaFrenteView");
           if (casa) casa.classList.add("mk-hidden");
           if (outra) outra.classList.add("mk-hidden");
+          if (outra2) outra2.classList.add("mk-hidden");
           if (vista) vista.classList.remove("mk-hidden");
           renderStats();
           atualizarCartao();
@@ -3813,6 +4116,516 @@ registerServiceWorker();
               playerIndex: playerIndex,
               difficulty: difficulty,
               records: { facil: records.facil, normal: records.normal, dificil: records.dificil }
+            };
+          }
+        };
+      })();
+</script>
+<script>
+/* Sai da Frente! — incorporado na Biblioteca de Jogos (aba Jogos).
+   Progresso e estrelas salvos por login, neste aparelho. */
+      (function () {
+        "use strict";
+        /* 90 fases geradas por construção reversa e validadas com resolvedor:
+           toda fase tem solução. Cada string é o tabuleiro linha a linha
+           (^ cima, > direita, v baixo, < esquerda, . vazio).
+           Mesmas fases do jogo separado. */
+        var LEVELS = ["..v<.^<<..>v>^>.", "^<^<^.v.>.v^..>.", ">>..<<<v.^<v^..v", ".v>..>^.v.<^<>^^", "^v>^>..^^.^.v<<<", "..v>^>>>...^..<>^.^v..<v<", "<<v...>>.>^^.<.^.v<^v..<.", "<.>^>^.v.^.v.^..v<<<>.>.v", "v.<.v.^<>>.^.v<.^>.v<^.>.", "^>>>>..^v^^...<^vv.<v<..<", "<.<<.^^v.<>...v<^>vv^>.>.", "<<<.^^<vv.^>vv>.>>..v..>^", "<<<>>v>^v.>...^<.^v^>.>.v", "<.<>>^v^..^.<>^^>v.^v<.<v", "<<>>^v>.^.v.v>>.v.^^<<<>.", "^>v^>^<.<^<v..v>v.^v.<<>>", ">>>.^<.<v^v<>v..^^.>v<<v^", "..>^^^^<<^^>.vvv>>.vv<<<>", "..<^<^<>v>v.>.^v^vv^<<<>>", "^<^<>^<v>vv.<>>.^.^vv<>>>", "<v>>.>>...^^<...^vv.^.^.v<.^^.<<<>.v", "..<.<^>>>..^v>>..^v<^^^.v>..v..<<^v.", ".<.<>v.<v^>.^..v>>.<<<^.^^v>.v^.>..v", "<.>.>.^>>..^^v.<^>v<.>>....v<.v<<v^^", "<<.<.^^<^^<^.v.v>^..^..<<<>v>v>v...>", "^>..>>^.^<.^.v^<v^<>..v.vv>..><<<.v^", ".<..<>^<<>.v.<>^^v^>v.v.^..<>vv<<^>.", "<.<<>>^<>.^^v....^..>^^>v>..^v<<>vvv", "<^<v>>^^^.<^>^..v.<v<..<v.^.>v<<v>>.", "<>^>.^^>.>^.^..v^^vv..^v<<.<vv<<>.>>", "v>>>>^<<^<>^v....<<.^.^<v..<.<v>>>>v", "^>v>>v<>..>v^.<>>>^v>.>>^.<..v.<<<^.", "^<<<<>^.<v>^v>^>.^v.^.^><<..<.v<<<.<", ">.>>^.<<<.<<>^v^.^>^v^^^>v.>.v>.>>>.", ".<<>.>v^<.<^<.<<<^v...>^v>^>v>v<^^v^", ">>>>.>>..>^^<<<v^.^.^v<.v>>v.^v<^v^^", "vv^v>>v.^.<^<<^<<>vv..<^v<..<<v<^<>>", "v^^<<^v>^>>>.>..v>vv^..^vv^.<<v<<<>>", "<<^v<^^>..v^<<...<^>^>vv<^>vvv^>v>>v", "^<<>>^^^v.^^^.<<>>^>v.^^<.v<.<>>v>>v", "<.<.^<^<<v>>^^<v.v^.v>^>^>v>vv^^v>>v", "<>>^>>^^<^<^>^^v>>v^.v.^v<.v.<v<^v>>", "<<>>>>v<v^^v<<<..vv<<<>.<v>^^vv<<^^>", "^<<<>>>^v>^^v^v<<^.>v.v><<v<.<v<vv<v", "^<^<v>^v>^>^<<<^<v>.^>>v>.>v>v<<vv<v", ".<<.<^vv^.^.<.>>>^..>v.<^..vv^^.v>.v<v^.>>v.<v<<<", "^v.>>>>^.>>..^.vv..<^.v.<^^>.v..^v>v<<.^.^<v<<vv<", ".<<^<<vv>..^>><>^^>>>.v.^<.>>.^^..vv....^vv<<^>>v", "^.<<<<^^>^.^vv>>^...><.^^.v<.v.<.v>^>.>..vv<<>^>v", "<>^^^>^^..<..v>...^>vv>>..>v.v<v^^vv<^>..><<<<<<v", "v>>^>>>v.v.>.^..<<<<^v^<v.>>v<..^.^<>..^>vv.<v^>v", "^vv^>>><<v^v.^>>...^^<>....^v..v.^^v<<<v<<v<<<<>>", "<<<<<>^^>.vv^^^^v>..v^>...>>^.v..<>^^v..vvvvv<<>>", "^<<v>>>^v.<.<^<<>v>>><<.<.^<<.<...<^.>.v^^v<v<>>v", "^<<<<<<^v...vv^<^>^.v^.^.<v>^..<>>>v>^>..>v<v>v>v", "<<^<<<>^>^...^^v^^^.^^..^>>>vv>.v>>vv<..<<<<^^>vv", "<<<^^>><^vv^v^^>v>>.>^>...>>^.vv^.<vv..^.vv<<<<<>", ">>^^>>^>.^^>^^<.v.<<v<<<^>.vv^...<vvv.^>>v<>>v>>v", "^^<>>>>^^vv.v^>^>...^<^<<.v>v^v.<.^v<v<.v>v<v<>>v", "^<>>>^>^^<^.v>v^^^.v^v^.^^>>v<.v.<>.>.vv>><<<v<v<", ">>>>^>>vv<^^<.<.<..<^<.<<v>^v.^<.^^vv.vv<>vv<vv<<", "<v>^^>>v..>^^^<<..^.^vv>.^^^<<<v>^>v<vv.^<<v<<<^.", "<<<<<^>^^v<<^v^^.<.vv>...>v..>>>>>>>^v^^>><<.>v>>", "^<^v>>^^>^.^^^>>...v><<<<^.^^>>vvv^^v>.vvv.<<<v>>", "<^>^>.>^^<<^>^.^v..^<<<<..^<<^.^^vv^<v<^vv>v>>>>v", "^<<<<^^^>^.v^^^<.<..<<<<.v^<<<<<.<>^>^>.>>v<<v<^^", "vv^>>>>v..<^v^<<^<.v>v<.>^v^v<.<.v<v<^v<vvvv<<>>>", ">^>^>^><<<<.^>.v^.>^>>v.vv^^.<<<.^<^vvvv^^<v<v<^>", "<<^>>>^>vv.>^^<>>>.^><<<<.<>v.v>.>^v<.^v>>v<<vv^^", "<<^<^>^<<<v.>^<^.v^>>^<<.^v^^.<v<v<^.>v>vv^>>v^vv", "<<<<>^^^<<<<vv^^.<<>><^^.>.v^^^<.>><v<.^>>vvv<<>v", "<^<^^<^^^<v^<<>^^.^.v<^<v<>>v...^vv>^>v>>><^vv<v>", "<^<^^>^<^v^<<v<>.^>>>^v.^vv><v<^<vv>v>>..v<<<^v>v", "<^^^^<^<^>v^>^<<.<^<^^^.v^<^>^.v>>>^^>.^>^>vvvvv^", "v^>^^>>>^>^^^^v^.>>>><^>>..>v.^vv^^<<>>>>><<vv<^v", "<^v^vv>>v^v.>>.^<.<^..<^>>.^v.^^<^.^.v>^<v..<v<<v...vvv<v<>>vvv>", "^^<<^v>^<^<.<v.v<.v.^.^v.^v..>.v>>...>>><v<..>>v<<<<<<vv>v>>v>>>", "v^^>^^>^v<v>^^.^vv.>^..^v<v^^..^v<.<^v^^v<<..<.<.<vv..^vv<v<>>>>", "^<<<>^>>^<>>.>>.<<.<<^<>>.>..^v^v^v.^>v><^v^.<.^v^v....<v<v^<vv<", "<>>^^>>^>..^^>>^<<<<^>>^>.^v^>.^v.^...^^<>>..>.>vv<.v^^><<<<v^v^", "v^^^^<<>v>.^.>>>v^^<^..^<<<<..<<<^..<^.<<<<<v<.v<>.>v.>vv>^^v>>v", "vv^^v>>^<v^<<^>^>v..>.>><<^>>.>^<.^v.v.^<<<.v.^><v^.vv.^>v>>vv>v", "<<.^v>>^^<^>>>>^^^>>..>>^^^<.^v^<v>v.>v.v.>.v>>>v<>...v^<<<v<^v^", "^>^>>^^^^<^<<>>><<...<^^^.v.v.<^<^.vv.v^<<.<.^>v<>>>>vvv^^>v>v>v", "v^^^^^v^<<<<v>.^>^>..^>^<^^..>v><.^>v>>^<>>.v>v^v^.vv..^<<>vv>>v", "<<^^<>>>vvv^.>>>v.<^.<>><<.<..^^<<.>.v>><<<.^v^^<v<<vv^^v<v<vv<^", ">>^^^^>^<<<^^<<^^.^^.^<vv..v^>>>v^v.>v.v>vv>>.>v>vv>>..v<vvv^v^v", "^^^<^<vv<^^>^..v<<^>>>>><>.^^v>>v.^<<vv><.^.^vv><>>>>>.>>vv>.v>v", "^^<^<>^^^<v.>v.^<<<^>.>>^^<^<>>><^.^<.>>^^..<<>>^^v^v.<^vv>>v>>v", "<<^^^<<>^<v^..<<^<v.^<<><<<^^.>><<<.<<v>^vv^<.<<^vv.^>vv<<v^>>>>"];
+        var TOTAL = LEVELS.length; // 90
+        var DIFFS = [
+          { name: "Fácil",   from: 1,  to: 30, color: "var(--sdf-up)" },
+          { name: "Normal",  from: 31, to: 60, color: "var(--sdf-right)" },
+          { name: "Difícil", from: 61, to: 90, color: "var(--sdf-down)" }
+        ];
+        var DIRS = [ [-1,0], [0,1], [1,0], [0,-1] ]; // cima, direita, baixo, esquerda
+        var DIR_NAME = ["para cima", "para a direita", "para baixo", "para a esquerda"];
+        var CHAR_DIR = { "^":0, ">":1, "v":2, "<":3 };
+
+        function $(id) { return document.getElementById(id); }
+        var appJogo = $("sai-da-frente-app");
+
+        function arrowSVG(dir) {
+          var rot = dir * 90;
+          return '<svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(' + rot + 'deg)">' +
+            '<path d="M12 3 L20 12 L15.2 12 L15.2 21 L8.8 21 L8.8 12 L4 12 Z" fill="currentColor"/></svg>';
+        }
+        var LOCK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4">' +
+          '<rect x="5" y="10.5" width="14" height="9.5" rx="2.5" fill="currentColor" stroke="none"/>' +
+          '<path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>';
+
+        /* ---------- progresso salvo na conta logada ----------
+           Dentro do app, o progresso é da conta logada neste aparelho:
+           a chave leva o login, nada é compartilhado entre contas. */
+        var loginAtual = null;
+        function loginDoApp() {
+          return (window.state && window.state.profile && window.state.profile.login) || "";
+        }
+        function chaveProgresso() { return "opp_sai_da_frente_progresso_" + loginAtual; }
+        var progress = { done: {}, sound: true };
+
+        function loadProgress() {
+          var base = { done: {}, sound: true };
+          if (!loginAtual) return base;
+          try {
+            var raw = window.localStorage.getItem(chaveProgresso());
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              if (parsed && typeof parsed === "object") {
+                if (parsed.done && typeof parsed.done === "object") base.done = parsed.done;
+                if (typeof parsed.sound === "boolean") base.sound = parsed.sound;
+              }
+            }
+          } catch (e) { /* aparelho sem acesso ao armazenamento: progresso só na sessão */ }
+          return base;
+        }
+        function saveProgress() {
+          if (!loginAtual) return;
+          try { window.localStorage.setItem(chaveProgresso(), JSON.stringify(progress)); } catch (e) {}
+        }
+        function doneCount() { return Object.keys(progress.done).length; }
+        function totalStars() {
+          var s = 0;
+          for (var k in progress.done) s += (progress.done[k].stars || 0);
+          return s;
+        }
+        function unlockedUpTo() {
+          var n = 1;
+          while (n <= TOTAL && progress.done[n]) n++;
+          return Math.min(n, TOTAL);
+        }
+        function diffOf(level) {
+          for (var i = 0; i < DIFFS.length; i++)
+            if (level >= DIFFS[i].from && level <= DIFFS[i].to) return DIFFS[i];
+          return DIFFS[0];
+        }
+        function starsHTML(stars) {
+          var out = "";
+          for (var i = 1; i <= 3; i++) out += i <= stars ? "★" : '<span class="sdf-off">★</span>';
+          return out;
+        }
+
+        /* ---------- som (WebAudio, criado no primeiro toque) ---------- */
+        var audioCtx = null;
+        function beep(freq, dur, type, delay, vol) {
+          if (!progress.sound) return;
+          try {
+            if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            if (audioCtx.state === "suspended") audioCtx.resume();
+            var t = audioCtx.currentTime + (delay || 0);
+            var osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+            osc.type = type || "sine"; osc.frequency.setValueAtTime(freq, t);
+            gain.gain.setValueAtTime(vol || 0.12, t);
+            gain.gain.exponentialRampToValueAtTime(0.001, t + dur);
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.start(t); osc.stop(t + dur + 0.02);
+          } catch (e) {}
+        }
+        function soundExit(dir) { beep([740, 620, 520, 860][dir], 0.16, "triangle", 0, 0.13); }
+        function soundBlocked() { beep(165, 0.18, "square", 0, 0.06); }
+        function soundWin() { [523, 659, 784, 1047].forEach(function (f, i) { beep(f, 0.28, "triangle", i * 0.11, 0.13); }); }
+
+        /* ---------- mapa de fases ---------- */
+        document.querySelectorAll("#sai-da-frente-app .sdf-motif span").forEach(function (el, i) {
+          el.innerHTML = arrowSVG([0, 1, 3, 2][i]);
+        });
+
+        function renderMap() {
+          var done = doneCount(), unlocked = unlockedUpTo();
+          $("sdf-progress-text").textContent = done + " de " + TOTAL + " fases";
+          $("sdf-stars-text").textContent = totalStars() + "/" + (TOTAL * 3);
+          $("sdf-progress-bar").style.width = (done / TOTAL * 100) + "%";
+          $("sdf-progress-bar-wrap").setAttribute("aria-valuenow", String(done));
+          $("sdf-continue-btn").textContent = done >= TOTAL
+            ? "🏆 Você zerou o jogo! Jogar fase 90 de novo"
+            : (done === 0 ? "▶ Jogar fase 1" : "▶ Continuar na fase " + unlocked);
+
+          var html = "";
+          DIFFS.forEach(function (diff) {
+            var count = 0;
+            for (var l = diff.from; l <= diff.to; l++) if (progress.done[l]) count++;
+            html += '<div class="sdf-section"><div class="sdf-section-head">' +
+              '<h3><span class="sdf-dot" style="background:' + diff.color + '"></span>' + diff.name +
+              ' <span class="sdf-range">fases ' + diff.from + "–" + diff.to + "</span></h3>" +
+              '<span class="sdf-count">' + count + "/30</span></div>" +
+              '<div class="sdf-levels">';
+            for (var lv = diff.from; lv <= diff.to; lv++) {
+              var rec = progress.done[lv];
+              var locked = lv > unlocked;
+              var cls = "sdf-level-btn" + (rec ? " sdf-done" : "") + (lv === unlocked && !rec ? " sdf-next" : "");
+              html += '<button type="button" class="' + cls + '" data-level="' + lv + '"' +
+                (locked ? " disabled" : "") +
+                ' aria-label="Fase ' + lv + (locked ? " (bloqueada)" : rec ? " (concluída, " + rec.stars + " de 3 estrelas)" : "") + '">' +
+                (locked ? LOCK_SVG + "<span>" + lv + "</span>"
+                        : "<span>" + lv + '</span><span class="sdf-lv-stars">' + (rec ? starsHTML(rec.stars) : "") + "</span>") +
+                "</button>";
+            }
+            html += "</div></div>";
+          });
+          $("sdf-sections").innerHTML = html;
+          $("sdf-sections").querySelectorAll(".sdf-level-btn:not(:disabled)").forEach(function (btn) {
+            btn.addEventListener("click", function () { startLevel(parseInt(btn.dataset.level, 10)); });
+          });
+        }
+
+        function showScreen(name) {
+          $("sdf-screen-map").classList.toggle("sdf-hidden", name !== "map");
+          $("sdf-screen-game").classList.toggle("sdf-hidden", name !== "game");
+          if (emTelaCheia()) { appJogo.scrollTop = 0; }
+          else {
+            var vista = $("saiDaFrenteView");
+            if (vista) vista.scrollIntoView({ block: "start" });
+          }
+        }
+
+        /* ---------- partida ---------- */
+        var game = null; // {level, n, grid[][], total, left, errors, hints, won}
+
+        function startLevel(level) {
+          var s = LEVELS[level - 1];
+          var n = Math.round(Math.sqrt(s.length));
+          var grid = [], total = 0;
+          for (var r = 0; r < n; r++) {
+            grid.push([]);
+            for (var c = 0; c < n; c++) {
+              var ch = s[r * n + c];
+              grid[r].push(ch === "." ? null : CHAR_DIR[ch]);
+              if (ch !== ".") total++;
+            }
+          }
+          game = { level: level, n: n, grid: grid, total: total, left: total, errors: 0, hints: 0, won: false };
+          $("sdf-win-overlay").classList.add("sdf-hidden");
+          $("sdf-game-title").textContent = "Fase " + level;
+          $("sdf-game-sub").textContent = diffOf(level).name + " · tabuleiro " + n + "×" + n + " · " + total + " setas";
+          setMessage("Toque numa seta com o caminho livre até a borda.", false);
+          renderBoard();
+          updateStats();
+          showScreen("game");
+        }
+
+        function renderBoard() {
+          var board = $("sdf-board");
+          board.style.gridTemplateColumns = "repeat(" + game.n + ", 1fr)";
+          var html = "";
+          for (var r = 0; r < game.n; r++)
+            for (var c = 0; c < game.n; c++) {
+              var d = game.grid[r][c];
+              html += '<div class="sdf-cell' + (d === null ? " sdf-empty" : "") + '" data-r="' + r + '" data-c="' + c + '">' +
+                (d === null ? "" :
+                  '<button type="button" class="sdf-arrow" data-dir="' + d + '" data-r="' + r + '" data-c="' + c +
+                  '" aria-label="Seta ' + DIR_NAME[d] + ", linha " + (r + 1) + ", coluna " + (c + 1) + '">' +
+                  arrowSVG(d) + "</button>") +
+                "</div>";
+            }
+          board.innerHTML = html;
+          board.querySelectorAll(".sdf-arrow").forEach(function (el) {
+            el.addEventListener("click", function () {
+              tapArrow(parseInt(el.dataset.r, 10), parseInt(el.dataset.c, 10), el);
+            });
+          });
+        }
+
+        function cellEl(r, c) {
+          return $("sdf-board").querySelector('.sdf-cell[data-r="' + r + '"][data-c="' + c + '"]');
+        }
+        function arrowEl(r, c) {
+          return $("sdf-board").querySelector('.sdf-arrow[data-r="' + r + '"][data-c="' + c + '"]');
+        }
+        function setMessage(text, warn) {
+          var m = $("sdf-message");
+          m.textContent = text;
+          m.classList.toggle("sdf-warn", !!warn);
+        }
+        function updateStats() {
+          $("sdf-stat-left").textContent = game.left;
+          $("sdf-stat-errors").textContent = game.errors;
+          $("sdf-stat-hints").textContent = game.hints;
+          $("sdf-level-bar").style.width = ((game.total - game.left) / game.total * 100) + "%";
+        }
+
+        /* Primeira seta no caminho até a borda, ou null se estiver livre. */
+        function blockerAt(r, c) {
+          var d = game.grid[r][c];
+          if (d === null) return null;
+          var dr = DIRS[d][0], dc = DIRS[d][1];
+          var rr = r + dr, cc = c + dc;
+          while (rr >= 0 && rr < game.n && cc >= 0 && cc < game.n) {
+            if (game.grid[rr][cc] !== null) return [rr, cc];
+            rr += dr; cc += dc;
+          }
+          return null;
+        }
+        function freeArrows() {
+          var out = [];
+          for (var r = 0; r < game.n; r++)
+            for (var c = 0; c < game.n; c++)
+              if (game.grid[r][c] !== null && !blockerAt(r, c)) out.push([r, c]);
+          return out;
+        }
+
+        function tapArrow(r, c, el) {
+          if (!game || game.won || game.grid[r][c] === null) return;
+          if (el.classList.contains("sdf-blocked") || el.classList.contains("sdf-leaving")) return;
+          var dir = game.grid[r][c];
+          var blocker = blockerAt(r, c);
+
+          if (blocker) {
+            game.errors++;
+            updateStats();
+            soundBlocked();
+            var cell = el.parentElement.getBoundingClientRect();
+            el.style.setProperty("--dx", (DIRS[dir][1] * cell.width * 0.34) + "px");
+            el.style.setProperty("--dy", (DIRS[dir][0] * cell.height * 0.34) + "px");
+            el.classList.remove("sdf-hint");
+            el.classList.add("sdf-blocked");
+            var bEl = arrowEl(blocker[0], blocker[1]);
+            if (bEl) {
+              bEl.classList.remove("sdf-blocker-flash");
+              void bEl.offsetWidth;
+              bEl.classList.add("sdf-blocker-flash");
+            }
+            setMessage("Travou! Tem outra seta na frente dela. Tire aquela primeiro.", true);
+            setTimeout(function () { el.classList.remove("sdf-blocked"); }, 400);
+            return;
+          }
+
+          /* Sai deslizando para fora do tabuleiro. */
+          game.grid[r][c] = null;
+          game.left--;
+          soundExit(dir);
+          var boardW = $("sdf-board").getBoundingClientRect().width;
+          el.classList.remove("sdf-hint");
+          el.classList.add("sdf-leaving");
+          el.style.transform = "translate(" + (DIRS[dir][1] * boardW) + "px," + (DIRS[dir][0] * boardW) + "px)";
+          el.style.opacity = "0";
+          updateStats();
+          if (game.left > 0) setMessage("Boa! Restam " + game.left + (game.left === 1 ? " seta." : " setas."), false);
+          setTimeout(function () {
+            var cell = cellEl(r, c);
+            if (cell) { cell.classList.add("sdf-empty"); cell.innerHTML = ""; }
+          }, 400);
+
+          if (game.left === 0) winLevel();
+        }
+
+        function winLevel() {
+          game.won = true;
+          var stars = game.errors === 0 ? 3 : (game.errors <= 3 ? 2 : 1);
+          var prev = progress.done[game.level];
+          if (!prev || stars > prev.stars)
+            progress.done[game.level] = { stars: stars, errors: game.errors };
+          saveProgress();
+          atualizarCartao();
+          soundWin();
+          setTimeout(function () {
+            $("sdf-win-title").textContent = game.level >= TOTAL ? "Você zerou o Sai da Frente!" : "Fase " + game.level + " concluída!";
+            $("sdf-win-stars").innerHTML = starsHTML(stars);
+            $("sdf-win-text").textContent =
+              (game.errors === 0 ? "Perfeito, nenhum erro! " : game.errors + (game.errors === 1 ? " erro. " : " erros. ")) +
+              (game.hints > 0 ? "Dicas usadas: " + game.hints + ". " : "") +
+              (game.level >= TOTAL
+                ? "Você limpou as 90 fases. Parabéns!"
+                : "A fase " + (game.level + 1) + " foi desbloqueada.");
+            $("sdf-next-btn").textContent = game.level >= TOTAL ? "Voltar ao mapa" : "Próxima fase →";
+            $("sdf-win-overlay").classList.remove("sdf-hidden");
+            launchConfetti();
+            $("sdf-next-btn").focus();
+          }, 480);
+        }
+
+        function launchConfetti() {
+          var modal = $("sdf-win-modal");
+          modal.querySelectorAll(".sdf-confetti").forEach(function (el) { el.remove(); });
+          var colors = ["#0aa79b", "#f59e0b", "#ef476f", "#7c5cff", "#ffb703"];
+          for (var i = 0; i < 42; i++) {
+            var piece = document.createElement("span");
+            piece.className = "sdf-confetti";
+            piece.style.left = (Math.random() * 96) + "%";
+            piece.style.background = colors[i % colors.length];
+            piece.style.animationDuration = (1.1 + Math.random() * 1.1) + "s";
+            piece.style.animationDelay = (Math.random() * 0.35) + "s";
+            modal.appendChild(piece);
+            (function (el) { setTimeout(function () { el.remove(); }, 2800); })(piece);
+          }
+        }
+
+        /* ---------- controles ---------- */
+        $("sdf-continue-btn").addEventListener("click", function () {
+          startLevel(doneCount() >= TOTAL ? TOTAL : unlockedUpTo());
+        });
+        $("sdf-back-btn").addEventListener("click", function () {
+          $("sdf-win-overlay").classList.add("sdf-hidden");
+          renderMap();
+          showScreen("map");
+        });
+        $("sdf-restart-btn").addEventListener("click", function () {
+          if (game) startLevel(game.level);
+        });
+        $("sdf-hint-btn").addEventListener("click", function () {
+          if (!game || game.won) return;
+          var free = freeArrows();
+          if (!free.length) return;
+          /* Dica: a seta livre que destrava mais setas (é a única na frente delas). */
+          var best = free[0], bestScore = -1;
+          free.forEach(function (pos) {
+            var score = 0;
+            for (var r = 0; r < game.n; r++)
+              for (var c = 0; c < game.n; c++) {
+                if (game.grid[r][c] === null || (r === pos[0] && c === pos[1])) continue;
+                var b = blockerAt(r, c);
+                if (b && b[0] === pos[0] && b[1] === pos[1]) score++;
+              }
+            if (score > bestScore) { bestScore = score; best = pos; }
+          });
+          game.hints++;
+          updateStats();
+          beep(980, 0.14, "sine", 0, 0.1);
+          var el = arrowEl(best[0], best[1]);
+          if (el) {
+            el.classList.remove("sdf-hint");
+            void el.offsetWidth;
+            el.classList.add("sdf-hint");
+            setTimeout(function () { el.classList.remove("sdf-hint"); }, 1800);
+          }
+          setMessage("Dica: a seta destacada em amarelo pode sair agora.", false);
+        });
+        function renderSoundBtn() {
+          $("sdf-sound-btn").textContent = progress.sound ? "Som: ligado" : "Som: desligado";
+          $("sdf-sound-btn").setAttribute("aria-pressed", String(progress.sound));
+        }
+        $("sdf-sound-btn").addEventListener("click", function () {
+          progress.sound = !progress.sound;
+          saveProgress();
+          renderSoundBtn();
+          if (progress.sound) beep(760, 0.12, "triangle", 0, 0.1);
+        });
+        $("sdf-next-btn").addEventListener("click", function () {
+          $("sdf-win-overlay").classList.add("sdf-hidden");
+          if (game && game.level < TOTAL) startLevel(game.level + 1);
+          else { renderMap(); showScreen("map"); }
+        });
+        $("sdf-replay-btn").addEventListener("click", function () {
+          $("sdf-win-overlay").classList.add("sdf-hidden");
+          if (game) startLevel(game.level);
+        });
+        $("sdf-win-map-btn").addEventListener("click", function () {
+          $("sdf-win-overlay").classList.add("sdf-hidden");
+          renderMap();
+          showScreen("map");
+        });
+
+        /* ---------- tela cheia (só a área do jogo) ---------- */
+        var iconeExpandir = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+        var iconeRecolher = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+        function emTelaCheia() {
+          return document.fullscreenElement === appJogo ||
+            document.webkitFullscreenElement === appJogo ||
+            appJogo.classList.contains("sdf-expanded");
+        }
+        function atualizarBotaoTelaCheia() {
+          var ativo = emTelaCheia();
+          $("sdf-fullscreen-icon").innerHTML = ativo ? iconeRecolher : iconeExpandir;
+          $("sdf-fullscreen-label").textContent = ativo ? "Sair da tela cheia" : "Tela cheia";
+          $("sdf-btn-fullscreen").setAttribute("aria-pressed", ativo ? "true" : "false");
+        }
+        function expandirJogo() { /* reserva sem Fullscreen API */
+          appJogo.classList.add("sdf-expanded");
+          atualizarBotaoTelaCheia();
+        }
+        function sairTelaCheia() {
+          if (appJogo.classList.contains("sdf-expanded")) {
+            appJogo.classList.remove("sdf-expanded");
+            atualizarBotaoTelaCheia();
+          } else if (document.fullscreenElement === appJogo || document.webkitFullscreenElement === appJogo) {
+            var saida = document.exitFullscreen ? document.exitFullscreen()
+              : document.webkitExitFullscreen();
+            if (saida && saida.catch) saida.catch(function () {});
+          }
+        }
+        $("sdf-btn-fullscreen").addEventListener("click", function () {
+          if (emTelaCheia()) { sairTelaCheia(); return; }
+          var pedir = appJogo.requestFullscreen || appJogo.webkitRequestFullscreen;
+          if (!pedir) { expandirJogo(); return; }
+          try {
+            var resultado = pedir.call(appJogo);
+            if (resultado && resultado.catch) resultado.catch(expandirJogo);
+          } catch (e) { expandirJogo(); }
+        });
+        document.addEventListener("fullscreenchange", atualizarBotaoTelaCheia);
+        document.addEventListener("webkitfullscreenchange", atualizarBotaoTelaCheia);
+        atualizarBotaoTelaCheia();
+
+        /* ---------- Biblioteca de Jogos: abrir e voltar ---------- */
+        function atualizarCartao() {
+          var feitas = doneCount();
+          var pill = $("sdfCardProgress");
+          if (pill) {
+            pill.textContent = feitas === 0 ? "Comece na fase 1"
+              : feitas + " de " + TOTAL + " fases concluídas";
+          }
+          var btn = $("sdfPlayBtn");
+          if (btn) btn.textContent = feitas > 0 ? "Continuar jogando" : "Jogar";
+        }
+        function voltarBiblioteca() {
+          sairTelaCheia();
+          $("sdf-win-overlay").classList.add("sdf-hidden");
+          var vista = $("saiDaFrenteView"), casa = $("bibliotecaHome");
+          if (vista) vista.classList.add("mk-hidden");
+          if (casa) casa.classList.remove("mk-hidden");
+          atualizarCartao();
+        }
+        function abrirJogo() {
+          sincronizarUsuario();
+          var vista = $("saiDaFrenteView"), casa = $("bibliotecaHome");
+          var outra1 = $("cadeMinhaFotoView"), outra2 = $("repeteAiView");
+          if (casa) casa.classList.add("mk-hidden");
+          if (outra1) outra1.classList.add("mk-hidden");
+          if (outra2) outra2.classList.add("mk-hidden");
+          if (vista) vista.classList.remove("mk-hidden");
+          renderMap();
+          showScreen("map");
+          atualizarCartao();
+        }
+        $("sdfPlayBtn").addEventListener("click", abrirJogo);
+        $("sdfBackBtn").addEventListener("click", function () {
+          voltarBiblioteca();
+          var titulo = $("bibliotecaTitle");
+          if (titulo) titulo.scrollIntoView({ block: "start" });
+        });
+
+        /* O app chama isto quando a conta muda (entrar, sair): recarrega
+           o progresso da conta logada e, se trocou de conta, volta para a
+           Biblioteca. */
+        function sincronizarUsuario() {
+          var login = loginDoApp();
+          if (login === loginAtual) { atualizarCartao(); return; }
+          var primeira = loginAtual === null;
+          loginAtual = login;
+          progress = loadProgress();
+          game = null;
+          renderSoundBtn();
+          renderMap();
+          atualizarCartao();
+          if (!primeira) voltarBiblioteca();
+        }
+        window.sdfSyncUser = sincronizarUsuario;
+
+        /* ---------- início ---------- */
+        sincronizarUsuario();
+        renderSoundBtn();
+        renderMap();
+        atualizarCartao();
+
+        // Acesso ao estado para testes automatizados do jogo.
+        window.SaiDaFrenteGame = {
+          getState: function () {
+            return {
+              level: game ? game.level : null,
+              left: game ? game.left : null,
+              errors: game ? game.errors : null,
+              hints: game ? game.hints : null,
+              won: game ? game.won : null,
+              done: JSON.parse(JSON.stringify(progress.done)),
+              unlocked: unlockedUpTo()
             };
           }
         };
