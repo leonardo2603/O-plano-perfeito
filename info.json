@@ -1,94 +1,101 @@
 {
-  "updated_at": "2026-12-17T13:46:36.957396-03:00",
-  "updated_label": "17 de dezembro de 2026, 13:46 (Brasília)",
+  "updated_at": "2026-12-17T17:13:52.971545-03:00",
+  "updated_label": "17 de dezembro de 2026, 17:13 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Como o populismo de Trump e da AfD ameaça a ciência",
-      "s": "Ataques do governo dos EUA às universidades agradam a muitos no partido alemão de ultradireita AfD. A ciência e o populismo não costumam andar lado a lado, e há bons motivos para isso.",
-      "src": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-ameaça-a-ciência/a-80224240?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Câmara dos EUA derruba veto de Trump à abertura de arquivos Epstein",
+      "s": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
+      "src": "https://www.dw.com/pt-br/câmara-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Militarização de crianças avança nas escolas do Irã",
-      "s": "Em meio às tensões militares, regime iraniano amplia programas que ensinam crianças a manusear armas e exaltar comandantes militares. Especialistas alertam para os riscos da doutrinação.",
-      "src": "https://www.dw.com/pt-br/militarização-de-crianças-avança-nas-escolas-do-irã/a-80253555?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Quem será o novo secretário-geral da ONU?",
+      "s": "A poucos dias do fim do mandato de António Guterres, ONU enfrenta impasse inédito na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
+      "src": "https://www.dw.com/pt-br/quem-será-o-novo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Filha de Duterte sofre impeachment na Filipinas",
-      "s": "Sara Duterte perde o cargo de vice-presidente e fica inabilitada a concorrer em futuras eleições. Ela se diz alvo de perseguição. Seu pai enfrenta julgamento em Haia por acusações de crimes contra a humanidade.",
-      "src": "https://www.dw.com/pt-br/filha-de-duterte-sofre-impeachment-na-filipinas/a-80254708?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Ataque russo a museu ucraniano destrói navios de guerra do século 18",
+      "s": "Embarcações recuperadas do rio Dnipro após décadas de trabalho foram destruídas. Documentação digital é agora o principal registro das peças históricas. Funcionários relatam que o edifício foi um \"alvo deliberado\".",
+      "src": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destrói-navios-de-guerra-do-século-18/a-80256777?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
-      "s": "Londres levou mais de um século para trazer o Tâmisa de volta à vida. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, e o rio segue impróprio em vários trechos.",
-      "src": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
+      "t": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+      "s": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
+      "src": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-      "s": "As irmãs receberam diagnósticos iniciais que não identificaram a doença genética. Enquanto a mais nova se recuperou completamente após o tratamento, a mais velha convive com sequelas neurológicas. Entenda a condição e co",
-      "src": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
+      "t": "TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado",
+      "s": "Ex-procurador foi diplomado pelo TRE do Paraná, mas tendência é que perca mandato",
+      "src": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
-      "s": "O projeto de lei que determina a divulgação de mais documentos ainda pode se tornar lei se o Congresso votar pela derrubada do veto.",
-      "src": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+      "t": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "s": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+      "src": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Vendas pendentes de imóveis nos EUA caem 0,6% em novembro ante outubro",
-      "s": "Analistas consultados pela FactSet projetavam queda menor, de 0,1% no mês The post Vendas pendentes de imóveis nos EUA caem 0,6% em novembro ante outubro appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/economia/vendas-pendentes-de-imoveis-nos-eua-caem-06-em-novembro-ante-outubro/",
+      "t": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
+      "s": "A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Com SP alagada, vereadores aprovam volta da gravata obrigatória no plenário",
-      "s": "Enquanto vereadores discutiam opções de vestimenta, a cidade acumulou 123 milímetros de chuva em 72 horas, o esperado para 20 dias The post Com SP alagada, vereadores aprovam volta da gravata obrigatória no plenário appe",
-      "src": "https://www.infomoney.com.br/politica/com-sp-alagada-vereadores-aprovam-volta-da-gravata-obrigatoria-no-plenario/",
+      "t": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
+      "s": "A Arábia Saudita afirmou nesta madrugada ter interceptado dois mísseis balísticos lançados pelos rebeldes houthis do Iêmen contra o leste do reino The post Petróleo fecha em alta de mais de 3% com novos ataques no Golfo ",
+      "src": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-17122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto”",
-      "s": "Mais cedo, presidente anunciou que Márcio Elias Rosa para o Ministério da Defesa The post Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto” appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/lula-mantem-padilha-na-saude-e-diz-que-ministeriado-esta-99-pronto/",
+      "t": "Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo",
+      "s": "Projeto deve ser votado ainda nesta quinta-feira (17) pelo Congresso The post Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/eduardo-braga-orcamento-aprovado-e-realista-factivel-e-com-vies-de-conservadorismo/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Micron anuncia investimento de mais de US$ 1 bi para expansão em acordo com Apple",
-      "s": "Empresas anunciaram que vão colaborar no desenvolvimento de uma solução de memória para os modems celulares 5G da Apple The post Micron anuncia investimento de mais de US$ 1 bi para expansão em acordo com Apple appeared ",
-      "src": "https://www.infomoney.com.br/business/micron-anuncia-investimento-de-mais-de-us-1-bi-para-expansao-em-acordo-com-apple/",
+      "t": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
+      "s": "A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Inflação determinará alta de juros nos EUA, diz dirigente do Fed",
-      "s": "Austan Goolsbee defende que o banco central americano foque nos dados econômicos em vez de fixar uma trajetória prévia para as taxas",
-      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/intensidade-de-aumento-de-juros-sera-definida-por-fatores-ligados-a-inflacao-diz-membro-do-fed/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
+      "s": "Itaú BBA aponta desaceleração das recompras em 2026, mas mostra que companhias intensificam operações quando o Ibovespa está em baixa The post Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques appeare",
+      "src": "https://www.infomoney.com.br/mercados/empresas-recompram-39-mais-acoes-quando-ibovespa-cai-veja-destaques/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Ecopetrol aprova até US$ 7,4 bilhões em investimentos para 2027",
-      "s": "Petróleo e gás terão cerca de 70% dos recursos da empresa colombiana; controlada ISA investirá US$ 1,8 bilhão, principalmente em transmissão elétrica",
-      "src": "https://www.cnnbrasil.com.br/infra/ecopetrol-aprova-ate-us-74-bilhoes-em-investimentos-para-2027/",
+      "t": "Ações da Nvidia disparam após depoimento de Lutnick sem provas decisivas",
+      "s": "Papéis da fabricante de chips avançavam 10% e adicionavam US$ 300 bilhões ao valor de mercado da companhia em um único pregão; outros índices americanos também registravam ganhos expressivos",
+      "src": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-da-nvidia-disparam-apos-depoimento-de-lutnick-sem-provas-decisivas/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Dólar opera em queda, de olho em relatório do BC, petróleo e cenário fiscal; Ibovespa sobe",
+      "t": "Expansão industrial: o que novas fábricas e CDs mudam para o país",
+      "s": "Da fábrica em Itapissuma ao novo CD no Rio Grande do Sul, a Ypê mostra como ampliar a estrutura gera empregos, capacidade e abastecimento",
+      "src": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/expansao-industrial-o-que-novas-fabricas-e-cds-mudam-para-o-pais/",
+      "sl": "Fonte: CNN Brasil"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
@@ -98,13 +105,6 @@
       "t": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
       "s": "Escala 5x2 começa a valer: veja perguntas e respostas sobre as novas regras O Ministério do Trabalho e Emprego (MTE) lançou nesta quarta-feira (16) a plataforma Fim da 6x1, que reúne informações e orientações sobre a imp",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Ministério do Trabalho diz que 46% das convenções e acordos coletivos estão incompatíveis com fim da escala 6x1",
-      "s": "Marinho: 'Empresa que cometer fraude trabalhista, não reclame depois' O Ministério do Trabalho e do Emprego informou nesta quarta-feira (16) que 46,4% das convenções e acordos coletivos vigentes atualmente são incompatív",
-      "src": "https://g1.globo.com/economia/noticia/2026/12/16/ministerio-do-trabalho-diz-que-46percent-das-convencoes-e-acordos-coletivos-estao-incompativeis-com-fim-da-escala-6-por-1.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
