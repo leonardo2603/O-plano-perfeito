@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-17T17:13:52.971545-03:00",
-  "updated_label": "17 de dezembro de 2026, 17:13 (Brasília)",
+  "updated_at": "2026-12-17T23:37:02.158229-03:00",
+  "updated_label": "17 de dezembro de 2026, 23:37 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Câmara dos EUA derruba veto de Trump à abertura de arquivos Epstein",
-      "s": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
-      "src": "https://www.dw.com/pt-br/câmara-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Peruanos processam gigante da energia alemã por mudanças climáticas",
+      "s": "Moradores de cidade nos Andes querem que empresa pague para proteger lago glacial do risco de inundação, uma vez que é uma das maiores emissoras de gases de efeito estufa na Europa.",
+      "src": "https://www.dw.com/pt-br/peruanos-processam-gigante-da-energia-alemã-por-mudanças-climáticas/a-80259952?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Quem será o novo secretário-geral da ONU?",
-      "s": "A poucos dias do fim do mandato de António Guterres, ONU enfrenta impasse inédito na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
-      "src": "https://www.dw.com/pt-br/quem-será-o-novo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Refugiados sul-africanos nos EUA vivem entre esperança e decepção",
+      "s": "Alguns participantes do programa de acolhimento de africâneres brancos já optaram por retornar ao país de origem. Entre os que ficaram, os sentimentos vão da confiança ao arrependimento.",
+      "src": "https://www.dw.com/pt-br/refugiados-sul-africanos-nos-eua-vivem-entre-esperança-e-decepção/a-80255052?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Ataque russo a museu ucraniano destrói navios de guerra do século 18",
-      "s": "Embarcações recuperadas do rio Dnipro após décadas de trabalho foram destruídas. Documentação digital é agora o principal registro das peças históricas. Funcionários relatam que o edifício foi um \"alvo deliberado\".",
-      "src": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destrói-navios-de-guerra-do-século-18/a-80256777?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Os riscos da estratégia chinesa de IA de baixo custo",
+      "s": "China está investindo bilhões no desenvolvimento de inteligência artificial sem o retorno esperado, ao mesmo tempo em que os EUA dificultam ainda mais acesso a chips de ponta da Nvidia.",
+      "src": "https://www.dw.com/pt-br/os-riscos-da-estratégia-chinesa-de-ia-de-baixo-custo/a-80251441?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
@@ -32,8 +32,8 @@
     },
     {
       "c": "Política BR",
-      "t": "TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado",
-      "s": "Ex-procurador foi diplomado pelo TRE do Paraná, mas tendência é que perca mandato",
+      "t": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "s": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF.",
       "src": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
@@ -46,51 +46,58 @@
     },
     {
       "c": "Finanças",
-      "t": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
-      "s": "A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
+      "t": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+      "s": "Se mantido o texto, a reforma terá transição gradual até 2033 The post STF forma maioria para manter início da reforma tributária em 1º de janeiro appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
-      "s": "A Arábia Saudita afirmou nesta madrugada ter interceptado dois mísseis balísticos lançados pelos rebeldes houthis do Iêmen contra o leste do reino The post Petróleo fecha em alta de mais de 3% com novos ataques no Golfo ",
-      "src": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-17122026/",
+      "t": "Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens",
+      "s": "Iniciativa prevê redução de encargos trabalhistas The post Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo",
-      "s": "Projeto deve ser votado ainda nesta quinta-feira (17) pelo Congresso The post Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/eduardo-braga-orcamento-aprovado-e-realista-factivel-e-com-vies-de-conservadorismo/",
+      "t": "Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional",
+      "s": "Sessão ocorreria nesta quinta-feira (17), mas foi postergada após demora na sessão conjunta do Congresso The post Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional appeared first on Info",
+      "src": "https://www.infomoney.com.br/mercados/motta-marca-votacao-sobre-ia-para-sexta-e-diz-que-nao-ha-acordo-no-simples-nacional/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
-      "s": "A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
+      "s": "Relatório prevê R$ 68,7 bilhões para emendas, mesmo após corte de 10% aprovado na PEC do ajuste; texto também reforça o Bolsa Família e projeta superávit de R$ 108,5 bilhões",
+      "src": "https://www.cnnbrasil.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bi-em-emendas/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
-      "s": "Itaú BBA aponta desaceleração das recompras em 2026, mas mostra que companhias intensificam operações quando o Ibovespa está em baixa The post Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques appeare",
-      "src": "https://www.infomoney.com.br/mercados/empresas-recompram-39-mais-acoes-quando-ibovespa-cai-veja-destaques/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Congresso derruba veto e mantém Bolsa Família para safristas",
+      "s": "Medida exclui remuneração de contratos de safra do cálculo da renda familiar para manutenção do benefício e busca estimular a formalização no campo",
+      "src": "https://www.cnnbrasil.com.br/agro/congresso-derruba-veto-e-mantem-bolsa-familia-para-safristas/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Ações da Nvidia disparam após depoimento de Lutnick sem provas decisivas",
-      "s": "Papéis da fabricante de chips avançavam 10% e adicionavam US$ 300 bilhões ao valor de mercado da companhia em um único pregão; outros índices americanos também registravam ganhos expressivos",
-      "src": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-da-nvidia-disparam-apos-depoimento-de-lutnick-sem-provas-decisivas/",
+      "t": "Com aval da Austrália, JBS sela parceria com fundo soberano da Indonésia",
+      "s": "Acordo prevê investimento de US$ 2,5 bilhões por participação de 25% em joint venture que reunirá operações da companhia na Austrália e na Nova Zelândia",
+      "src": "https://www.cnnbrasil.com.br/agro/com-aval-da-australia-jbs-sela-parceria-com-fundo-soberano-da-indonesia/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Expansão industrial: o que novas fábricas e CDs mudam para o país",
-      "s": "Da fábrica em Itapissuma ao novo CD no Rio Grande do Sul, a Ypê mostra como ampliar a estrutura gera empregos, capacidade e abastecimento",
-      "src": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/expansao-industrial-o-que-novas-fabricas-e-cds-mudam-para-o-pais/",
+      "t": "Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens",
+      "s": "Iniciativa prevê redução de encargos trabalhistas The post Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "Congresso derruba veto de Lula sobre lei de incentivo ao primeiro emprego",
+      "s": "Texto prevê incentivos para que empresas contratem pessoas sem experiência profissional formal ao reduzir a alíquota do FGTS e da contribuição previdenciária",
+      "src": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -98,13 +105,6 @@
       "t": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
-      "s": "Escala 5x2 começa a valer: veja perguntas e respostas sobre as novas regras O Ministério do Trabalho e Emprego (MTE) lançou nesta quarta-feira (16) a plataforma Fim da 6x1, que reúne informações e orientações sobre a imp",
-      "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
