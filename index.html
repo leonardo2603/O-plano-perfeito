@@ -1534,6 +1534,33 @@ a{color:var(--green);font-weight:700}
         .cr-question-card.shake, .cr-end-card { animation: none; }
         .cr-answer, .cr-btn-start, .cr-dot { transition: none; }
       }
+
+/* Mente em Forma — treino cerebral (aba Jogos) */
+.mf-hero{background:linear-gradient(135deg,var(--chip),transparent);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.mf-hero h2{margin:0 0 6px}
+.mf-today{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.mf-step{background:var(--chip);border-radius:12px;padding:12px;min-width:0}
+.mf-step b{display:block;overflow-wrap:anywhere}
+.mf-step .mf-num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--green,#2e9e5b);color:#fff;font-weight:800;margin-bottom:6px}
+.mf-areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:12px 0}
+.mf-area{background:var(--chip);border-radius:12px;padding:14px;min-width:0}
+.mf-area h3{margin:0 0 4px}
+.mf-area p{margin:0 0 8px}
+.mf-record{font-weight:700;display:block;margin:0 0 10px;overflow-wrap:anywhere}
+.mf-chart{display:flex;align-items:flex-end;gap:8px;height:130px;margin:14px 0 4px}
+.mf-bar{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}
+.mf-bar i{display:block;width:100%;max-width:44px;border-radius:8px 8px 0 0;background:var(--green,#2e9e5b);min-height:4px}
+.mf-bar span{font-size:.78rem;color:var(--muted);text-align:center;overflow-wrap:anywhere}
+.mf-bar b{font-size:.85rem}
+#mfBar{position:fixed;left:0;right:0;margin:0 auto;width:min(580px,calc(100% - 20px));bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:9999;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:0 10px 32px rgba(0,0,0,.28);display:none}
+body.mf-bar-on{padding-bottom:170px}
+.mf-step.done{outline:2px solid var(--green)}
+.mf-step .mf-state{display:block;font-size:.8rem;font-weight:800;color:var(--green);margin-top:4px}
+#mfBar.on{display:block}
+#mfBar p{margin:0 0 10px}
+#mfBar .row{display:flex;gap:8px;flex-wrap:wrap}
+#mfBar .btn{flex:1 1 auto}
+@media(max-width:640px){.mf-today{grid-template-columns:1fr}.mf-chart{gap:4px}}
 </style>
 </head>
 <body class="on-inicio">
@@ -2537,6 +2564,30 @@ a{color:var(--green);font-weight:700}
     </div>
 </div>
 </div>
+
+<div class="card" id="menteEmFormaCard">
+<div class="mf-hero">
+<h2 id="mfGreeting">Mente em Forma</h2>
+<p class="muted" style="margin:0">Um treino cerebral curto por dia, com os jogos que você já conhece aqui do app. Sem promessa milagrosa: você melhora principalmente na habilidade que treina — e cria o hábito de exercitar a mente um pouquinho todo dia.</p>
+</div>
+<h3 style="margin-top:6px">Treino do dia</h3>
+<p class="muted" id="mfTodayIntro">Três jogos escolhidos para hoje. A seleção muda a cada dia.</p>
+<div class="mf-today" id="mfTodayList"></div>
+<p id="mfTodayStatus" role="status" style="font-weight:700"></p>
+<div class="row"><button class="btn" type="button" id="mfStartBtn">Começar o treino do dia</button></div>
+<h3 style="margin-top:24px">Áreas treinadas</h3>
+<p class="muted">Cada área tem um jogo próprio. Toque em Treinar para jogar só aquela área, fora do treino do dia.</p>
+<div class="mf-areas" id="mfAreas"></div>
+<h3 style="margin-top:24px">Seu progresso</h3>
+<div class="kpi">
+<div><span class="muted small">Treinos concluídos</span><b id="mfTotal">0</b></div>
+<div><span class="muted small">Sequência de dias</span><b id="mfStreak">0</b></div>
+<div><span class="muted small">Treino de hoje</span><b id="mfTodayDone">Pendente</b></div>
+</div>
+<h3 style="margin-top:20px">Últimos 7 dias</h3>
+<div class="mf-chart" id="mfWeekChart" aria-label="Gráfico de treinos por dia nos últimos 7 dias"></div>
+<p class="small muted">Seu progresso do Mente em Forma fica salvo na sua conta, neste aparelho — cada usuário tem o seu, e trocar de usuário não apaga nada.</p>
+</div>
 </section>
 
 <!-- SOBRE -->
@@ -2544,12 +2595,12 @@ a{color:var(--green);font-weight:700}
 <div class="card"><h2>Sobre o O plano perfeito</h2>
 <p>O <strong>O plano perfeito</strong> é o seu organizador pessoal completo, reunindo em um só lugar tudo o que você precisa para planejar a vida e acompanhar o seu progresso: sonhos, dinheiro, leitura, agenda, carreira, saúde e projetos.</p>
 <p>Na aba <strong>Início</strong>, você vê o resumo do dia: sonhos ativos, livros lidos, saldo do mês, favoritos e total investido. Em <strong>Sonhos</strong>, seus projetos são organizados por prazo — curto prazo (até 1 ano), médio prazo (de 1 a 5 anos), longo prazo (de 5 a 10 anos) e para vida (mais de 10 anos) — com custo estimado, próxima etapa e envio para a Agenda; e na sub-aba <strong>Ikigai</strong> você responde às perguntas das quatro áreas — o que ama fazer, o que faz bem, o que o mundo precisa e pelo que pode ser pago — e o app formula o seu Ikigai a partir das suas respostas, salvo na sua conta, com opções de editar e excluir quando quiser. Em <strong>Finanças</strong>, a visão geral mostra no topo os dados gerais do seu mês — total de entradas, total de saídas e saldo — vindos da sub-aba <strong>Entradas e Saídas</strong>, e logo abaixo a sua própria regra de divisão da renda (como 50/30/20 ou qualquer divisão que você criar), calculada sobre o total de entradas do mês, com metas e gráficos sincronizados; você acompanha os gastos do mês — inclusive os recorrentes —, lança na sub-aba <strong>Entradas e Saídas</strong> quanto entra e quanto sai, mês a mês — escolhendo adicionar os dados diariamente, semanalmente ou mensalmente, com cada lançamento visível na lista, com Editar e Excluir, e os totais de entradas, saídas e saldo aparecendo de forma geral no topo da visão geral —, anota em Devedores quem está te devendo, com categoria, dinheiro ou cartão, vencimento e recorrência — cada anotação fica salva com os botões Marcar como pago, Editar e Excluir, e cada parcela mostra o mês a que pertence, cadastra aplicações com projeção de juros compostos, define sua meta de liberdade financeira e baixa planilhas (CSV) e gráficos do seu progresso.</p>
-<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre, o <strong>Reage Aí!</strong>, de velocidade de reação em 5 rodadas medidas em milissegundos, e o <strong>Conta Rápida!</strong>, de contas contra o tempo com 4 alternativas — todos com progresso, estrelas e recorde salvos na sua conta.</p>
+<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre, o <strong>Reage Aí!</strong>, de velocidade de reação em 5 rodadas medidas em milissegundos, e o <strong>Conta Rápida!</strong>, de contas contra o tempo com 4 alternativas — todos com progresso, estrelas e recorde salvos na sua conta. E a sub-aba <strong>Mente em Forma</strong> monta um treino cerebral curto por dia com três desses jogos, mostra as áreas treinadas — memória, atenção, lógica, velocidade e cálculo — e guarda seu progresso, sua sequência de dias e seu gráfico da semana na sua conta.</p>
 <p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro.</p>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.15.0</b></div>
+<div><span class="muted small">Versão do app</span><b>1.16.0</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -3840,7 +3891,7 @@ function openStudyForm(plan){
 })();
 
 /* Subtópicos — Opção 1: sub-abas no topo de cada aba */
-var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Ikigai','MOAT pessoal'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Vida','Profissão','Saúde — o físico','Saúde por inteiro','Projetos — ideias','Meus projetos','Estudo'],'panel-jogos':['Benefícios','Biblioteca de Jogos'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência']};
+var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Ikigai','MOAT pessoal'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Vida','Profissão','Saúde — o físico','Saúde por inteiro','Projetos — ideias','Meus projetos','Estudo'],'panel-jogos':['Benefícios','Biblioteca de Jogos','Mente em Forma'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência']};
 function splitLivrosCard(){var form=$('bookForm');if(!form)return;var card=form.parentElement;if(!card||!card.classList.contains('card'))return;var cardAdd=document.createElement('div');cardAdd.className='card';card.parentElement.insertBefore(cardAdd,card.nextSibling);cardAdd.appendChild(form);var cardList=document.createElement('div');cardList.className='card';card.parentElement.insertBefore(cardList,cardAdd.nextSibling);var title=$('myBooksTitle');if(title)cardList.appendChild(title);var mb=$('myBooks');if(mb){var prev=mb.previousElementSibling;if(prev&&prev.tagName==='P')cardList.appendChild(prev);cardList.appendChild(mb)}}
 function subtabLabel(card,i,panelId){var map=SUBTAB_LABELS[panelId];if(map&&map[i])return map[i];var h=card.querySelector('h2,h3');if(!h)return 'Tópico '+(i+1);var t=h.textContent.trim();if(t.length>30)t=t.split('—')[0].trim();return t}
 function initSubtabs(){splitLivrosCard();document.querySelectorAll('section.panel').forEach(function(panel){var cards=Array.prototype.filter.call(panel.children,function(el){return el.classList&&el.classList.contains('card')});if(cards.length<2)return;var nav=document.createElement('div');nav.className='subtabs';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','Subtópicos desta aba');cards.forEach(function(card,i){var btn=document.createElement('button');btn.type='button';btn.className='subtab'+(i===0?' on':'');btn.textContent=subtabLabel(card,i,panel.id);btn.setAttribute('role','tab');btn.setAttribute('aria-selected',i===0?'true':'false');btn.addEventListener('click',function(){cards.forEach(function(c,j){c.style.display=(j===i?'':'none');nav.children[j].classList.toggle('on',j===i);nav.children[j].setAttribute('aria-selected',j===i?'true':'false')});window.scrollTo({top:0,behavior:'smooth'})});nav.appendChild(btn);if(i>0)card.style.display='none'});panel.insertBefore(nav,panel.firstChild)})}
@@ -4371,6 +4422,7 @@ registerServiceWorker();
           if (n < TOTAL_FASES && progresso.desbloqueada < n + 1) progresso.desbloqueada = n + 1;
           salvarProgresso();
           atualizarCartao();
+          if (window.mfGameFinished) window.mfGameFinished("atencao");
           definirStatus("Perfeito! Todas as peças no lugar, sem encostar.", "good");
           setTimeout(function () { mostrarVitoria(n); }, 450);
         }
@@ -4780,6 +4832,7 @@ registerServiceWorker();
           recordBadge.hidden = !isNewRecord;
           overlay.hidden = false;
           atualizarCartao();
+          if (window.mfGameFinished) window.mfGameFinished("memoria", { completed: completed });
           againBtn.focus();
         }
 
@@ -5231,6 +5284,7 @@ registerServiceWorker();
             progress.done[game.level] = { stars: stars, errors: game.errors };
           saveProgress();
           atualizarCartao();
+          if (window.mfGameFinished) window.mfGameFinished("logica");
           soundWin();
           setTimeout(function () {
             $("sdf-win-title").textContent = game.level >= TOTAL ? "Você zerou o Sai da Frente!" : "Fase " + game.level + " concluída!";
@@ -5681,6 +5735,7 @@ registerServiceWorker();
           sndFinal();
           renderStats();
           atualizarCartao();
+          if (window.mfGameFinished) window.mfGameFinished("velocidade");
         }
 
         function tap() {
@@ -6311,6 +6366,7 @@ registerServiceWorker();
           soundFinish();
           renderLevel();
           atualizarCartao();
+          if (window.mfGameFinished) window.mfGameFinished("calculo");
         }
 
         function quitGame() {
@@ -6450,6 +6506,183 @@ registerServiceWorker();
           }
         };
       })();
+</script>
+
+<script>
+/* Mente em Forma — treino cerebral diário (aba Jogos).
+   Reutiliza os 5 jogos da Biblioteca; progresso por login, neste aparelho. */
+(function(){
+"use strict";
+var AREAS=[
+ {id:"memoria",area:"Memória",game:"Repete Aí!",play:"raPlayBtn",back:"raBackBtn",desc:"Guardar e repetir sequências treina a memória de trabalho — segurar informações na cabeça por alguns instantes enquanto você as usa."},
+ {id:"atencao",area:"Atenção",game:"Cadê Minha Foto?",play:"cmpPlayBtn",back:"cmpBackBtn",desc:"Procurar o lugar certo de cada peça, sem se distrair com o resto do tabuleiro, treina foco e atenção aos detalhes."},
+ {id:"logica",area:"Lógica",game:"Sai da Frente!",play:"sdfPlayBtn",back:"sdfBackBtn",desc:"Achar a ordem certa das setas treina raciocínio, planejamento e pensar nas consequências antes de agir."},
+ {id:"velocidade",area:"Velocidade",game:"Reage Aí!",play:"rgPlayBtn",back:"rgBackBtn",desc:"Responder ao sinal o mais rápido que der treina velocidade de reação e prontidão para agir."},
+ {id:"calculo",area:"Cálculo",game:"Conta Rápida!",play:"crPlayBtn",back:"crBackBtn",desc:"Resolver contas contra o tempo treina cálculo mental e agilidade com números no dia a dia."}
+];
+function $(id){return document.getElementById(id)}
+function login(){return (window.state&&window.state.profile&&window.state.profile.login)||""}
+function firstName(){var n=((window.state&&window.state.profile&&window.state.profile.name)||"").trim();return n?n.split(" ")[0]:""}
+function key(){return "opp_mente_em_forma_"+login()}
+function load(){try{var d=JSON.parse(localStorage.getItem(key())||"null");if(d&&typeof d==="object"&&d.days&&typeof d.days==="object")return{total:+d.total||0,days:d.days,session:(d.session&&typeof d.session==="object")?d.session:null}}catch(e){}return{total:0,days:{},session:null}}
+function save(d){if(!login())return;try{localStorage.setItem(key(),JSON.stringify(d))}catch(e){}}
+function dateKey(dt){return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")}
+function todayKey(){return dateKey(new Date())}
+function dailyGames(){
+ var s=todayKey(),seed=0;for(var i=0;i<s.length;i++)seed=(seed*31+s.charCodeAt(i))>>>0;
+ var arr=AREAS.slice();
+ for(var j=arr.length-1;j>0;j--){seed=(seed*1664525+1013904223)>>>0;var k=seed%(j+1);var t=arr[j];arr[j]=arr[k];arr[k]=t}
+ return arr.slice(0,3);
+}
+function streak(days){
+ var n=0,d=new Date();
+ if(!days[dateKey(d)])d.setDate(d.getDate()-1);
+ while(days[dateKey(d)]){n++;d.setDate(d.getDate()-1)}
+ return n;
+}
+function readJSON(k){try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}}
+function recordText(a){
+ var lg=login();if(!lg)return "Entre na sua conta para ver seu recorde";
+ if(a.id==="atencao"){var p=readJSON("opp_cade_minha_foto_progresso_"+lg);var n=p&&Array.isArray(p.concluidas)?p.concluidas.length:0;return n?n+" de 90 fases concluídas":"Recorde: comece na fase 1"}
+ if(a.id==="logica"){var p2=readJSON("opp_sai_da_frente_progresso_"+lg);var n2=p2&&p2.done?Object.keys(p2.done).length:0;var st2=0;if(p2&&p2.done)Object.keys(p2.done).forEach(function(k){st2+=(p2.done[k]&&p2.done[k].stars)||0});return n2?(n2+" de 90 fases concluídas"+(st2?" · "+st2+" ★":"")):"Recorde: comece na fase 1"}
+ var keys={memoria:"opp_repete_ai_recorde_",velocidade:"opp_reage_ai_recorde_",calculo:"opp_conta_rapida_recorde_"};
+ var r=readJSON(keys[a.id]+lg)||{};var vals=[r.facil,r.normal,r.dificil].filter(function(v){return typeof v==="number"&&v>0});
+ if(!vals.length)return "Recorde: bata seu recorde";
+ if(a.id==="memoria")return "Recorde: "+Math.max.apply(null,vals)+" sequências";
+ if(a.id==="velocidade")return "Recorde: "+Math.min.apply(null,vals)+" ms";
+ return "Recorde: "+Math.max.apply(null,vals)+" pontos";
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var lastLogin=null,lastName=null;
+function render(){
+ var card=$("menteEmFormaCard");if(!card)return;
+ lastLogin=login();lastName=firstName();
+ var name=firstName();
+ $("mfGreeting").textContent=name?("Mente em Forma — bora treinar, "+name+"?"):"Mente em Forma";
+ var games=dailyGames(),data=load(),doneToday=(data.days[todayKey()]||0)>0;
+ var partial=(data.session&&data.session.date===todayKey()&&data.session.idx>0&&data.session.idx<3)?data.session:null;
+ $("mfTodayList").innerHTML=games.map(function(a,i){
+  var done=partial?i<partial.idx:doneToday;
+  var state=done?"✓ Feito":(partial&&i===partial.idx?"Agora":"");
+  return '<div class="mf-step'+(done?" done":"")+'"><span class="mf-num">'+(done?"✓":(i+1))+'</span><b>'+esc(a.game)+'</b><span class="muted small">'+esc(a.area)+'</span>'+(state?'<span class="mf-state">'+state+'</span>':"")+'</div>';
+ }).join("");
+ $("mfTodayStatus").textContent=doneToday?("✓ Treino de hoje concluído"+(name?", "+name:"")+"! Pode fazer de novo se quiser."):("Ainda não feito hoje"+(name?", "+name:"")+". São só 3 jogos curtinhos.");
+ $("mfStartBtn").textContent=partial?("Continuar o treino — jogo "+(partial.idx+1)+" de 3"):(doneToday?"Fazer o treino de novo":"Começar o treino do dia");
+ $("mfAreas").innerHTML=AREAS.map(function(a){
+  return '<div class="mf-area"><h3>'+esc(a.area)+'</h3><p class="muted"><strong>'+esc(a.game)+'</strong> — '+esc(a.desc)+'</p><span class="mf-record">'+esc(recordText(a))+'</span><button class="btn secondary" type="button" data-mf-train="'+a.id+'">Treinar '+esc(a.area.toLowerCase())+'</button></div>';
+ }).join("");
+ Array.prototype.forEach.call(document.querySelectorAll("[data-mf-train]"),function(btn){
+  btn.addEventListener("click",function(){
+   var a=AREAS.filter(function(x){return x.id===btn.getAttribute("data-mf-train")})[0];
+   if(a)openSingle(a);
+  });
+ });
+ $("mfTotal").textContent=data.total;
+ var st=streak(data.days);
+ $("mfStreak").textContent=st+(st===1?" dia":" dias");
+ $("mfTodayDone").textContent=doneToday?"Concluído ✓":"Pendente";
+ var labels=["dom","seg","ter","qua","qui","sex","sáb"],vals=[],max=1;
+ for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);var v=data.days[dateKey(d)]||0;vals.push({label:i===0?"hoje":labels[d.getDay()],v:v});if(v>max)max=v}
+ $("mfWeekChart").innerHTML=vals.map(function(x){
+  var h=Math.max(4,Math.round(x.v/max*78));
+  return '<div class="mf-bar"><b>'+x.v+'</b><i style="height:'+h+'px"></i><span>'+x.label+'</span></div>';
+ }).join("");
+}
+function gotoSubtab(idx){
+ var panel=$("panel-jogos");if(!panel)return;
+ var nav=panel.querySelector(".subtabs");
+ if(nav&&nav.children[idx])nav.children[idx].click();
+}
+function openGame(a){
+ gotoSubtab(1);
+ var btn=$(a.play);if(btn)btn.click();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function closeGame(a){var b=a&&$(a.back);if(b)b.click()}
+/* Barra guiada do treino */
+var bar=document.createElement("div");bar.id="mfBar";bar.setAttribute("role","status");
+bar.innerHTML='<p id="mfBarText"></p><div class="row"><button class="btn" type="button" id="mfBarNext">Terminei este jogo</button><button class="btn secondary" type="button" id="mfBarExit">Sair</button></div>';
+document.body.appendChild(bar);
+var session=null;
+function showBar(text,nextLabel){
+ $("mfBarText").innerHTML=text;
+ $("mfBarNext").textContent=nextLabel;
+ bar.classList.add("on");document.body.classList.add("mf-bar-on");
+}
+function hideBar(){bar.classList.remove("on");document.body.classList.remove("mf-bar-on");session=null}
+function persistSession(){
+ if(!session||session.single)return;
+ var data=load();
+ data.session={date:todayKey(),idx:session.idx};save(data);
+}
+function startTraining(){
+ var games=dailyGames(),data=load(),idx=0;
+ if(data.session&&data.session.date===todayKey()&&data.session.idx>0&&data.session.idx<3)idx=data.session.idx;
+ session={games:games,idx:idx,single:null,awaiting:false};
+ persistSession();
+ openGame(games[idx]);updateBar();
+}
+function openSingle(a){
+ session={games:[a],idx:0,single:a};
+ openGame(a);
+ showBar("<strong>"+esc(a.game)+"</strong> · "+esc(a.area)+"<br>Jogue à vontade. Quando terminar, volte ao Mente em Forma.","Voltar ao Mente em Forma");
+}
+function updateBar(){
+ var a=session.games[session.idx],last=session.idx===session.games.length-1;
+ if(session.awaiting){
+  showBar("<strong>✓ "+esc(a.game)+" concluído!</strong> ("+esc(a.area)+")<br>"+(last?"Era o último jogo de hoje.":"Faltam "+(session.games.length-session.idx-1)+" jogo(s) para fechar o treino de hoje."),
+   last?"Concluir o treino de hoje":"Próximo jogo →");
+  return;
+ }
+ showBar("<strong>Treino do dia · Jogo "+(session.idx+1)+" de "+session.games.length+"</strong> — "+esc(a.game)+" ("+esc(a.area)+")<br>Jogue até terminar: quando você concluir, esta barra avisa. Se travar, pode seguir pelo botão.",
+  last?"Já terminei — concluir o treino":"Já terminei — próximo jogo");
+}
+function finishTraining(){
+ var data=load(),k=todayKey();
+ data.total=(+data.total||0)+1;data.days[k]=(data.days[k]||0)+1;data.session=null;save(data);
+}
+$("mfBarNext").addEventListener("click",function(){
+ if(!session){hideBar();return}
+ var cur=session.games[session.idx];
+ closeGame(cur);
+ if(session.single){hideBar();gotoSubtab(2);render();return}
+ if(session.idx<session.games.length-1){
+  session.idx++;session.awaiting=false;persistSession();openGame(session.games[session.idx]);updateBar();render();
+ }else{
+  finishTraining();hideBar();gotoSubtab(2);render();
+  var name=firstName();
+  setTimeout(function(){$("mfTodayStatus").textContent="✓ Treino do dia concluído"+(name?", "+name:"")+"! Sua mente agradece."},150);
+ }
+});
+$("mfBarExit").addEventListener("click",function(){
+ if(session)closeGame(session.games[session.idx]);
+ hideBar();gotoSubtab(2);render();
+});
+window.mfGameFinished=function(id,detail){
+ render();
+ if(!session)return;
+ var cur=session.games[session.idx];
+ if(!cur||cur.id!==id)return;
+ if(id==="memoria"&&detail&&typeof detail.completed==="number"&&detail.completed<1){
+  if(!session.single)showBar("<strong>Quase!</strong> Complete pelo menos 1 sequência do Repete Aí! para valer como jogo do treino — ou siga pelo botão se preferir.","Já terminei — próximo jogo");
+  return;
+ }
+ if(session.single){
+  showBar("<strong>✓ "+esc(cur.game)+" concluído!</strong> ("+esc(cur.area)+")<br>Quando quiser, volte ao Mente em Forma.","Voltar ao Mente em Forma");
+  return;
+ }
+ session.awaiting=true;updateBar();
+};
+if($("mfStartBtn"))$("mfStartBtn").addEventListener("click",startTraining);
+/* Re-render ao trocar de usuário / abrir a sub-aba (sem apagar nada) */
+setInterval(function(){if(login()!==lastLogin){if(session)hideBar();render()}else if(firstName()!==lastName)render()},800);
+document.addEventListener("click",function(e){
+ var t=e.target;
+ if(t&&t.classList&&t.classList.contains("subtab")&&t.textContent.trim()==="Mente em Forma")setTimeout(render,50);
+});
+render();
+window.__menteEmForma={render:render,dailyGames:dailyGames,load:load,streak:streak};
+})();
 </script>
 </body>
 </html>
