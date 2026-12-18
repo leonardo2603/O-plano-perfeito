@@ -38,7 +38,7 @@
 <script>(function(){try{if(/\.(workers\.dev|pages\.dev)$/.test(location.hostname)){var m=document.querySelector('link[rel="manifest"]');if(m)m.href='manifest.json';var a=document.querySelector('link[rel="apple-touch-icon"]');if(a)a.href='icon-192.png';var f=document.querySelector('link[rel="icon"]');if(f)f.href='icon-192.png';}}catch(e){}})();</script>
 <title>O plano perfeito</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Public+Sans:wght@400;600;700;800&family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Public+Sans:wght@400;600;700;800&family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.getItem('opp_theme_pref');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
 <style>
 :root{--bg:#f4f6f3;--card:#ffffff;--ink:#14201a;--muted:#5a6b60;--line:#dbe3dc;--green:#0f6b4a;--green2:#0a4d34;--amber:#d97706;--amberbg:#fef3c7;--red:#b42318;--blue:#175cd3;--chip:#e8efe9;--shadow:0 10px 30px rgba(20,32,26,.08)}
@@ -1069,6 +1069,471 @@ a{color:var(--green);font-weight:700}
         .sdf-arrow.sdf-blocked, .sdf-arrow.sdf-hint, .sdf-modal, .sdf-confetti { animation: none; }
         .sdf-bar > i, .sdf-thin-bar > i { transition: none; }
       }
+
+      /* Reage Aí! — jogo incorporado na Biblioteca de Jogos (aba Jogos).
+         Módulo autossuficiente: tudo dentro de #reage-ai-app com
+         classes prefixadas "rg-", sem colidir com o app nem com os
+         outros jogos (mk-, ra- e sdf-). */
+      #reage-ai-app {
+        --rg-bg: #dfe6f2;
+        --rg-ink: #182033;
+        --rg-ink-soft: #4a5872;
+        --rg-card: #ffffff;
+        --rg-card-border: #b9c6de;
+        --rg-seg-bg: #eef2fa;
+        --rg-seg-selected: #232733;
+        --rg-seg-selected-ink: #ffffff;
+        --rg-dot: #b9c6de;
+        --rg-dot-on: #178a46;
+        --rg-shadow: 0 24px 50px rgba(24, 38, 74, 0.28);
+        font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--rg-ink);
+        background: var(--rg-bg);
+        border-radius: 16px;
+        padding: 18px 14px 24px;
+        margin-top: 14px;
+        -webkit-tap-highlight-color: transparent;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) #reage-ai-app {
+          --rg-bg: #0d1017;
+          --rg-ink: #eef2fa;
+          --rg-ink-soft: #a5b1c9;
+          --rg-card: #1a2030;
+          --rg-card-border: #2c3650;
+          --rg-seg-bg: #141a28;
+          --rg-seg-selected: #eef2fa;
+          --rg-seg-selected-ink: #141a28;
+          --rg-dot: #39445f;
+          --rg-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
+        }
+      }
+      :root[data-theme="dark"] #reage-ai-app {
+          --rg-bg: #0d1017;
+          --rg-ink: #eef2fa;
+          --rg-ink-soft: #a5b1c9;
+          --rg-card: #1a2030;
+          --rg-card-border: #2c3650;
+          --rg-seg-bg: #141a28;
+          --rg-seg-selected: #eef2fa;
+          --rg-seg-selected-ink: #141a28;
+          --rg-dot: #39445f;
+          --rg-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
+      }
+      #reage-ai-app button { font-family: inherit; cursor: pointer; }
+      .rg-wrap { max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+      .rg-toolbar { display: flex; justify-content: flex-end; width: 100%; }
+      .rg-btn {
+        border: 1.5px solid var(--rg-card-border); border-radius: 999px;
+        background: var(--rg-card); color: var(--rg-ink);
+        font-weight: 800; font-size: 0.92rem; padding: 8px 14px; min-height: 44px;
+        display: inline-flex; align-items: center; gap: 8px;
+      }
+      .rg-btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+      /* Tela cheia (Fullscreen API) e modo expandido de reserva,
+         igual aos outros jogos incorporados. */
+      #reage-ai-app:fullscreen, #reage-ai-app:-webkit-full-screen,
+      #reage-ai-app.rg-expanded {
+        overflow-y: auto; border-radius: 0; margin: 0;
+        padding: 16px 14px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 20px);
+      }
+      #reage-ai-app.rg-expanded { position: fixed; inset: 0; z-index: 80; }
+      #reage-ai-app:fullscreen .rg-wrap, #reage-ai-app:-webkit-full-screen .rg-wrap,
+      #reage-ai-app.rg-expanded .rg-wrap {
+        max-width: min(94vw, 620px);
+        min-height: calc(100dvh - max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 20px) - 16px);
+      }
+      #reage-ai-app:fullscreen .rg-arena, #reage-ai-app:-webkit-full-screen .rg-arena,
+      #reage-ai-app.rg-expanded .rg-arena { flex: 1; }
+      .rg-title {
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 1.9rem; font-weight: 800; text-align: center;
+        margin: 0; line-height: 1.1;
+      }
+      .rg-topbar { display: flex; align-items: center; gap: 10px; }
+      .rg-seg {
+        flex: 1; display: flex;
+        background: var(--rg-seg-bg);
+        border: 1.5px solid var(--rg-card-border);
+        border-radius: 999px; padding: 4px; gap: 4px;
+      }
+      .rg-seg button {
+        flex: 1; border: 0; background: transparent; color: var(--rg-ink-soft);
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 1rem; font-weight: 700; border-radius: 999px;
+        min-height: 2.75rem; padding: 0 4px;
+      }
+      .rg-seg button[aria-pressed="true"] {
+        background: var(--rg-seg-selected); color: var(--rg-seg-selected-ink);
+      }
+      .rg-icon-btn {
+        flex: 0 0 auto; width: 3rem; height: 3rem; min-height: 3rem;
+        border-radius: 50%; border: 1.5px solid var(--rg-card-border);
+        background: var(--rg-card); color: var(--rg-ink);
+        font-size: 1.25rem; display: grid; place-items: center; padding: 0;
+      }
+      .rg-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+      .rg-stat {
+        background: var(--rg-card); border: 1.5px solid var(--rg-card-border);
+        border-radius: 16px; padding: 8px 4px 9px; text-align: center; min-width: 0;
+      }
+      .rg-stat .rg-label {
+        font-size: 0.68rem; font-weight: 900; letter-spacing: 0.06em;
+        text-transform: uppercase; color: var(--rg-ink-soft);
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .rg-stat .rg-value {
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 1.22rem; font-weight: 800; line-height: 1.25; white-space: nowrap;
+      }
+      .rg-stat .rg-value small { font-size: 0.72rem; font-weight: 700; color: var(--rg-ink-soft); }
+      .rg-dots { display: flex; justify-content: center; gap: 9px; }
+      .rg-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--rg-dot); transition: background 0.15s ease, transform 0.15s ease; }
+      .rg-dot.on { background: var(--rg-dot-on); transform: scale(1.18); }
+      .rg-arena {
+        min-height: 320px; width: 100%; border: 0; border-radius: 28px;
+        box-shadow: var(--rg-shadow); color: #ffffff;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 10px; padding: 24px 18px; text-align: center;
+        touch-action: manipulation; user-select: none; -webkit-user-select: none;
+        transition: background-color 0.08s ease; background: #232733;
+      }
+      .rg-arena:focus-visible { outline: 3px solid #4f83e3; outline-offset: 3px; }
+      .rg-arena .rg-big {
+        font-family: "Baloo 2", "Nunito", sans-serif; font-weight: 800;
+        font-size: clamp(2.7rem, 14vw, 4.6rem); line-height: 1.05;
+        overflow-wrap: break-word; max-width: 100%;
+      }
+      .rg-arena .rg-sub {
+        font-size: clamp(1rem, 4.4vw, 1.2rem); font-weight: 800;
+        opacity: 0.92; max-width: 34ch; line-height: 1.35;
+      }
+      .rg-arena .rg-badge {
+        font-family: "Baloo 2", "Nunito", sans-serif; font-weight: 800;
+        font-size: 1.05rem; background: #ffd23f; color: #4a3400;
+        border-radius: 999px; padding: 5px 16px;
+      }
+      .rg-arena .rg-badge[hidden] { display: none; }
+      .rg-arena .rg-times {
+        display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; max-width: 100%;
+      }
+      .rg-arena .rg-times[hidden] { display: none; }
+      .rg-arena .rg-times span {
+        background: rgba(255, 255, 255, 0.18); border-radius: 999px;
+        padding: 4px 13px; font-weight: 900; font-size: 0.98rem; white-space: nowrap;
+      }
+      .rg-arena .rg-times span.best { background: #ffd23f; color: #4a3400; }
+      .rg-arena.idle   { background: #232733; }
+      .rg-arena.wait   { background: #d63a2a; }
+      .rg-arena.fake   { background: #f2b01e; color: #3d2c00; }
+      .rg-arena.go     { background: #17a34a; }
+      .rg-arena.result { background: #2456c4; }
+      .rg-arena.early  { background: #8a3b12; }
+      .rg-arena.final  { background: #2456c4; }
+      @keyframes rg-pop { 0% { transform: scale(0.86); } 100% { transform: scale(1); } }
+      .rg-arena.go .rg-big, .rg-arena.result .rg-big, .rg-arena.final .rg-big { animation: rg-pop 0.14s ease-out; }
+      .rg-hint {
+        text-align: center; color: var(--rg-ink-soft); font-weight: 700;
+        font-size: 0.95rem; line-height: 1.4; margin: 0; padding: 0 6px;
+      }
+      /* Cartão do Reage Aí! na Biblioteca: capa espera/TOCA! */
+      #reageAiView { scroll-margin-top: 84px; }
+      .rg-cover { background: #dfe6f2; padding: 14px; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) .rg-cover { background: #141a28; }
+      }
+      :root[data-theme="dark"] .rg-cover { background: #141a28; }
+      .rg-cover-arena {
+        display: grid; grid-template-columns: 1fr 1.35fr;
+        width: min(230px, 88%); aspect-ratio: 16 / 8.5;
+        border-radius: 18px; overflow: hidden;
+        box-shadow: 0 14px 28px rgba(24, 38, 74, 0.32);
+        font-family: "Baloo 2", "Nunito", sans-serif; font-weight: 800;
+      }
+      .rg-cover-arena span { display: grid; place-items: center; color: #ffffff; text-align: center; padding: 4px; }
+      .rg-cover-wait { background: #d63a2a; font-size: 0.85rem; }
+      .rg-cover-go { background: #17a34a; font-size: 1.45rem; letter-spacing: 0.02em; }
+      @media (prefers-reduced-motion: reduce) {
+        .rg-arena.go .rg-big, .rg-arena.result .rg-big, .rg-arena.final .rg-big { animation: none; }
+        .rg-arena, .rg-dot { transition: none; }
+      }
+
+      /* Conta Rápida! — jogo incorporado na Biblioteca de Jogos (aba Jogos).
+         Módulo autossuficiente: tudo dentro de #conta-rapida-app com
+         classes prefixadas "cr-", sem colidir com o app nem com os
+         outros jogos (mk-, ra-, sdf- e rg-). */
+      #conta-rapida-app {
+        --cr-bg: #dfe6f2;
+        --cr-bg-2: #c9d5ea;
+        --cr-ink: #182033;
+        --cr-ink-soft: #4a5872;
+        --cr-card: #ffffff;
+        --cr-card-border: #b9c6de;
+        --cr-cell: #eef2fa;
+        --cr-accent: #178a46;
+        --cr-accent-ink: #ffffff;
+        --cr-seg-bg: #eef2fa;
+        --cr-seg-selected: #232733;
+        --cr-seg-selected-ink: #ffffff;
+        --cr-gold: #f5a623;
+        --cr-bad: #d92d20;
+        --cr-bad-bg: #fdecea;
+        --cr-good-bg: #e2f4e8;
+        --cr-amber: #e8930c;
+        --cr-shadow: 0 18px 40px rgba(24, 38, 74, 0.2);
+        font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--cr-ink);
+        background: radial-gradient(760px 440px at 50% -10%, var(--cr-bg-2), transparent 70%), var(--cr-bg);
+        border-radius: 16px;
+        padding: 18px 14px 24px;
+        margin-top: 14px;
+        -webkit-tap-highlight-color: transparent;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) #conta-rapida-app {
+          --cr-bg: #0d1017; --cr-bg-2: #141a28;
+          --cr-ink: #eef2fa; --cr-ink-soft: #a5b1c9;
+          --cr-card: #1a2030; --cr-card-border: #2c3650;
+          --cr-cell: #141a28;
+          --cr-seg-bg: #141a28; --cr-seg-selected: #eef2fa; --cr-seg-selected-ink: #141a28;
+          --cr-bad-bg: #3d1a18; --cr-good-bg: #14301f;
+          --cr-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+        }
+      }
+      :root[data-theme="dark"] #conta-rapida-app {
+          --cr-bg: #0d1017; --cr-bg-2: #141a28;
+          --cr-ink: #eef2fa; --cr-ink-soft: #a5b1c9;
+          --cr-card: #1a2030; --cr-card-border: #2c3650;
+          --cr-cell: #141a28;
+          --cr-seg-bg: #141a28; --cr-seg-selected: #eef2fa; --cr-seg-selected-ink: #141a28;
+          --cr-bad-bg: #3d1a18; --cr-good-bg: #14301f;
+          --cr-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+      }
+      #conta-rapida-app button { font-family: inherit; min-height: 2.75rem; cursor: pointer; }
+      #conta-rapida-app button:focus-visible { outline: 3px solid var(--cr-gold); outline-offset: 2px; }
+      .cr-wrap { max-width: 540px; margin: 0 auto; }
+      .cr-hidden { display: none !important; }
+      .cr-toolbar { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+      .cr-btn {
+        border: 1.5px solid var(--cr-card-border); border-radius: 999px;
+        background: var(--cr-card); color: var(--cr-ink);
+        font-weight: 800; font-size: 0.95rem; padding: 8px 16px; min-height: 44px;
+        display: inline-flex; align-items: center; gap: 8px;
+        box-shadow: 0 4px 12px rgba(24, 38, 74, 0.08);
+      }
+      .cr-btn svg { width: 19px; height: 19px; flex: none; }
+      .cr-btn:active { transform: scale(0.97); }
+      /* Tela cheia (Fullscreen API) e modo expandido de reserva,
+         igual aos outros jogos incorporados. */
+      #conta-rapida-app:fullscreen, #conta-rapida-app:-webkit-full-screen,
+      #conta-rapida-app.cr-expanded {
+        overflow-y: auto; border-radius: 0; margin: 0;
+        padding: 16px 14px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 24px);
+      }
+      #conta-rapida-app.cr-expanded { position: fixed; inset: 0; z-index: 80; }
+      #conta-rapida-app:fullscreen .cr-wrap, #conta-rapida-app:-webkit-full-screen .cr-wrap,
+      #conta-rapida-app.cr-expanded .cr-wrap { max-width: min(94vw, 620px); }
+
+      /* ---------- início ---------- */
+      .cr-hero {
+        background: var(--cr-card); border: 1.5px solid var(--cr-card-border);
+        border-radius: 26px; box-shadow: var(--cr-shadow); padding: 22px 20px;
+        text-align: center;
+      }
+      .cr-motif { display: flex; justify-content: center; gap: 8px; margin-bottom: 14px; }
+      .cr-motif span {
+        width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center;
+        color: #fff; font-family: "Baloo 2", sans-serif; font-size: 1.9rem; font-weight: 800;
+        line-height: 1; box-shadow: inset 0 -6px 12px rgba(0,0,0,0.22), inset 0 3px 6px rgba(255,255,255,0.25);
+      }
+      .cr-m-mais { background: linear-gradient(160deg, #2fbf5f, #177a3c); }
+      .cr-m-menos { background: linear-gradient(160deg, #e5484d, #a51f26); }
+      .cr-m-vezes { background: linear-gradient(160deg, #2f7fe0, #1756a3); }
+      .cr-m-igual { background: linear-gradient(160deg, #f5b81e, #c78f06); }
+      .cr-hero h2 {
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: clamp(2rem, 9vw, 2.6rem); font-weight: 800; margin: 0; line-height: 1.08;
+      }
+      .cr-hero p { margin: 8px auto 0; color: var(--cr-ink-soft); font-weight: 700; line-height: 1.5; max-width: 420px; }
+      .cr-seg-label {
+        font-size: 0.78rem; font-weight: 800; letter-spacing: 0.09em;
+        text-transform: uppercase; color: var(--cr-ink-soft);
+        text-align: center; margin: 22px 0 8px;
+      }
+      .cr-seg {
+        display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px;
+        background: var(--cr-seg-bg); border: 1.5px solid var(--cr-card-border);
+        border-radius: 999px; padding: 4px;
+      }
+      .cr-seg button {
+        border: none; border-radius: 999px; background: transparent; color: var(--cr-ink);
+        font-weight: 800; font-size: 1rem; padding: 10px 4px;
+      }
+      .cr-seg button[aria-pressed="true"] { background: var(--cr-seg-selected); color: var(--cr-seg-selected-ink); }
+      .cr-level-desc {
+        text-align: center; color: var(--cr-ink-soft); font-weight: 700;
+        margin: 10px 4px 0; line-height: 1.45; min-height: 2.9em;
+      }
+      .cr-btn-start {
+        width: 100%; margin-top: 18px; border: none; border-radius: 999px;
+        background: var(--cr-accent); color: var(--cr-accent-ink);
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 1.35rem; font-weight: 800; padding: 15px 20px; min-height: 56px;
+        box-shadow: 0 10px 22px rgba(23, 138, 70, 0.35);
+        transition: transform 0.08s ease, filter 0.12s ease;
+      }
+      .cr-btn-start:active { transform: scale(0.98); filter: brightness(1.08); }
+      .cr-how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 16px; text-align: left; }
+      .cr-how div {
+        background: var(--cr-cell); border: 1px solid var(--cr-card-border);
+        border-radius: 16px; padding: 11px 10px;
+        font-size: 0.86rem; font-weight: 800; color: var(--cr-ink-soft); line-height: 1.35;
+      }
+      .cr-how b { display: block; color: var(--cr-ink); font-family: "Baloo 2", sans-serif; font-size: 1rem; margin-bottom: 2px; }
+
+      /* ---------- estatísticas ---------- */
+      .cr-stats { display: flex; gap: 10px; width: 100%; }
+      .cr-stat {
+        flex: 1; min-width: 0; background: var(--cr-card); border: 1.5px solid var(--cr-card-border);
+        border-radius: 16px; padding: 8px 6px 10px; text-align: center;
+      }
+      .cr-stat .cr-label {
+        display: block; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.04em;
+        text-transform: uppercase; color: var(--cr-ink-soft); white-space: nowrap;
+        overflow: hidden; text-overflow: ellipsis;
+      }
+      .cr-stat .cr-value {
+        display: block; font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: 1.55rem; font-weight: 800; line-height: 1.15;
+      }
+      .cr-stat .cr-value.hot { color: var(--cr-amber); }
+
+      /* ---------- jogo ---------- */
+      .cr-dots { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 14px 0 4px; }
+      .cr-dot {
+        width: 12px; height: 12px; border-radius: 50%;
+        background: var(--cr-card-border); transition: background 0.15s ease, transform 0.15s ease;
+      }
+      .cr-dot.current { transform: scale(1.3); background: var(--cr-ink-soft); }
+      .cr-dot.right { background: var(--cr-accent); }
+      .cr-dot.wrong { background: var(--cr-bad); }
+      .cr-time-row { display: flex; align-items: center; gap: 12px; margin: 12px 0 16px; }
+      .cr-time-bar {
+        flex: 1; height: 18px; border-radius: 999px; overflow: hidden;
+        background: var(--cr-cell); border: 1.5px solid var(--cr-card-border);
+      }
+      .cr-time-fill { height: 100%; width: 100%; border-radius: 999px; background: var(--cr-accent); }
+      .cr-time-fill.warn { background: var(--cr-amber); }
+      .cr-time-fill.danger { background: var(--cr-bad); }
+      .cr-time-num {
+        font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.35rem;
+        min-width: 2.6ch; text-align: right; font-variant-numeric: tabular-nums;
+      }
+      .cr-question-card {
+        background: var(--cr-card); border: 1.5px solid var(--cr-card-border);
+        border-radius: 26px; box-shadow: var(--cr-shadow);
+        padding: 30px 16px 26px; text-align: center;
+      }
+      .cr-question-card.shake { animation: cr-shake 0.4s ease; }
+      @keyframes cr-shake {
+        0%, 100% { transform: translateX(0); }
+        20% { transform: translateX(-8px); }
+        40% { transform: translateX(7px); }
+        60% { transform: translateX(-5px); }
+        80% { transform: translateX(3px); }
+      }
+      .cr-question-kicker {
+        margin: 0 0 6px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.09em;
+        text-transform: uppercase; color: var(--cr-ink-soft);
+      }
+      .cr-question {
+        font-family: "Baloo 2", "Nunito", sans-serif; font-weight: 800;
+        font-size: clamp(2.6rem, 13vw, 4rem); line-height: 1.1; margin: 0;
+        font-variant-numeric: tabular-nums; white-space: nowrap;
+      }
+      .cr-question .cr-op { color: var(--cr-amber); padding: 0 0.08em; }
+      .cr-answers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+      .cr-answer {
+        border: 2px solid var(--cr-card-border); border-radius: 20px;
+        background: var(--cr-card); color: var(--cr-ink);
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: clamp(1.7rem, 8vw, 2.2rem); font-weight: 800;
+        padding: 18px 8px; min-height: 84px;
+        box-shadow: 0 6px 16px rgba(24, 38, 74, 0.1);
+        transition: transform 0.08s ease, background 0.12s ease, border-color 0.12s ease;
+        font-variant-numeric: tabular-nums;
+      }
+      .cr-answer:not(:disabled):active { transform: scale(0.97); }
+      .cr-answer:disabled { cursor: default; opacity: 1; }
+      .cr-answer.correct { background: var(--cr-good-bg); border-color: var(--cr-accent); color: var(--cr-accent); }
+      .cr-answer.incorrect { background: var(--cr-bad-bg); border-color: var(--cr-bad); color: var(--cr-bad); }
+      .cr-answer.dim { opacity: 0.45; }
+      .cr-feedback {
+        min-height: 1.7em; text-align: center; font-weight: 900; font-size: 1.08rem;
+        margin: 16px 4px 0; line-height: 1.4;
+      }
+      .cr-feedback.good { color: var(--cr-accent); }
+      .cr-feedback.bad { color: var(--cr-bad); }
+      .cr-quit-row { text-align: center; margin-top: 6px; }
+      .cr-btn-quit {
+        border: none; background: transparent; color: var(--cr-ink-soft);
+        font-weight: 800; font-size: 0.98rem; padding: 10px 18px; border-radius: 999px;
+      }
+
+      /* ---------- fim ---------- */
+      .cr-end-card {
+        background: var(--cr-card); border: 1.5px solid var(--cr-card-border);
+        border-radius: 26px; box-shadow: var(--cr-shadow);
+        padding: 28px 20px 22px; text-align: center;
+        animation: cr-pop 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+      }
+      @keyframes cr-pop { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      .cr-end-card h2 {
+        font-family: "Baloo 2", "Nunito", sans-serif;
+        font-size: clamp(1.9rem, 8vw, 2.4rem); font-weight: 800; margin: 0; line-height: 1.08;
+      }
+      .cr-end-msg { margin: 8px auto 0; color: var(--cr-ink-soft); font-weight: 700; line-height: 1.5; max-width: 400px; }
+      .cr-new-record {
+        display: inline-block; margin-top: 14px; padding: 7px 16px; border-radius: 999px;
+        background: var(--cr-gold); color: #3a2400; font-weight: 900; font-size: 0.98rem;
+        box-shadow: 0 6px 16px rgba(245, 166, 35, 0.45);
+      }
+      .cr-end-stats { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; }
+      .cr-end-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+      .cr-end-actions .cr-btn-start { margin-top: 0; }
+      .cr-btn-secondary {
+        border: 1.5px solid var(--cr-card-border); border-radius: 999px;
+        background: var(--cr-cell); color: var(--cr-ink);
+        font-weight: 900; font-size: 1.05rem; padding: 13px 18px; min-height: 52px;
+      }
+      .cr-btn-secondary:active { transform: scale(0.98); }
+      /* Cartão do Conta Rápida! na Biblioteca: capa com os sinais */
+      #contaRapidaView { scroll-margin-top: 84px; }
+      .cr-cover { background: #dfe6f2; padding: 14px; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) .cr-cover { background: #141a28; }
+      }
+      :root[data-theme="dark"] .cr-cover { background: #141a28; }
+      .cr-cover-motif { display: flex; gap: 8px; }
+      .cr-cover-motif span {
+        width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center;
+        color: #fff; font-family: "Baloo 2", sans-serif; font-size: 1.9rem; font-weight: 800;
+        line-height: 1; box-shadow: 0 8px 18px rgba(24, 38, 74, 0.25),
+          inset 0 -6px 12px rgba(0,0,0,0.22), inset 0 3px 6px rgba(255,255,255,0.25);
+      }
+      @media (max-width: 380px) {
+        .cr-motif span, .cr-cover-motif span { width: 44px; height: 44px; font-size: 1.6rem; border-radius: 13px; }
+        .cr-how { gap: 6px; }
+        .cr-how div { font-size: 0.78rem; padding: 9px 7px; }
+        .cr-answers { gap: 10px; }
+        .cr-answer { min-height: 76px; padding: 14px 6px; }
+        .cr-stat .cr-value { font-size: 1.35rem; }
+        .rg-stat .rg-value { font-size: 1.05rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cr-question-card.shake, .cr-end-card { animation: none; }
+        .cr-answer, .cr-btn-start, .cr-dot { transition: none; }
+      }
 </style>
 </head>
 <body class="on-inicio">
@@ -1645,6 +2110,24 @@ a{color:var(--green);font-weight:700}
 <button class="btn" type="button" id="sdfPlayBtn">Jogar</button>
 </div>
 </article>
+<article class="game-card">
+<div class="game-cover rg-cover" aria-hidden="true"><div class="rg-cover-arena"><span class="rg-cover-wait">Espera…</span><span class="rg-cover-go">TOCA!</span></div></div>
+<div class="game-body">
+<h3>Reage Aí!</h3>
+<p>A tela fica vermelha em “Espera…” e de repente verde: toque o mais rápido que conseguir! Treina atenção e velocidade de reação em 5 rodadas medidas em milissegundos.</p>
+<div class="row"><span class="pill">Atenção</span><span class="pill">5 rodadas</span><span class="pill">3 níveis</span><span class="pill" id="rgCardRecord">Bata seu recorde</span></div>
+<button class="btn" type="button" id="rgPlayBtn">Jogar</button>
+</div>
+</article>
+<article class="game-card">
+<div class="game-cover cr-cover" aria-hidden="true"><div class="cr-cover-motif"><span class="cr-m-mais">+</span><span class="cr-m-menos">−</span><span class="cr-m-vezes">×</span><span class="cr-m-igual">=</span></div></div>
+<div class="game-body">
+<h3>Conta Rápida!</h3>
+<p>10 contas contra o tempo, com 4 alternativas grandes e bônus por rapidez e sequência de acertos. Treina raciocínio rápido e cálculo mental.</p>
+<div class="row"><span class="pill">Raciocínio</span><span class="pill">10 contas</span><span class="pill">3 níveis</span><span class="pill" id="crCardRecord">Bata seu recorde</span></div>
+<button class="btn" type="button" id="crPlayBtn">Jogar</button>
+</div>
+</article>
 </div>
 </div>
 <div id="cadeMinhaFotoView" class="mk-hidden">
@@ -1914,6 +2397,145 @@ a{color:var(--green);font-weight:700}
       </div>
     </div>
 </div>
+<div id="reageAiView" class="mk-hidden">
+<button class="btn secondary" type="button" id="rgBackBtn">‹ Voltar à Biblioteca de Jogos</button>
+<div id="reage-ai-app">
+      <div class="rg-wrap">
+        <div class="rg-toolbar">
+          <button type="button" class="rg-btn" id="rg-btn-fullscreen" aria-pressed="false">
+            <span id="rg-fullscreen-icon" aria-hidden="true"></span><span id="rg-fullscreen-label">Tela cheia</span>
+          </button>
+        </div>
+
+        <h2 class="rg-title">Reage Aí!</h2>
+        <div class="rg-topbar">
+          <div class="rg-seg" role="group" aria-label="Nível de dificuldade" id="rg-level-group">
+            <button type="button" data-level="facil" aria-pressed="true">Fácil</button>
+            <button type="button" data-level="normal" aria-pressed="false">Normal</button>
+            <button type="button" data-level="dificil" aria-pressed="false">Difícil</button>
+          </div>
+          <button type="button" class="rg-icon-btn" id="rg-sound-btn" aria-label="Desligar o som" aria-pressed="true">🔊</button>
+        </div>
+
+        <section class="rg-stats" aria-label="Estatísticas da partida">
+          <div class="rg-stat"><div class="rg-label">Rodada</div><div class="rg-value" id="rg-st-round">–<small>/5</small></div></div>
+          <div class="rg-stat"><div class="rg-label">Média</div><div class="rg-value" id="rg-st-avg">–––</div></div>
+          <div class="rg-stat"><div class="rg-label">Melhor</div><div class="rg-value" id="rg-st-best">–––</div></div>
+          <div class="rg-stat"><div class="rg-label">Recorde</div><div class="rg-value" id="rg-st-record">–––</div></div>
+        </section>
+
+        <div class="rg-dots" id="rg-dots" aria-hidden="true"></div>
+
+        <button type="button" class="rg-arena idle" id="rg-arena" aria-live="polite">
+          <span class="rg-big" id="rg-arena-big">Pronto?</span>
+          <span class="rg-sub" id="rg-arena-sub">Toca aqui para começar. Quando ficar verde, toca o mais rápido que conseguir!</span>
+          <span class="rg-badge" id="rg-arena-badge" hidden>Novo recorde! 🏆</span>
+          <span class="rg-times" id="rg-arena-times" hidden></span>
+        </button>
+
+        <p class="rg-hint" id="rg-hint">São 5 rodadas. Espera o verde — tocar no vermelho cancela a rodada.</p>
+      </div>
+    </div>
+</div>
+<div id="contaRapidaView" class="mk-hidden">
+<button class="btn secondary" type="button" id="crBackBtn">‹ Voltar à Biblioteca de Jogos</button>
+<div id="conta-rapida-app">
+      <div class="cr-wrap">
+        <div class="cr-toolbar">
+          <button class="cr-btn" id="cr-sound-btn" type="button" aria-pressed="true"></button>
+          <button type="button" class="cr-btn" id="cr-btn-fullscreen" aria-pressed="false">
+            <span id="cr-fullscreen-icon" aria-hidden="true"></span><span id="cr-fullscreen-label">Tela cheia</span>
+          </button>
+        </div>
+
+        <!-- INÍCIO -->
+        <section id="cr-screen-start">
+          <div class="cr-hero">
+            <div class="cr-motif" aria-hidden="true">
+              <span class="cr-m-mais">+</span><span class="cr-m-menos">−</span><span class="cr-m-vezes">×</span><span class="cr-m-igual">=</span>
+            </div>
+            <h2>Conta Rápida!</h2>
+            <p>10 contas, 4 alternativas e o relógio correndo. Acerte rápido e emende uma sequência para multiplicar os pontos!</p>
+
+            <p class="cr-seg-label" id="cr-level-label">Nível</p>
+            <div class="cr-seg" role="group" aria-labelledby="cr-level-label" id="cr-level-group">
+              <button type="button" data-level="facil" aria-pressed="false">Fácil</button>
+              <button type="button" data-level="normal" aria-pressed="true">Normal</button>
+              <button type="button" data-level="dificil" aria-pressed="false">Difícil</button>
+            </div>
+            <p class="cr-level-desc" id="cr-level-desc"></p>
+
+            <div class="cr-stats">
+              <div class="cr-stat"><span class="cr-label">Recorde</span><span class="cr-value" id="cr-start-record">0</span></div>
+              <div class="cr-stat"><span class="cr-label">Perguntas</span><span class="cr-value">10</span></div>
+              <div class="cr-stat"><span class="cr-label">Tempo</span><span class="cr-value" id="cr-start-time">10s</span></div>
+            </div>
+
+            <button class="cr-btn-start" id="cr-start-btn" type="button">▶ Começar</button>
+
+            <div class="cr-how">
+              <div><b>1 · Resolva</b>Toque na resposta certa entre as 4 alternativas.</div>
+              <div><b>2 · Corra</b>Quanto mais tempo sobrar, mais pontos você ganha.</div>
+              <div><b>3 · Emende</b>Cada acerto seguido aumenta o bônus da sequência.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- JOGO -->
+        <section id="cr-screen-game" class="cr-hidden">
+          <div class="cr-stats">
+            <div class="cr-stat"><span class="cr-label">Pontos</span><span class="cr-value" id="cr-stat-points">0</span></div>
+            <div class="cr-stat"><span class="cr-label">Sequência</span><span class="cr-value" id="cr-stat-streak">0</span></div>
+            <div class="cr-stat"><span class="cr-label">Pergunta</span><span class="cr-value" id="cr-stat-question">1/10</span></div>
+            <div class="cr-stat"><span class="cr-label">Recorde</span><span class="cr-value" id="cr-stat-record">0</span></div>
+          </div>
+
+          <div class="cr-dots" id="cr-dots" aria-hidden="true"></div>
+
+          <div class="cr-time-row">
+            <div class="cr-time-bar" role="progressbar" aria-label="Tempo restante" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" id="cr-time-bar">
+              <div class="cr-time-fill" id="cr-time-fill"></div>
+            </div>
+            <div class="cr-time-num" id="cr-time-num">10</div>
+          </div>
+
+          <div class="cr-question-card" id="cr-question-card">
+            <p class="cr-question-kicker" id="cr-question-kicker">Quanto é?</p>
+            <p class="cr-question" id="cr-question"></p>
+          </div>
+
+          <div class="cr-answers" id="cr-answers"></div>
+
+          <p class="cr-feedback" id="cr-feedback" aria-live="polite"></p>
+
+          <div class="cr-quit-row">
+            <button class="cr-btn-quit" id="cr-quit-btn" type="button">Desistir da partida</button>
+          </div>
+        </section>
+
+        <!-- FIM -->
+        <section id="cr-screen-end" class="cr-hidden">
+          <div class="cr-end-card">
+            <h2 id="cr-end-title">Fim de jogo!</h2>
+            <p class="cr-end-msg" id="cr-end-msg"></p>
+            <div><span class="cr-new-record cr-hidden" id="cr-new-record">★ Novo recorde!</span></div>
+
+            <div class="cr-stats cr-end-stats">
+              <div class="cr-stat"><span class="cr-label">Acertos</span><span class="cr-value" id="cr-end-hits">0/10</span></div>
+              <div class="cr-stat"><span class="cr-label">Pontos</span><span class="cr-value" id="cr-end-points">0</span></div>
+              <div class="cr-stat"><span class="cr-label">Melhor sequência</span><span class="cr-value" id="cr-end-streak">0</span></div>
+              <div class="cr-stat"><span class="cr-label">Recorde</span><span class="cr-value" id="cr-end-record">0</span></div>
+            </div>
+
+            <div class="cr-end-actions">
+              <button class="cr-btn-start" id="cr-again-btn" type="button">↻ Jogar de novo</button>
+              <button class="cr-btn-secondary" id="cr-change-level-btn" type="button">Trocar de nível</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+</div>
 </div>
 </section>
 
@@ -1922,12 +2544,12 @@ a{color:var(--green);font-weight:700}
 <div class="card"><h2>Sobre o O plano perfeito</h2>
 <p>O <strong>O plano perfeito</strong> é o seu organizador pessoal completo, reunindo em um só lugar tudo o que você precisa para planejar a vida e acompanhar o seu progresso: sonhos, dinheiro, leitura, agenda, carreira, saúde e projetos.</p>
 <p>Na aba <strong>Início</strong>, você vê o resumo do dia: sonhos ativos, livros lidos, saldo do mês, favoritos e total investido. Em <strong>Sonhos</strong>, seus projetos são organizados por prazo — curto prazo (até 1 ano), médio prazo (de 1 a 5 anos), longo prazo (de 5 a 10 anos) e para vida (mais de 10 anos) — com custo estimado, próxima etapa e envio para a Agenda; e na sub-aba <strong>Ikigai</strong> você responde às perguntas das quatro áreas — o que ama fazer, o que faz bem, o que o mundo precisa e pelo que pode ser pago — e o app formula o seu Ikigai a partir das suas respostas, salvo na sua conta, com opções de editar e excluir quando quiser. Em <strong>Finanças</strong>, a visão geral mostra no topo os dados gerais do seu mês — total de entradas, total de saídas e saldo — vindos da sub-aba <strong>Entradas e Saídas</strong>, e logo abaixo a sua própria regra de divisão da renda (como 50/30/20 ou qualquer divisão que você criar), calculada sobre o total de entradas do mês, com metas e gráficos sincronizados; você acompanha os gastos do mês — inclusive os recorrentes —, lança na sub-aba <strong>Entradas e Saídas</strong> quanto entra e quanto sai, mês a mês — escolhendo adicionar os dados diariamente, semanalmente ou mensalmente, com cada lançamento visível na lista, com Editar e Excluir, e os totais de entradas, saídas e saldo aparecendo de forma geral no topo da visão geral —, anota em Devedores quem está te devendo, com categoria, dinheiro ou cartão, vencimento e recorrência — cada anotação fica salva com os botões Marcar como pago, Editar e Excluir, e cada parcela mostra o mês a que pertence, cadastra aplicações com projeção de juros compostos, define sua meta de liberdade financeira e baixa planilhas (CSV) e gráficos do seu progresso.</p>
-<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, e o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre — os três com progresso, estrelas e recorde salvos na sua conta.</p>
+<p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre, o <strong>Reage Aí!</strong>, de velocidade de reação em 5 rodadas medidas em milissegundos, e o <strong>Conta Rápida!</strong>, de contas contra o tempo com 4 alternativas — todos com progresso, estrelas e recorde salvos na sua conta.</p>
 <p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro.</p>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.14.0</b></div>
+<div><span class="muted small">Versão do app</span><b>1.15.0</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -2002,7 +2624,7 @@ if($('jogosIntro'))$('jogosIntro').textContent=n?(n+', jogo de lógica não é s
 if($('bibliotecaTitle'))$('bibliotecaTitle').textContent=n?('Biblioteca de Jogos — seus jogos, '+n):'Biblioteca de Jogos';
 if($('bibliotecaIntro'))$('bibliotecaIntro').textContent=n?(n+', é aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.'):'É aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.';
 if($('editNameInput')&&full)$('editNameInput').value=full;
-if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(window.raSyncUser)window.raSyncUser();if(window.sdfSyncUser)window.sdfSyncUser();if(typeof renderInicio==='function')renderInicio()}
+if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(window.raSyncUser)window.raSyncUser();if(window.sdfSyncUser)window.sdfSyncUser();if(window.rgSyncUser)window.rgSyncUser();if(window.crSyncUser)window.crSyncUser();if(typeof renderInicio==='function')renderInicio()}
 function renderTaste(){var box=$('tasteBox');if(!box)return;var title=$('tasteTitle'),intro=$('tasteIntro'),n=firstName();
 if(!hasTaste()){if(title)title.textContent=n?('Seu estilo de leitura, '+n):'Seu estilo de leitura';if(intro)intro.textContent=(n?n+', ainda ':'Ainda ')+'estou aprendendo o seu gosto. Marque livros como lidos, avalie com estrelas e favorite os que você mais gostar — aí passo a priorizar os gêneros e autores parecidos com eles, em vez de sugestões genéricas.';box.innerHTML='';return}
 var tg=topEntries(state.prefs.genres,3),ta=topEntries(state.prefs.authors,3);var maxG=Math.max.apply(null,tg.map(function(k){return state.prefs.genres[k]}).concat([1]));
@@ -3843,9 +4465,12 @@ registerServiceWorker();
           sincronizarUsuario();
           var vista = $("cadeMinhaFotoView"), casa = $("bibliotecaHome");
           var outra1 = $("repeteAiView"), outra2 = $("saiDaFrenteView");
+          var outra3 = $("reageAiView"), outra4 = $("contaRapidaView");
           if (casa) casa.classList.add("mk-hidden");
           if (outra1) outra1.classList.add("mk-hidden");
           if (outra2) outra2.classList.add("mk-hidden");
+          if (outra3) outra3.classList.add("mk-hidden");
+          if (outra4) outra4.classList.add("mk-hidden");
           if (vista) vista.classList.remove("mk-hidden");
           mostrarMapa();
         }
@@ -4224,9 +4849,12 @@ registerServiceWorker();
         function abrirJogo() {
           sincronizarUsuario();
           var vista = $("repeteAiView"), casa = $("bibliotecaHome"), outra = $("cadeMinhaFotoView"), outra2 = $("saiDaFrenteView");
+          var outra3 = $("reageAiView"), outra4 = $("contaRapidaView");
           if (casa) casa.classList.add("mk-hidden");
           if (outra) outra.classList.add("mk-hidden");
           if (outra2) outra2.classList.add("mk-hidden");
+          if (outra3) outra3.classList.add("mk-hidden");
+          if (outra4) outra4.classList.add("mk-hidden");
           if (vista) vista.classList.remove("mk-hidden");
           renderStats();
           atualizarCartao();
@@ -4765,9 +5393,12 @@ registerServiceWorker();
           sincronizarUsuario();
           var vista = $("saiDaFrenteView"), casa = $("bibliotecaHome");
           var outra1 = $("cadeMinhaFotoView"), outra2 = $("repeteAiView");
+          var outra3 = $("reageAiView"), outra4 = $("contaRapidaView");
           if (casa) casa.classList.add("mk-hidden");
           if (outra1) outra1.classList.add("mk-hidden");
           if (outra2) outra2.classList.add("mk-hidden");
+          if (outra3) outra3.classList.add("mk-hidden");
+          if (outra4) outra4.classList.add("mk-hidden");
           if (vista) vista.classList.remove("mk-hidden");
           renderMap();
           showScreen("map");
@@ -4814,6 +5445,1007 @@ registerServiceWorker();
               won: game ? game.won : null,
               done: JSON.parse(JSON.stringify(progress.done)),
               unlocked: unlockedUpTo()
+            };
+          }
+        };
+      })();
+</script>
+<script>
+/* Reage Aí! — incorporado na Biblioteca de Jogos (aba Jogos).
+   Recorde (melhor média, por nível) salvo por login, neste aparelho. */
+      (function () {
+        "use strict";
+        var LEVELS = {
+          facil:   { waitMin: 1500, waitMax: 4200, fakeMin: 0, fakeMax: 0,
+                     hint: "São 5 rodadas. Espera o verde — tocar no vermelho cancela a rodada." },
+          normal:  { waitMin: 1400, waitMax: 3800, fakeMin: 0, fakeMax: 1,
+                     hint: "Cuidado: pode piscar amarelo para te enganar. Só toca no verde!" },
+          dificil: { waitMin: 900,  waitMax: 2600, fakeMin: 1, fakeMax: 3,
+                     hint: "Vários sinais falsos amarelos e espera curta. Só o verde vale!" }
+        };
+        var TOTAL = 5;
+
+        function $(id) { return document.getElementById(id); }
+        var appJogo = $("reage-ai-app");
+        var arena = $("rg-arena");
+        var big = $("rg-arena-big");
+        var sub = $("rg-arena-sub");
+        var badge = $("rg-arena-badge");
+        var timesEl = $("rg-arena-times");
+        var hint = $("rg-hint");
+        var stRound = $("rg-st-round");
+        var stAvg = $("rg-st-avg");
+        var stBest = $("rg-st-best");
+        var stRecord = $("rg-st-record");
+        var dotsEl = $("rg-dots");
+        var soundBtn = $("rg-sound-btn");
+        var levelBtns = Array.prototype.slice.call(document.querySelectorAll("#rg-level-group button"));
+
+        var dots = [];
+        for (var i = 0; i < TOTAL; i++) {
+          var d = document.createElement("span");
+          d.className = "rg-dot";
+          dotsEl.appendChild(d);
+          dots.push(d);
+        }
+
+        var level = "facil";
+        var state = "idle"; // idle | wait | go | result | early | final
+        var results = [];
+        var timers = [];
+        var greenAt = 0;
+        var soundOn = true;
+        var audioCtx = null;
+
+        /* Dentro do app, o recorde é da conta logada neste aparelho:
+           a chave leva o login, nada é compartilhado entre contas. */
+        var loginAtual = null;
+        function loginDoApp() {
+          return (window.state && window.state.profile && window.state.profile.login) || "";
+        }
+        function chaveRecorde() { return "opp_reage_ai_recorde_" + loginAtual; }
+        var records = { facil: 0, normal: 0, dificil: 0 };
+
+        function loadRecords() {
+          var base = { facil: 0, normal: 0, dificil: 0 };
+          if (!loginAtual) return base;
+          try {
+            var raw = window.localStorage.getItem(chaveRecorde());
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              ["facil", "normal", "dificil"].forEach(function (k) {
+                if (typeof parsed[k] === "number" && parsed[k] > 0) base[k] = Math.floor(parsed[k]);
+              });
+            }
+          } catch (e) { /* aparelho sem acesso ao armazenamento: recorde só na sessão */ }
+          return base;
+        }
+
+        function saveRecords() {
+          if (!loginAtual) return;
+          try { window.localStorage.setItem(chaveRecorde(), JSON.stringify(records)); } catch (e) {}
+        }
+
+        function getRecord() { return records[level] > 0 ? records[level] : null; }
+
+        function fmt(v) { return v == null ? "–––" : v + "<small> ms</small>"; }
+        function avg(list) {
+          if (!list.length) return null;
+          var s = 0;
+          for (var i = 0; i < list.length; i++) s += list[i];
+          return Math.round(s / list.length);
+        }
+
+        function atualizarCartao() {
+          var pill = $("rgCardRecord");
+          if (!pill) return;
+          var valores = [records.facil, records.normal, records.dificil].filter(function (v) { return v > 0; });
+          pill.textContent = valores.length
+            ? "Recorde: " + Math.min.apply(null, valores) + " ms"
+            : "Bata seu recorde";
+        }
+
+        function renderStats() {
+          var round = Math.min(results.length +
+            (state === "idle" || state === "final" || state === "result" ? 0 : 1), TOTAL);
+          stRound.innerHTML = (state === "idle" ? "–" : round) + "<small>/5</small>";
+          stAvg.innerHTML = fmt(avg(results));
+          stBest.innerHTML = fmt(results.length ? Math.min.apply(null, results) : null);
+          stRecord.innerHTML = fmt(getRecord());
+          dots.forEach(function (dot, idx) {
+            dot.classList.toggle("on", idx < results.length);
+          });
+        }
+
+        function show(cls, bigText, subText) {
+          arena.className = "rg-arena " + cls;
+          big.textContent = bigText;
+          sub.textContent = subText;
+          badge.hidden = true;
+          badge.setAttribute("aria-hidden", "true");
+          timesEl.hidden = true;
+          timesEl.setAttribute("aria-hidden", "true");
+          timesEl.innerHTML = "";
+        }
+
+        function clearTimers() {
+          timers.forEach(clearTimeout);
+          timers = [];
+        }
+        function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+        function rand(min, max) { return min + Math.random() * (max - min); }
+
+        /* ---- som (WebAudio, sem arquivos) ---- */
+        function tone(freq, dur, type, delay, vol) {
+          if (!soundOn) return;
+          try {
+            if (!audioCtx) {
+              var AC = window.AudioContext || window.webkitAudioContext;
+              if (!AC) return;
+              audioCtx = new AC();
+            }
+            if (audioCtx.state === "suspended") audioCtx.resume();
+            var t0 = audioCtx.currentTime + (delay || 0);
+            var osc = audioCtx.createOscillator();
+            var gain = audioCtx.createGain();
+            osc.type = type || "sine";
+            osc.frequency.value = freq;
+            gain.gain.setValueAtTime(vol || 0.18, t0);
+            gain.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(t0);
+            osc.stop(t0 + dur + 0.02);
+          } catch (e) {}
+        }
+        function sndGo() { tone(880, 0.16, "sine", 0, 0.22); }
+        function sndHit() { tone(660, 0.1, "triangle", 0); tone(990, 0.16, "triangle", 0.09); }
+        function sndEarly() { tone(180, 0.28, "sawtooth", 0, 0.12); }
+        function sndFake() { tone(440, 0.09, "sine", 0, 0.07); }
+        function sndFinal() {
+          tone(523, 0.13, "triangle", 0);
+          tone(659, 0.13, "triangle", 0.12);
+          tone(784, 0.13, "triangle", 0.24);
+          tone(1047, 0.3, "triangle", 0.36);
+        }
+
+        /* ---- fluxo do jogo ---- */
+        function verdict(ms) {
+          if (ms < 200) return "Relâmpago! ⚡";
+          if (ms < 260) return "Muito rápido!";
+          if (ms < 330) return "Rápido!";
+          if (ms < 420) return "Bom tempo!";
+          return "Dá pra melhorar!";
+        }
+
+        function startRound() {
+          clearTimers();
+          state = "wait";
+          var cfg = LEVELS[level];
+          show("wait", "Espera…", "Não toca ainda. Fica de olho no verde…");
+          renderStats();
+
+          var greenDelay = rand(cfg.waitMin, cfg.waitMax);
+          var fakeCount = Math.round(rand(cfg.fakeMin, cfg.fakeMax));
+          // Agenda os sinais falsos amarelos bem antes do verde.
+          var slot = 450;
+          for (var i = 0; i < fakeCount; i++) {
+            var fakeAt = rand(slot, Math.max(slot + 1, greenDelay - 750));
+            if (fakeAt > greenDelay - 700) break;
+            (function (at) {
+              later(function () {
+                if (state !== "wait") return;
+                arena.className = "rg-arena fake";
+                big.textContent = "Ainda não…";
+                sub.textContent = "Amarelo é pegadinha. Espera o verde!";
+                sndFake();
+                later(function () {
+                  if (state !== "wait") return;
+                  arena.className = "rg-arena wait";
+                  big.textContent = "Espera…";
+                  sub.textContent = "Não toca ainda. Fica de olho no verde…";
+                }, rand(320, 560));
+              }, at);
+            })(fakeAt);
+            slot = fakeAt + 800;
+          }
+          later(function () {
+            if (state !== "wait") return;
+            state = "go";
+            show("go", "TOCA!", "");
+            sndGo();
+            greenAt = performance.now();
+          }, greenDelay);
+        }
+
+        function finishMatch() {
+          state = "final";
+          var media = avg(results);
+          var best = Math.min.apply(null, results);
+          var prev = getRecord();
+          var isRecord = prev == null || media < prev;
+          if (isRecord) { records[level] = media; saveRecords(); }
+          show("final", media + " ms",
+            "Média das 5 rodadas · melhor toque: " + best + " ms. " + verdict(media) +
+            " Toca aqui para jogar de novo.");
+          badge.hidden = !isRecord;
+          badge.setAttribute("aria-hidden", isRecord ? "false" : "true");
+          timesEl.hidden = false;
+          timesEl.setAttribute("aria-hidden", "false");
+          results.forEach(function (t) {
+            var s = document.createElement("span");
+            s.textContent = t + " ms";
+            if (t === best) s.className = "best";
+            timesEl.appendChild(s);
+          });
+          sndFinal();
+          renderStats();
+          atualizarCartao();
+        }
+
+        function tap() {
+          if (state === "idle" || state === "final") {
+            results = [];
+            startRound();
+          } else if (state === "wait") {
+            clearTimers();
+            state = "early";
+            show("early", "Cedo demais!",
+              "Você tocou antes do verde. Essa rodada não contou — toca aqui para tentar de novo.");
+            sndEarly();
+            renderStats();
+          } else if (state === "go") {
+            var ms = Math.max(1, Math.round(performance.now() - greenAt));
+            results.push(ms);
+            if (results.length >= TOTAL) {
+              finishMatch();
+            } else {
+              state = "result";
+              show("result", ms + " ms",
+                verdict(ms) + " Rodada " + results.length + " de " + TOTAL +
+                " feita. Toca aqui para a próxima.");
+              sndHit();
+              renderStats();
+            }
+          } else if (state === "result" || state === "early") {
+            startRound();
+          }
+        }
+
+        function backToIdle() {
+          clearTimers();
+          state = "idle";
+          results = [];
+          show("idle", "Pronto?",
+            "Toca aqui para começar. Quando ficar verde, toca o mais rápido que conseguir!");
+          renderStats();
+        }
+
+        arena.addEventListener("pointerdown", function (e) {
+          e.preventDefault();
+          tap();
+        });
+        arena.addEventListener("keydown", function (e) {
+          if (e.code === "Space" || e.code === "Enter") {
+            e.preventDefault();
+            if (!e.repeat) tap();
+          }
+        });
+
+        levelBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (btn.dataset.level === level) return;
+            level = btn.dataset.level;
+            levelBtns.forEach(function (b) {
+              b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+            });
+            hint.textContent = LEVELS[level].hint;
+            backToIdle();
+          });
+        });
+
+        soundBtn.addEventListener("click", function () {
+          soundOn = !soundOn;
+          soundBtn.textContent = soundOn ? "🔊" : "🔇";
+          soundBtn.setAttribute("aria-pressed", soundOn ? "true" : "false");
+          soundBtn.setAttribute("aria-label", soundOn ? "Desligar o som" : "Ligar o som");
+          if (soundOn) sndHit();
+        });
+
+        /* ---------- tela cheia (só a área do jogo) ---------- */
+        var iconeExpandir = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+        var iconeRecolher = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+        function emTelaCheia() {
+          return document.fullscreenElement === appJogo ||
+            document.webkitFullscreenElement === appJogo ||
+            appJogo.classList.contains("rg-expanded");
+        }
+        function atualizarBotaoTelaCheia() {
+          var ativo = emTelaCheia();
+          $("rg-fullscreen-icon").innerHTML = ativo ? iconeRecolher : iconeExpandir;
+          $("rg-fullscreen-label").textContent = ativo ? "Sair da tela cheia" : "Tela cheia";
+          $("rg-btn-fullscreen").setAttribute("aria-pressed", ativo ? "true" : "false");
+        }
+        function expandirJogo() { /* reserva sem Fullscreen API */
+          appJogo.classList.add("rg-expanded");
+          atualizarBotaoTelaCheia();
+        }
+        function sairTelaCheia() {
+          if (appJogo.classList.contains("rg-expanded")) {
+            appJogo.classList.remove("rg-expanded");
+            atualizarBotaoTelaCheia();
+          } else if (document.fullscreenElement === appJogo || document.webkitFullscreenElement === appJogo) {
+            var saida = document.exitFullscreen ? document.exitFullscreen()
+              : document.webkitExitFullscreen();
+            if (saida && saida.catch) saida.catch(function () {});
+          }
+        }
+        $("rg-btn-fullscreen").addEventListener("click", function () {
+          if (emTelaCheia()) { sairTelaCheia(); return; }
+          var pedir = appJogo.requestFullscreen || appJogo.webkitRequestFullscreen;
+          if (!pedir) { expandirJogo(); return; }
+          try {
+            var resultado = pedir.call(appJogo);
+            if (resultado && resultado.catch) resultado.catch(expandirJogo);
+          } catch (e) { expandirJogo(); }
+        });
+        document.addEventListener("fullscreenchange", atualizarBotaoTelaCheia);
+        document.addEventListener("webkitfullscreenchange", atualizarBotaoTelaCheia);
+        atualizarBotaoTelaCheia();
+
+        /* ---------- Biblioteca de Jogos: abrir e voltar ---------- */
+        function voltarBiblioteca() {
+          sairTelaCheia();
+          backToIdle();
+          var vista = $("reageAiView"), casa = $("bibliotecaHome");
+          if (vista) vista.classList.add("mk-hidden");
+          if (casa) casa.classList.remove("mk-hidden");
+          atualizarCartao();
+        }
+        function abrirJogo() {
+          sincronizarUsuario();
+          var vista = $("reageAiView"), casa = $("bibliotecaHome");
+          var outra1 = $("cadeMinhaFotoView"), outra2 = $("repeteAiView"),
+              outra3 = $("saiDaFrenteView"), outra4 = $("contaRapidaView");
+          if (casa) casa.classList.add("mk-hidden");
+          if (outra1) outra1.classList.add("mk-hidden");
+          if (outra2) outra2.classList.add("mk-hidden");
+          if (outra3) outra3.classList.add("mk-hidden");
+          if (outra4) outra4.classList.add("mk-hidden");
+          if (vista) vista.classList.remove("mk-hidden");
+          renderStats();
+          atualizarCartao();
+        }
+        $("rgPlayBtn").addEventListener("click", abrirJogo);
+        $("rgBackBtn").addEventListener("click", function () {
+          voltarBiblioteca();
+          var titulo = $("bibliotecaTitle");
+          if (titulo) titulo.scrollIntoView({ block: "start" });
+        });
+
+        /* O app chama isto quando a conta muda (entrar, sair): recarrega
+           o recorde da conta logada e, se trocou de conta, volta para a
+           Biblioteca. */
+        function sincronizarUsuario() {
+          var login = loginDoApp();
+          if (login === loginAtual) { atualizarCartao(); return; }
+          var primeira = loginAtual === null;
+          loginAtual = login;
+          records = loadRecords();
+          backToIdle();
+          atualizarCartao();
+          if (!primeira) voltarBiblioteca();
+        }
+        window.rgSyncUser = sincronizarUsuario;
+
+        /* ---------- início ---------- */
+        sincronizarUsuario();
+        renderStats();
+        atualizarCartao();
+
+        // Acesso ao estado para testes automatizados do jogo.
+        window.ReageAiGame = {
+          getState: function () {
+            return {
+              state: state,
+              level: level,
+              results: results.slice(),
+              records: { facil: records.facil, normal: records.normal, dificil: records.dificil }
+            };
+          }
+        };
+      })();
+</script>
+<script>
+/* Conta Rápida! — incorporado na Biblioteca de Jogos (aba Jogos).
+   Recorde (maior pontuação, por nível) salvo por login, neste aparelho.
+   As contas são geradas na hora, com números sorteados a cada partida. */
+      (function () {
+        "use strict";
+
+        var TOTAL_QUESTIONS = 10;
+
+        var LEVELS = {
+          facil: {
+            name: "Fácil",
+            time: 12,
+            desc: "Soma e subtração com números até 20 e 12 segundos por conta. Pra aquecer a cabeça!"
+          },
+          normal: {
+            name: "Normal",
+            time: 10,
+            desc: "Soma e subtração até 50, multiplicação até 12 × 12 e 10 segundos por conta."
+          },
+          dificil: {
+            name: "Difícil",
+            time: 7,
+            desc: "Números de dois algarismos, multiplicação mais pesada e só 7 segundos por conta. Boa sorte!"
+          }
+        };
+
+        var state = {
+          level: "normal",
+          playing: false,
+          locked: true,
+          questionIndex: 0,
+          points: 0,
+          hits: 0,
+          streak: 0,
+          bestStreak: 0,
+          current: null,
+          seen: {},
+          deadline: 0,
+          remainingMs: 0,
+          rafId: 0,
+          nextTimer: 0,
+          lastTickSecond: -1,
+          soundOn: true
+        };
+        var results = [];
+
+        function $(id) { return document.getElementById(id); }
+        var appJogo = $("conta-rapida-app");
+        var els = {};
+        [
+          "cr-screen-start", "cr-screen-game", "cr-screen-end", "cr-level-desc",
+          "cr-start-record", "cr-start-time", "cr-start-btn", "cr-stat-points",
+          "cr-stat-streak", "cr-stat-question", "cr-stat-record", "cr-dots",
+          "cr-time-bar", "cr-time-fill", "cr-time-num", "cr-question-card",
+          "cr-question-kicker", "cr-question", "cr-answers", "cr-feedback",
+          "cr-quit-btn", "cr-end-title", "cr-end-msg", "cr-new-record",
+          "cr-end-hits", "cr-end-points", "cr-end-streak", "cr-end-record",
+          "cr-again-btn", "cr-change-level-btn", "cr-sound-btn"
+        ].forEach(function (id) { els[id] = $(id); });
+        var levelBtns = Array.prototype.slice.call(document.querySelectorAll("#cr-level-group button"));
+
+        /* Dentro do app, o recorde é da conta logada neste aparelho:
+           a chave leva o login, nada é compartilhado entre contas. */
+        var loginAtual = null;
+        function loginDoApp() {
+          return (window.state && window.state.profile && window.state.profile.login) || "";
+        }
+        function chaveRecorde() { return "opp_conta_rapida_recorde_" + loginAtual; }
+        var records = { facil: 0, normal: 0, dificil: 0 };
+
+        function loadRecords() {
+          var base = { facil: 0, normal: 0, dificil: 0 };
+          if (!loginAtual) return base;
+          try {
+            var raw = window.localStorage.getItem(chaveRecorde());
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              ["facil", "normal", "dificil"].forEach(function (k) {
+                if (typeof parsed[k] === "number" && parsed[k] > 0) base[k] = Math.floor(parsed[k]);
+              });
+            }
+          } catch (e) { /* aparelho sem acesso ao armazenamento: recorde só na sessão */ }
+          return base;
+        }
+
+        function saveRecords() {
+          if (!loginAtual) return;
+          try { window.localStorage.setItem(chaveRecorde(), JSON.stringify(records)); } catch (e) {}
+        }
+
+        function getRecord(level) { return records[level] || 0; }
+
+        /* ---------- som (WebAudio, sem arquivos) ---------- */
+        var audioCtx = null;
+        function ensureAudio() {
+          if (!state.soundOn) return null;
+          try {
+            if (!audioCtx) {
+              var AC = window.AudioContext || window.webkitAudioContext;
+              if (!AC) return null;
+              audioCtx = new AC();
+            }
+            if (audioCtx.state === "suspended") audioCtx.resume();
+            return audioCtx;
+          } catch (e) { return null; }
+        }
+        function tone(freq, startOffset, duration, type, volume) {
+          var ctx = ensureAudio();
+          if (!ctx) return;
+          var t = ctx.currentTime + (startOffset || 0);
+          var osc = ctx.createOscillator();
+          var gain = ctx.createGain();
+          osc.type = type || "sine";
+          osc.frequency.setValueAtTime(freq, t);
+          gain.gain.setValueAtTime(volume || 0.16, t);
+          gain.gain.exponentialRampToValueAtTime(0.001, t + duration);
+          osc.connect(gain).connect(ctx.destination);
+          osc.start(t);
+          osc.stop(t + duration + 0.02);
+        }
+        function soundCorrect() { tone(660, 0, 0.12, "sine", 0.16); tone(990, 0.09, 0.18, "sine", 0.16); }
+        function soundWrong() { tone(220, 0, 0.22, "sawtooth", 0.08); tone(165, 0.1, 0.28, "sawtooth", 0.08); }
+        function soundTimeout() { tone(440, 0, 0.15, "square", 0.07); tone(330, 0.16, 0.15, "square", 0.07); tone(220, 0.32, 0.3, "square", 0.07); }
+        function soundTick() { tone(1050, 0, 0.05, "sine", 0.06); }
+        function soundFinish() {
+          [523, 659, 784, 1047].forEach(function (f, i) { tone(f, i * 0.13, 0.28, "sine", 0.16); });
+        }
+
+        var ICON_SOUND_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.4 5.6a9 9 0 0 1 0 12.8"/></svg><span>Som ligado</span>';
+        var ICON_SOUND_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="m16 9 6 6M22 9l-6 6"/></svg><span>Som desligado</span>';
+
+        function renderSoundBtn() {
+          els["cr-sound-btn"].innerHTML = state.soundOn ? ICON_SOUND_ON : ICON_SOUND_OFF;
+          els["cr-sound-btn"].setAttribute("aria-pressed", state.soundOn ? "true" : "false");
+          els["cr-sound-btn"].setAttribute("aria-label", state.soundOn ? "Desligar o som" : "Ligar o som");
+        }
+        els["cr-sound-btn"].addEventListener("click", function () {
+          state.soundOn = !state.soundOn;
+          renderSoundBtn();
+          if (state.soundOn) soundCorrect();
+        });
+        renderSoundBtn();
+
+        /* ---------- geração das contas ---------- */
+        function randInt(min, max) {
+          return min + Math.floor(Math.random() * (max - min + 1));
+        }
+        function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+        function makeQuestion(level) {
+          var a, b, op, answer;
+          if (level === "facil") {
+            op = pick(["+", "-"]);
+            if (op === "+") {
+              a = randInt(2, 18);
+              b = randInt(2, 20 - a > 2 ? 20 - a : 2);
+              answer = a + b;
+            } else {
+              a = randInt(4, 20);
+              b = randInt(2, a - 1);
+              answer = a - b;
+            }
+          } else if (level === "normal") {
+            op = pick(["+", "-", "×", "+", "-", "×"]);
+            if (op === "+") {
+              a = randInt(8, 48); b = randInt(6, 49); answer = a + b;
+            } else if (op === "-") {
+              a = randInt(15, 60); b = randInt(6, a - 2); answer = a - b;
+            } else {
+              a = randInt(3, 12); b = randInt(3, 12); answer = a * b;
+            }
+          } else {
+            op = pick(["+", "-", "×", "+", "-", "×"]);
+            if (op === "+") {
+              a = randInt(27, 99); b = randInt(18, 98); answer = a + b;
+            } else if (op === "-") {
+              a = randInt(45, 150); b = randInt(17, a - 5); answer = a - b;
+            } else if (Math.random() < 0.5) {
+              a = randInt(11, 19); b = randInt(4, 9); answer = a * b;
+            } else {
+              a = randInt(6, 15); b = randInt(6, 15); answer = a * b;
+            }
+          }
+          return { a: a, b: b, op: op, answer: answer, key: a + op + b };
+        }
+
+        function makeOptions(q) {
+          var options = [q.answer];
+          var offsets = [1, -1, 2, -2, 10, -10, 3, -3, 5, -5, 20, -20, 4, -4, 11, -11];
+          // embaralha os desvios para as alternativas erradas variarem
+          for (var i = offsets.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var tmp = offsets[i]; offsets[i] = offsets[j]; offsets[j] = tmp;
+          }
+          // erro clássico: somar em vez de multiplicar e vice-versa
+          var classic = q.op === "×" ? q.a + q.b : (q.op === "+" ? Math.abs(q.a - q.b) : q.a + q.b);
+          var candidates = [classic].concat(offsets.map(function (o) { return q.answer + o; }));
+          for (var k = 0; k < candidates.length && options.length < 4; k++) {
+            var c = candidates[k];
+            if (c >= 0 && options.indexOf(c) === -1) options.push(c);
+          }
+          var extra = q.answer + 7;
+          while (options.length < 4) {
+            if (options.indexOf(extra) === -1) options.push(extra);
+            extra += 7;
+          }
+          // embaralha as 4 alternativas
+          for (var m = options.length - 1; m > 0; m--) {
+            var n = Math.floor(Math.random() * (m + 1));
+            var t = options[m]; options[m] = options[n]; options[n] = t;
+          }
+          return options;
+        }
+
+        /* ---------- telas ---------- */
+        function showScreen(name) {
+          els["cr-screen-start"].classList.toggle("cr-hidden", name !== "start");
+          els["cr-screen-game"].classList.toggle("cr-hidden", name !== "game");
+          els["cr-screen-end"].classList.toggle("cr-hidden", name !== "end");
+        }
+
+        function atualizarCartao() {
+          var pill = $("crCardRecord");
+          if (!pill) return;
+          var melhor = Math.max(records.facil, records.normal, records.dificil);
+          pill.textContent = melhor > 0 ? "Recorde: " + melhor + " pontos" : "Bata seu recorde";
+        }
+
+        function renderLevel() {
+          levelBtns.forEach(function (btn) {
+            btn.setAttribute("aria-pressed", btn.getAttribute("data-level") === state.level ? "true" : "false");
+          });
+          els["cr-level-desc"].textContent = LEVELS[state.level].desc;
+          els["cr-start-record"].textContent = getRecord(state.level);
+          els["cr-start-time"].textContent = LEVELS[state.level].time + "s";
+        }
+        levelBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            state.level = btn.getAttribute("data-level");
+            renderLevel();
+          });
+        });
+
+        function renderStats() {
+          els["cr-stat-points"].textContent = state.points;
+          els["cr-stat-streak"].textContent = state.streak;
+          els["cr-stat-streak"].classList.toggle("hot", state.streak >= 3);
+          els["cr-stat-question"].textContent = Math.min(state.questionIndex + 1, TOTAL_QUESTIONS) + "/" + TOTAL_QUESTIONS;
+          els["cr-stat-record"].textContent = getRecord(state.level);
+        }
+
+        function renderDots() {
+          els["cr-dots"].innerHTML = "";
+          for (var i = 0; i < TOTAL_QUESTIONS; i++) {
+            var d = document.createElement("span");
+            d.className = "cr-dot";
+            if (results[i] === true) d.classList.add("right");
+            else if (results[i] === false) d.classList.add("wrong");
+            else if (i === state.questionIndex) d.classList.add("current");
+            els["cr-dots"].appendChild(d);
+          }
+        }
+
+        /* ---------- partida ---------- */
+        function startGame() {
+          ensureAudio();
+          state.playing = true;
+          state.questionIndex = 0;
+          state.points = 0;
+          state.hits = 0;
+          state.streak = 0;
+          state.bestStreak = 0;
+          state.seen = {};
+          results = [];
+          showScreen("game");
+          nextQuestion();
+        }
+
+        function nextQuestion() {
+          if (state.questionIndex >= TOTAL_QUESTIONS) { finishGame(); return; }
+          var q = makeQuestion(state.level);
+          var guard = 0;
+          while (state.seen[q.key] && guard < 20) { q = makeQuestion(state.level); guard++; }
+          state.seen[q.key] = true;
+          state.current = q;
+          state.locked = false;
+
+          els["cr-question-kicker"].textContent = "Pergunta " + (state.questionIndex + 1) + " de " + TOTAL_QUESTIONS + " · " + LEVELS[state.level].name;
+          els["cr-question"].innerHTML = q.a + '<span class="cr-op">' + q.op + "</span>" + q.b + '<span class="cr-op">=</span>?';
+          els["cr-feedback"].textContent = "";
+          els["cr-feedback"].className = "cr-feedback";
+          els["cr-question-card"].classList.remove("shake");
+
+          var options = makeOptions(q);
+          els["cr-answers"].innerHTML = "";
+          options.forEach(function (value, idx) {
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "cr-answer";
+            btn.textContent = value;
+            btn.setAttribute("aria-label", "Alternativa " + (idx + 1) + ": " + value);
+            btn.addEventListener("click", function () { answer(value, btn); });
+            els["cr-answers"].appendChild(btn);
+          });
+
+          renderStats();
+          renderDots();
+          startTimer();
+        }
+
+        function startTimer() {
+          cancelAnimationFrame(state.rafId);
+          var totalMs = LEVELS[state.level].time * 1000;
+          state.deadline = performance.now() + totalMs;
+          state.remainingMs = totalMs;
+          state.lastTickSecond = -1;
+          var fill = els["cr-time-fill"];
+          fill.className = "cr-time-fill";
+          fill.style.width = "100%";
+          els["cr-time-num"].textContent = LEVELS[state.level].time;
+
+          function frame(now) {
+            if (!state.playing || state.locked) return;
+            var remaining = state.deadline - now;
+            state.remainingMs = Math.max(0, remaining);
+            if (remaining <= 0) {
+              fill.style.width = "0%";
+              fill.className = "cr-time-fill danger";
+              els["cr-time-num"].textContent = "0";
+              els["cr-time-bar"].setAttribute("aria-valuenow", "0");
+              onTimeout();
+              return;
+            }
+            var frac = remaining / totalMs;
+            fill.style.width = (frac * 100) + "%";
+            fill.className = "cr-time-fill" + (frac <= 0.25 ? " danger" : frac <= 0.5 ? " warn" : "");
+            var secs = Math.ceil(remaining / 1000);
+            els["cr-time-num"].textContent = secs;
+            els["cr-time-bar"].setAttribute("aria-valuenow", String(Math.round(frac * 100)));
+            if (secs <= 3 && secs !== state.lastTickSecond) {
+              state.lastTickSecond = secs;
+              soundTick();
+            }
+            state.rafId = requestAnimationFrame(frame);
+          }
+          state.rafId = requestAnimationFrame(frame);
+        }
+
+        function markAnswers(chosenBtn) {
+          var buttons = els["cr-answers"].querySelectorAll(".cr-answer");
+          buttons.forEach(function (btn) {
+            btn.disabled = true;
+            var value = parseInt(btn.textContent, 10);
+            if (value === state.current.answer) btn.classList.add("correct");
+            else if (btn === chosenBtn) btn.classList.add("incorrect");
+            else btn.classList.add("dim");
+          });
+        }
+
+        function advance(delay) {
+          state.nextTimer = setTimeout(function () {
+            state.questionIndex++;
+            if (state.questionIndex >= TOTAL_QUESTIONS) finishGame();
+            else nextQuestion();
+          }, delay);
+        }
+
+        function answer(value, btn) {
+          if (!state.playing || state.locked) return;
+          state.locked = true;
+          cancelAnimationFrame(state.rafId);
+          var q = state.current;
+
+          if (value === q.answer) {
+            var remainingMs = Math.max(0, Math.min(state.remainingMs, LEVELS[state.level].time * 1000));
+            var totalMs = LEVELS[state.level].time * 1000;
+            var timeBonus = Math.round(50 * (remainingMs / totalMs));
+            state.streak++;
+            if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+            var streakBonus = Math.min((state.streak - 1) * 10, 50);
+            var gained = 100 + timeBonus + streakBonus;
+            state.points += gained;
+            state.hits++;
+            results[state.questionIndex] = true;
+            markAnswers(btn);
+            soundCorrect();
+            var msg = "Acertou! +" + gained + " pontos";
+            if (streakBonus > 0) msg += " (bônus de sequência +" + streakBonus + ")";
+            els["cr-feedback"].textContent = msg;
+            els["cr-feedback"].className = "cr-feedback good";
+            renderStats();
+            renderDots();
+            advance(850);
+          } else {
+            state.streak = 0;
+            results[state.questionIndex] = false;
+            markAnswers(btn);
+            soundWrong();
+            els["cr-question-card"].classList.add("shake");
+            els["cr-feedback"].textContent = "Não foi dessa vez. " + q.a + " " + q.op + " " + q.b + " = " + q.answer + ".";
+            els["cr-feedback"].className = "cr-feedback bad";
+            renderStats();
+            renderDots();
+            advance(1400);
+          }
+        }
+
+        function onTimeout() {
+          if (!state.playing || state.locked) return;
+          state.locked = true;
+          var q = state.current;
+          state.streak = 0;
+          results[state.questionIndex] = false;
+          markAnswers(null);
+          soundTimeout();
+          els["cr-feedback"].textContent = "O tempo acabou! " + q.a + " " + q.op + " " + q.b + " = " + q.answer + ".";
+          els["cr-feedback"].className = "cr-feedback bad";
+          renderStats();
+          renderDots();
+          advance(1400);
+        }
+
+        function finishGame() {
+          state.playing = false;
+          cancelAnimationFrame(state.rafId);
+          var previousRecord = getRecord(state.level);
+          var isNewRecord = state.points > previousRecord;
+          if (isNewRecord) { records[state.level] = state.points; saveRecords(); }
+
+          var title, msg;
+          if (state.hits === TOTAL_QUESTIONS) {
+            title = "Partida perfeita!";
+            msg = "Você acertou as 10 contas no nível " + LEVELS[state.level].name + ". Cabeça afiadíssima!";
+          } else if (state.hits >= 8) {
+            title = "Mandou muito bem!";
+            msg = "Quase perfeito no nível " + LEVELS[state.level].name + ". Mais uma partida e você fecha as 10?";
+          } else if (state.hits >= 5) {
+            title = "Bom ritmo!";
+            msg = "Você está pegando o jeito no nível " + LEVELS[state.level].name + ". A sequência de acertos é o segredo dos pontos.";
+          } else {
+            title = "Fim de jogo!";
+            msg = "Sem pressa: no nível " + LEVELS[state.level].name + " o truque é acertar primeiro e acelerar depois. Tenta de novo!";
+          }
+          els["cr-end-title"].textContent = title;
+          els["cr-end-msg"].textContent = msg;
+          els["cr-new-record"].classList.toggle("cr-hidden", !isNewRecord);
+          els["cr-end-hits"].textContent = state.hits + "/" + TOTAL_QUESTIONS;
+          els["cr-end-points"].textContent = state.points;
+          els["cr-end-streak"].textContent = state.bestStreak;
+          els["cr-end-record"].textContent = getRecord(state.level);
+          showScreen("end");
+          soundFinish();
+          renderLevel();
+          atualizarCartao();
+        }
+
+        function quitGame() {
+          state.playing = false;
+          state.locked = true;
+          cancelAnimationFrame(state.rafId);
+          clearTimeout(state.nextTimer);
+          renderLevel();
+          showScreen("start");
+        }
+
+        els["cr-start-btn"].addEventListener("click", startGame);
+        els["cr-again-btn"].addEventListener("click", startGame);
+        els["cr-change-level-btn"].addEventListener("click", function () {
+          renderLevel();
+          showScreen("start");
+        });
+        els["cr-quit-btn"].addEventListener("click", quitGame);
+
+        document.addEventListener("keydown", function (e) {
+          if (!state.playing || state.locked) return;
+          var vista = $("contaRapidaView");
+          if (!vista || vista.classList.contains("mk-hidden")) return;
+          var idx = ["1", "2", "3", "4"].indexOf(e.key);
+          if (idx === -1) return;
+          var buttons = els["cr-answers"].querySelectorAll(".cr-answer");
+          if (buttons[idx]) buttons[idx].click();
+        });
+
+        /* ---------- tela cheia (só a área do jogo) ---------- */
+        var iconeExpandir = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+        var iconeRecolher = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+        function emTelaCheia() {
+          return document.fullscreenElement === appJogo ||
+            document.webkitFullscreenElement === appJogo ||
+            appJogo.classList.contains("cr-expanded");
+        }
+        function atualizarBotaoTelaCheia() {
+          var ativo = emTelaCheia();
+          $("cr-fullscreen-icon").innerHTML = ativo ? iconeRecolher : iconeExpandir;
+          $("cr-fullscreen-label").textContent = ativo ? "Sair da tela cheia" : "Tela cheia";
+          $("cr-btn-fullscreen").setAttribute("aria-pressed", ativo ? "true" : "false");
+        }
+        function expandirJogo() { /* reserva sem Fullscreen API */
+          appJogo.classList.add("cr-expanded");
+          atualizarBotaoTelaCheia();
+        }
+        function sairTelaCheia() {
+          if (appJogo.classList.contains("cr-expanded")) {
+            appJogo.classList.remove("cr-expanded");
+            atualizarBotaoTelaCheia();
+          } else if (document.fullscreenElement === appJogo || document.webkitFullscreenElement === appJogo) {
+            var saida = document.exitFullscreen ? document.exitFullscreen()
+              : document.webkitExitFullscreen();
+            if (saida && saida.catch) saida.catch(function () {});
+          }
+        }
+        $("cr-btn-fullscreen").addEventListener("click", function () {
+          if (emTelaCheia()) { sairTelaCheia(); return; }
+          var pedir = appJogo.requestFullscreen || appJogo.webkitRequestFullscreen;
+          if (!pedir) { expandirJogo(); return; }
+          try {
+            var resultado = pedir.call(appJogo);
+            if (resultado && resultado.catch) resultado.catch(expandirJogo);
+          } catch (e) { expandirJogo(); }
+        });
+        document.addEventListener("fullscreenchange", atualizarBotaoTelaCheia);
+        document.addEventListener("webkitfullscreenchange", atualizarBotaoTelaCheia);
+        atualizarBotaoTelaCheia();
+
+        /* ---------- Biblioteca de Jogos: abrir e voltar ---------- */
+        function voltarBiblioteca() {
+          sairTelaCheia();
+          quitGame();
+          var vista = $("contaRapidaView"), casa = $("bibliotecaHome");
+          if (vista) vista.classList.add("mk-hidden");
+          if (casa) casa.classList.remove("mk-hidden");
+          atualizarCartao();
+        }
+        function abrirJogo() {
+          sincronizarUsuario();
+          var vista = $("contaRapidaView"), casa = $("bibliotecaHome");
+          var outra1 = $("cadeMinhaFotoView"), outra2 = $("repeteAiView"),
+              outra3 = $("saiDaFrenteView"), outra4 = $("reageAiView");
+          if (casa) casa.classList.add("mk-hidden");
+          if (outra1) outra1.classList.add("mk-hidden");
+          if (outra2) outra2.classList.add("mk-hidden");
+          if (outra3) outra3.classList.add("mk-hidden");
+          if (outra4) outra4.classList.add("mk-hidden");
+          if (vista) vista.classList.remove("mk-hidden");
+          renderLevel();
+          atualizarCartao();
+        }
+        $("crPlayBtn").addEventListener("click", abrirJogo);
+        $("crBackBtn").addEventListener("click", function () {
+          voltarBiblioteca();
+          var titulo = $("bibliotecaTitle");
+          if (titulo) titulo.scrollIntoView({ block: "start" });
+        });
+
+        /* O app chama isto quando a conta muda (entrar, sair): recarrega
+           o recorde da conta logada e, se trocou de conta, volta para a
+           Biblioteca. */
+        function sincronizarUsuario() {
+          var login = loginDoApp();
+          if (login === loginAtual) { atualizarCartao(); return; }
+          var primeira = loginAtual === null;
+          loginAtual = login;
+          records = loadRecords();
+          quitGame();
+          atualizarCartao();
+          if (!primeira) voltarBiblioteca();
+        }
+        window.crSyncUser = sincronizarUsuario;
+
+        /* ---------- início ---------- */
+        sincronizarUsuario();
+        renderLevel();
+        atualizarCartao();
+
+        // Acesso ao estado para testes automatizados do jogo.
+        window.ContaRapidaGame = {
+          getState: function () {
+            return {
+              playing: state.playing,
+              level: state.level,
+              questionIndex: state.questionIndex,
+              points: state.points,
+              hits: state.hits,
+              streak: state.streak,
+              bestStreak: state.bestStreak,
+              current: state.current
+                ? { a: state.current.a, b: state.current.b, op: state.current.op, answer: state.current.answer }
+                : null,
+              records: { facil: records.facil, normal: records.normal, dificil: records.dificil }
             };
           }
         };
