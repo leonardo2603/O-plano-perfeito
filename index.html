@@ -53,6 +53,7 @@ nav.tabs.open{transform:translateX(0);visibility:visible;transition:transform .2
 .drawer-head strong{font-family:"Fraunces",serif;font-size:1.3rem;line-height:1}
 .drawer-head p{margin:2px 0 0;color:var(--muted);font-size:.85rem}
 .drawer-close{width:44px;height:44px;min-width:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;font-size:1.4rem;line-height:1;display:grid;place-items:center;padding:0}
+.drawer-logout{border:1px solid var(--line);background:var(--card);color:var(--red);border-radius:8px;padding:12px 14px;font-weight:800;min-height:48px;width:100%;text-align:left;margin-top:14px;overflow-wrap:anywhere;cursor:pointer;font:inherit}
 .tab{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:12px 14px;font-weight:800;min-height:48px;width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .tab:after{content:"›";color:var(--muted);font-size:1.2rem;line-height:1}
 .tab.active{background:var(--green);color:#fff;border-color:var(--green)}
@@ -83,6 +84,20 @@ label{display:block;font-weight:700;font-size:.9rem;margin:10px 0 4px}input,sele
 .subtabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
 .subtab{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800;min-height:44px;font-size:.92rem;cursor:pointer}
 .subtab.on{background:var(--green);border-color:var(--green);color:#fff}
+.plans-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 4px}
+.plan-card{border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--card);display:flex;flex-direction:column}
+.plan-card.featured{border:2px solid var(--green)}
+.plan-card h3{font-family:"Fraunces",serif;font-size:1.35rem;margin:10px 0 2px}
+.plan-price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:6px 0 2px}
+.plan-price span{font-size:.95rem;color:var(--muted);font-weight:700}
+.plan-list{list-style:none;margin:12px 0;padding:0}
+.plan-list li{position:relative;padding:5px 0 5px 28px;line-height:1.45}
+.plan-list li:before{content:"\2713";position:absolute;left:0;top:5px;color:var(--green);font-weight:900}
+.plan-founder-price{background:var(--amberbg);border-radius:8px;padding:12px 14px;margin-top:auto}
+.plan-founder{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:18px;margin:18px 0 4px}
+.plan-cta{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:52px;font-size:1.05rem;padding:13px 22px}
+.plan-copy{width:100%;resize:vertical;font-size:.92rem;line-height:1.5;background:var(--card)}
+@media(max-width:760px){.plans-grid{grid-template-columns:1fr}.plan-cta{width:100%}}
 .bene-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
 .bene{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:16px 14px}
 .bene h3{margin:0 0 6px}
@@ -1551,6 +1566,7 @@ body.mf-bar-on{padding-bottom:170px}
 <label>Crie um login</label><input required id="regLogin" autocomplete="username" placeholder="Ex.: leo2603">
 <label>Crie uma senha</label><input required type="password" id="regPass" autocomplete="new-password" placeholder="Mínimo de 4 caracteres">
 <label>Confirme a senha</label><input required type="password" id="regPass2" autocomplete="new-password" placeholder="Repita a senha">
+<p class="small muted" style="margin:10px 0 0">Guarde bem essa senha: como a sua conta fica só neste aparelho, sem servidor, não há recuperação por e-mail se você esquecer.</p>
 <div style="margin-top:14px"><button class="btn" type="submit" style="width:100%">Criar conta e entrar</button></div>
 <p class="small" style="text-align:center;margin:10px 0 0">Já tem conta neste aparelho? <a href="#" id="goLogin">Entrar com meu login</a></p>
 </form>
@@ -1558,10 +1574,17 @@ body.mf-bar-on{padding-bottom:170px}
 <label>Seu login</label><input required id="logLogin" autocomplete="username" placeholder="O login que você cadastrou">
 <label>Sua senha</label><input required type="password" id="logPass" autocomplete="current-password" placeholder="Sua senha">
 <div style="margin-top:14px"><button class="btn" type="submit" style="width:100%">Entrar</button></div>
+<p class="small" style="text-align:center;margin:10px 0 0"><a href="#" id="forgotLink">Esqueci minha senha</a></p>
+<div id="forgotBox" style="display:none;margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:12px 14px;text-align:left">
+<p class="small" style="margin-top:0"><strong>Sem recuperação por e-mail — e é importante você saber o porquê:</strong> sua conta e seus dados ficam guardados só neste aparelho, sem servidor. Por isso não existe um e-mail para onde enviar um link de redefinição, e o app não guarda a sua senha escrita para poder mostrá-la.</p>
+<p class="small">Antes de desistir, tente de novo com calma: confira o login (sem espaços), as maiúsculas e minúsculas da senha e alguma variação que você costuma usar. Nada foi apagado: sua conta e seus dados continuam guardados aqui, esperando a senha certa.</p>
+<p class="small">Se você exportou um <strong>backup em JSON</strong> antes (na aba Arquivos, dentro da conta), dá para recuperar seus dados: crie uma conta nova neste aparelho e importe o backup na aba Arquivos. A conta antiga continua guardada aqui, sem ser apagada.</p>
+<p class="small" style="margin-bottom:0">Para não passar por isso de novo, guarde a senha em um lugar seguro (um gerenciador de senhas ou anotada em casa) e faça o backup em JSON de tempos em tempos, na aba Arquivos.</p>
+</div>
 <p class="small" style="text-align:center;margin:10px 0 0">Ainda não tem conta? <a href="#" id="goRegister">Criar conta</a></p>
 </form>
 <p class="small" id="authMsg" role="status" style="min-height:1.2em;font-weight:700"></p>
-<p class="small muted" style="margin-bottom:0">Sua conta, seu nome e suas preferências ficam guardados só neste aparelho, para você entrar rápido na próxima vez. Cada pessoa que usar este aparelho pode ter a sua própria conta, com os seus próprios dados.</p>
+<p class="small muted" style="margin-bottom:0">Sua conta, seu nome e suas preferências ficam guardados só neste aparelho. Quem usa todo dia entra direto; mas, por segurança, se você ficar um tempo sem abrir o app (7 dias, no padrão), ele pede login e senha de novo — dá para ajustar esse período em Meu perfil, na sub-aba Segurança. Cada pessoa que usar este aparelho pode ter a sua própria conta, com os seus próprios dados.</p>
 </div>
 </div>
 <div class="wrap">
@@ -1599,7 +1622,9 @@ body.mf-bar-on{padding-bottom:170px}
 <button class="tab" data-tab="favoritos">Favoritos ★</button>
 <button class="tab" data-tab="arquivos">Arquivos</button>
 <button class="tab" data-tab="jogos">Jogos</button>
+<button class="tab" data-tab="planos">Planos</button>
 <button class="tab" data-tab="sobre">Sobre</button>
+<button class="drawer-logout" id="drawerLogout" type="button">Sair da conta</button>
 </nav>
 
 <!-- INÍCIO -->
@@ -2590,21 +2615,88 @@ body.mf-bar-on{padding-bottom:170px}
 </div>
 </section>
 
+<!-- PLANOS -->
+<section class="panel" id="panel-planos">
+<div class="card">
+<h2 id="planosTitle">Planos — o que é grátis e o que vem aí</h2>
+<p class="muted" id="planosIntro" style="margin-top:0">Tudo o que você já usa no O plano perfeito continua grátis para sempre. Estamos preparando um plano Completo, com recursos novos para quem quiser ir além — e esta página explica, sem letra miúda, o que fica em cada plano.</p>
+<div class="notice"><strong>O Completo ainda não está à venda.</strong> Nada muda para quem já usa o app: tudo o que existe hoje continua grátis, sem tirar nada de ninguém. Entrar na lista de fundadores, aqui embaixo, não cobra nada e não compromete você a comprar — é só um aviso quando a venda abrir.</div>
+<div class="plans-grid">
+<div class="plan-card">
+<div><span class="pill">Grátis para sempre</span></div>
+<h3>Plano Grátis</h3>
+<p class="plan-price">R$ 0 <span>para sempre</span></p>
+<p class="muted small" style="margin:0">É o plano que você já tem — e ele não vai encolher quando o Completo chegar.</p>
+<ul class="plan-list">
+<li><strong>Finanças completas:</strong> sua regra de divisão da renda, Entradas e Saídas, gastos do mês, devedores e aplicações</li>
+<li><strong>Sonhos por prazo</strong>, com Ikigai e MOAT pessoal</li>
+<li><strong>Agenda</strong> do seu dia, hora a hora</li>
+<li><strong>Livros</strong> com indicações no seu estilo</li>
+<li><strong>Primícia</strong> do dia e <strong>Jornal</strong> de notícias e oportunidades</li>
+<li><strong>Desempenho</strong> e planos de <strong>Estudo</strong></li>
+<li><strong>Jogos:</strong> Biblioteca completa e Mente em Forma</li>
+</ul>
+</div>
+<div class="plan-card featured">
+<div><span class="pill amber">Em breve · ainda não está à venda</span></div>
+<h3>Plano Completo</h3>
+<p class="plan-price">R$ 14,90 <span>/mês</span></p>
+<p class="muted small" style="margin:0">ou R$ 119,90/ano — preços previstos para o lançamento.</p>
+<ul class="plan-list">
+<li><strong>Backup automático e sincronização</strong> entre aparelhos: os mesmos dados no celular e no computador</li>
+<li><strong>Relatórios avançados de Finanças</strong>, para enxergar seu dinheiro com mais profundidade</li>
+<li><strong>Plano guiado de reserva e metas</strong>, passo a passo</li>
+<li><strong>Lembretes inteligentes</strong>, na hora certa</li>
+<li><strong>Mente em Forma avançado</strong>, com histórico e evolução por área</li>
+<li><strong>Jogos extras</strong> na Biblioteca</li>
+</ul>
+<div class="plan-founder-price"><strong>Anual de fundadores: R$ 99,90</strong> para os primeiros 50 da lista — abaixo dos R$ 119,90 previstos para o anual comum.</div>
+</div>
+</div>
+
+<div class="plan-founder">
+<h3 style="font-family:'Fraunces',serif;font-size:1.35rem;margin:0 0 6px">Lista de fundadores</h3>
+<p style="margin:0 0 10px" id="planosFounderIntro">Quer ser avisado quando o Completo abrir — e garantir o anual de fundadores de R$ 99,90? Entre na lista: é um e-mail rápido, já pronto, pedindo só o seu nome e o e-mail para o aviso.</p>
+<p style="margin:0 0 10px"><strong>A venda abre quando a lista chegar a cerca de 30 pessoas.</strong> A lista é feita por e-mail, pessoa a pessoa, por isso não mostramos um contador aqui — quando chegar a hora, todo mundo da lista recebe o aviso, e os primeiros 50 garantem o preço de fundador.</p>
+<p style="margin:0 0 14px">Seu e-mail serve só para avisar do lançamento e do preço de fundador. Sem spam, sem compartilhar com ninguém — e você pode pedir para sair da lista quando quiser, é só responder ao e-mail.</p>
+<div class="row"><a class="btn plan-cta" id="founderBtn" href="mailto:leooliveira2603@gmail.com?subject=Quero%20ser%20fundador%20do%20O%20plano%20perfeito%20Completo&body=Ol%C3%A1%2C%20Leonardo%21%0A%0AQuero%20entrar%20na%20lista%20de%20fundadores%20do%20plano%20Completo%20do%20O%20plano%20perfeito.%0A%0ANome%3A%20%5Bseu%20nome%5D%0AE-mail%20para%20aviso%20do%20lan%C3%A7amento%3A%20%5Bseu%20e-mail%5D%0A%0APode%20me%20avisar%20quando%20a%20venda%20abrir%2C%20para%20eu%20garantir%20o%20pre%C3%A7o%20de%20fundador.%20Sei%20que%20entrar%20na%20lista%20n%C3%A3o%20cobra%20nada%20e%20n%C3%A3o%20me%20compromete%20a%20comprar.%0A%0AObrigado%21">Quero ser fundador</a></div>
+<p class="small muted" style="margin:14px 0 6px">Se o botão não abrir o seu aplicativo de e-mail, copie a mensagem abaixo e envie para <strong>leooliveira2603@gmail.com</strong>:</p>
+<label for="founderCopyText" class="small" style="margin-top:0">Mensagem pronta para copiar</label>
+<textarea class="plan-copy" id="founderCopyText" rows="9" readonly>Para: leooliveira2603@gmail.com
+Assunto: Quero ser fundador do O plano perfeito Completo
+
+Olá, Leonardo!
+
+Quero entrar na lista de fundadores do plano Completo do O plano perfeito.
+
+Nome: [seu nome]
+E-mail para aviso do lançamento: [seu e-mail]
+
+Pode me avisar quando a venda abrir, para eu garantir o preço de fundador. Sei que entrar na lista não cobra nada e não me compromete a comprar.
+
+Obrigado!</textarea>
+<div class="row" style="margin-top:10px"><button class="btn secondary" type="button" id="founderCopyBtn">Copiar mensagem</button><span class="small muted" id="founderCopyMsg" role="status"></span></div>
+</div>
+<p class="small muted" style="margin:14px 0 0">O Completo é uma ferramenta de organização: ele ajuda você a enxergar e planejar melhor, mas não promete ganho nem resultado financeiro. A decisão de assinar, quando a venda abrir, é sempre sua.</p>
+</div>
+</section>
+
 <!-- SOBRE -->
 <section class="panel" id="panel-sobre">
 <div class="card"><h2>Sobre o O plano perfeito</h2>
 <p>O <strong>O plano perfeito</strong> é o seu organizador pessoal completo, reunindo em um só lugar tudo o que você precisa para planejar a vida e acompanhar o seu progresso: sonhos, dinheiro, leitura, agenda, carreira, saúde e projetos.</p>
 <p>Na aba <strong>Início</strong>, você vê o resumo do dia: sonhos ativos, livros lidos, saldo do mês, favoritos e total investido. Em <strong>Sonhos</strong>, seus projetos são organizados por prazo — curto prazo (até 1 ano), médio prazo (de 1 a 5 anos), longo prazo (de 5 a 10 anos) e para vida (mais de 10 anos) — com custo estimado, próxima etapa e envio para a Agenda; e na sub-aba <strong>Ikigai</strong> você responde às perguntas das quatro áreas — o que ama fazer, o que faz bem, o que o mundo precisa e pelo que pode ser pago — e o app formula o seu Ikigai a partir das suas respostas, salvo na sua conta, com opções de editar e excluir quando quiser. Em <strong>Finanças</strong>, a visão geral mostra no topo os dados gerais do seu mês — total de entradas, total de saídas e saldo — vindos da sub-aba <strong>Entradas e Saídas</strong>, e logo abaixo a sua própria regra de divisão da renda (como 50/30/20 ou qualquer divisão que você criar), calculada sobre o total de entradas do mês, com metas e gráficos sincronizados; você acompanha os gastos do mês — inclusive os recorrentes —, lança na sub-aba <strong>Entradas e Saídas</strong> quanto entra e quanto sai, mês a mês — escolhendo adicionar os dados diariamente, semanalmente ou mensalmente, com cada lançamento visível na lista, com Editar e Excluir, e os totais de entradas, saídas e saldo aparecendo de forma geral no topo da visão geral —, anota em Devedores quem está te devendo, com categoria, dinheiro ou cartão, vencimento e recorrência — cada anotação fica salva com os botões Marcar como pago, Editar e Excluir, e cada parcela mostra o mês a que pertence, cadastra aplicações com projeção de juros compostos, define sua meta de liberdade financeira e baixa planilhas (CSV) e gráficos do seu progresso.</p>
 <p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre, o <strong>Reage Aí!</strong>, de velocidade de reação em 5 rodadas medidas em milissegundos, e o <strong>Conta Rápida!</strong>, de contas contra o tempo com 4 alternativas — todos com progresso, estrelas e recorde salvos na sua conta. E a sub-aba <strong>Mente em Forma</strong> monta um treino cerebral curto por dia com três desses jogos, mostra as áreas treinadas — memória, atenção, lógica, velocidade e cálculo — e guarda seu progresso, sua sequência de dias e seu gráfico da semana na sua conta.</p>
-<p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro.</p>
+<p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro. Para sua segurança, após um período sem abrir o app (7 dias no padrão, ajustável em Meu perfil, na sub-aba Segurança), ele pede login e senha de novo, sem apagar nada; e o botão Sair da conta, no menu e em Meu perfil, fecha a conta neste aparelho quando você quiser. E na aba <strong>Planos</strong> você vê o que continua grátis para sempre e o que vem no plano Completo, ainda em preparação — com a lista de fundadores para quem quiser ser avisado do lançamento, sem custo e sem compromisso.</p>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.16.1</b></div>
+<div><span class="muted small">Versão do app</span><b>1.17.0</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
 <p class="small muted">Para melhorar o serviço, o app conta os acessos de forma anônima: é só a contagem agregada de visitas, sem coletar nome, e-mail, dados financeiros nem qualquer dado pessoal. Os seus dados continuam guardados só neste aparelho.</p>
+<div class="row" style="margin:12px 0"><button class="btn secondary" type="button" data-goto="planos">Conhecer os planos</button></div>
 <p class="small muted" style="margin-bottom:0">O plano perfeito — desenvolvido por Leonardo Assis.</p>
 </div>
 </section>
@@ -2639,7 +2731,21 @@ body.mf-bar-on{padding-bottom:170px}
 <button class="theme-opt" type="button" data-theme-opt="system"><span class="theme-swatch" style="background:linear-gradient(90deg,#f4f6f3 50%,#0e1511 50%)"></span>Automático</button>
 </div>
 <p class="small muted" id="themeStatus" role="status" style="margin:10px 0 0"></p>
+</div>
+
+<div class="card"><h2 style="font-size:1.35rem">Segurança da conta</h2>
+<p class="muted" style="margin-top:0">Quem usa o app todo dia entra direto, sem digitar senha toda vez. Mas se você ficar um tempo sem abrir o app, ele pede login e senha de novo, para ninguém mexer na sua conta se pegar seu aparelho. Seus dados não são apagados — é só confirmar que é você.</p>
+<label for="reloginSelect">Pedir login e senha de novo após ficar sem abrir o app por</label>
+<select id="reloginSelect">
+<option value="1">1 dia</option>
+<option value="7">7 dias (recomendado)</option>
+<option value="30">30 dias</option>
+<option value="0">Nunca — não pedir de novo</option>
+</select>
+<p class="small muted" id="reloginStatus" role="status" style="margin:10px 0 0"></p>
+<p class="small muted">Guarde bem a sua senha: como a conta fica só neste aparelho, sem servidor, não há recuperação por e-mail se você esquecer. Faça também o backup em JSON de tempos em tempos, na aba Arquivos.</p>
 <div class="row" style="margin-top:16px"><button class="btn danger" id="profileLogout" type="button">Sair da conta</button></div>
+<p class="small muted" style="margin-bottom:0">Sair só fecha a sua conta neste aparelho e volta para a tela de login — seus dados continuam guardados aqui, separados dos de outras contas.</p>
 </div>
 </section>
 
@@ -2656,6 +2762,14 @@ function hashPw(s){var h=5381;for(var r=0;r<3;r++){for(var i=0;i<s.length;i++){h
 function loadAccounts(){try{return JSON.parse(localStorage.getItem(ACC_KEY)||'{}')}catch(e){return{}}}
 function saveAccounts(a){try{localStorage.setItem(ACC_KEY,JSON.stringify(a))}catch(e){}}
 function dataKey(login){return 'opp_data_v1_'+login}
+/* Seguranca do login: pedir a senha de novo apos um periodo sem abrir o app.
+   lastAccess e reloginDays ficam na conta, neste aparelho. Padrao: 7 dias.
+   Conta antiga, sem lastAccess registrado, nunca e trancada na primeira abertura. */
+function reloginDaysOf(a){var d=a?a.reloginDays:null;return(d===0||d===1||d===7||d===30)?d:7}
+function touchAccess(login){if(!login)return;var acc=loadAccounts();if(acc[login]){acc[login].lastAccess=Date.now();saveAccounts(acc)}}
+function sessionExpired(a){var d=reloginDaysOf(a);if(!d)return false;var last=+((a&&a.lastAccess)||0);if(!last)return false;return(Date.now()-last)>d*24*60*60*1000}
+function reloginLabel(d){return d===0?'continuar entrando direto, sem pedir a senha de novo':d===1?'pedir login e senha após 1 dia sem abrir o app':'pedir login e senha após '+d+' dias sem abrir o app'}
+function syncReloginUI(){var sel=$('reloginSelect'),st=$('reloginStatus');var acc=loadAccounts();var a=state.profile.login?acc[state.profile.login]:null;var d=reloginDaysOf(a);if(sel&&document.activeElement!==sel)sel.value=String(d);if(st)st.textContent=state.profile.login?('Agora está assim: o app vai '+reloginLabel(d)+'. A escolha fica salva na sua conta, neste aparelho.'):'Entre na sua conta para ajustar.';var dl=$('drawerLogout');if(dl)dl.textContent=state.profile.login?('Sair da conta (@'+state.profile.login+')'):'Sair da conta'}
 function saveLocal(){if(!state.profile.login)return;try{var d={dreams:state.dreams,expenses:state.expenses,debtors:state.debtors,apps:state.apps,books:state.books,favs:state.favs,events:state.events,habits:state.habits,prefs:state.prefs,profile:state.profile,budgetRule:state.budgetRule,finance:state.finance,goal:state.goal,perf:state.perf,health:state.health,well:state.well,moneyProfile:state.moneyProfile,moneyProjects:state.moneyProjects,studyPlans:state.studyPlans,foodLog:state.foodLog,ikigai:state.ikigai,moat:state.moat,flow:state.flow,flowFreq:state.flowFreq};localStorage.setItem(dataKey(state.profile.login),JSON.stringify(d))}catch(e){}}
 function loadDataFor(login){state.moat={skills:'',experience:'',achievements:'',reputation:'',network:'',assets:'',mindset:'',future:'',saved:false,updatedAt:''};try{var d=JSON.parse(localStorage.getItem(dataKey(login))||'null');if(!d)return false;state.dreams=d.dreams||[];state.expenses=d.expenses||[];state.debtors=d.debtors||[];state.apps=d.apps||[];state.books=d.books||[];state.favs=d.favs||[];state.events=d.events||{};state.habits=d.habits||{};if(d.budgetRule&&d.budgetRule.buckets&&d.budgetRule.buckets.length)state.budgetRule=d.budgetRule;if(d.finance){state.finance={salary:+d.finance.salary||0,extra:+d.finance.extra||0,ess:+d.finance.ess||0,life:+d.finance.life||0,inv:+d.finance.inv||0,incomeFreq:validFreq(d.finance.incomeFreq),expenseFreq:validFreq(d.finance.expenseFreq)};applyFinanceInputs()}if(d.goal){state.goal={type:d.goal.type||'patrimonio',value:+d.goal.value||0,now:+d.goal.now||0,monthly:+d.goal.monthly||0,rate:(d.goal.rate==null?10:+d.goal.rate)};applyGoalInputs()}if(d.profile){if(d.profile.photo)state.profile.photo=d.profile.photo;if(typeof d.profile.notifications==='boolean')state.profile.notifications=d.profile.notifications;if(d.profile.theme)state.profile.theme=d.profile.theme}if(d.prefs)state.prefs=d.prefs;if(d.perf)state.perf=Object.assign({profession:'',area:'',level:'',goal:'',study:'',challenge:''},d.perf);if(d.health)state.health=Object.assign({goal:'',sex:'',age:0,weight:0,height:0,activity:'',place:'',days:0,minutes:0,restriction:''},d.health);if(d.well)state.well=Object.assign({waterMl:0,bedtime:'',wake:'',screen:'',mood:'',stress:''},d.well);if(d.moneyProfile)state.moneyProfile=Object.assign({skills:'',interest:'',time:'',invest:'',goalIncome:0,model:''},d.moneyProfile);if(d.moneyProjects)state.moneyProjects=d.moneyProjects||[];state.studyPlans=Array.isArray(d.studyPlans)?d.studyPlans:[];if(d.foodLog)state.foodLog=d.foodLog||[];if(d.ikigai)state.ikigai=Object.assign({love:'',loveMoment:'',good:'',goodFeedback:'',world:'',help:'',paid:'',paidHow:'',saved:false,updatedAt:''},d.ikigai);if(d.moat)state.moat=Object.assign({skills:'',experience:'',achievements:'',reputation:'',network:'',assets:'',mindset:'',future:'',saved:false,updatedAt:''},d.moat);if(d.flow)state.flow=d.flow||[];if(d.flowFreq)state.flowFreq=validFreq(d.flowFreq);return true}catch(e){return false}}
 function firstName(){var n=(state.profile.name||'').trim();return n?n.split(' ')[0]:''}
@@ -2676,7 +2790,7 @@ if($('jogosIntro'))$('jogosIntro').textContent=n?(n+', jogo de lógica não é s
 if($('bibliotecaTitle'))$('bibliotecaTitle').textContent=n?('Biblioteca de Jogos — seus jogos, '+n):'Biblioteca de Jogos';
 if($('bibliotecaIntro'))$('bibliotecaIntro').textContent=n?(n+', é aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.'):'É aqui que ficam todos os jogos do app, reunidos num só lugar. Toque em Jogar para abrir sem sair daqui — seu progresso fica salvo na sua conta.';
 if($('editNameInput')&&full)$('editNameInput').value=full;
-if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(window.raSyncUser)window.raSyncUser();if(window.sdfSyncUser)window.sdfSyncUser();if(window.rgSyncUser)window.rgSyncUser();if(window.crSyncUser)window.crSyncUser();if(typeof renderInicio==='function')renderInicio()}
+if($('logoutBtn'))$('logoutBtn').style.display=state.profile.login?'':'none';updateProfileUI();if(window.cmpSyncUser)window.cmpSyncUser();if(window.raSyncUser)window.raSyncUser();if(window.sdfSyncUser)window.sdfSyncUser();if(window.rgSyncUser)window.rgSyncUser();if(window.crSyncUser)window.crSyncUser();if(typeof renderInicio==='function')renderInicio();if(typeof renderPlanos==='function')renderPlanos()}
 function renderTaste(){var box=$('tasteBox');if(!box)return;var title=$('tasteTitle'),intro=$('tasteIntro'),n=firstName();
 if(!hasTaste()){if(title)title.textContent=n?('Seu estilo de leitura, '+n):'Seu estilo de leitura';if(intro)intro.textContent=(n?n+', ainda ':'Ainda ')+'estou aprendendo o seu gosto. Marque livros como lidos, avalie com estrelas e favorite os que você mais gostar — aí passo a priorizar os gêneros e autores parecidos com eles, em vez de sugestões genéricas.';box.innerHTML='';return}
 var tg=topEntries(state.prefs.genres,3),ta=topEntries(state.prefs.authors,3);var maxG=Math.max.apply(null,tg.map(function(k){return state.prefs.genres[k]}).concat([1]));
@@ -2723,10 +2837,14 @@ if(drawerClose)drawerClose.addEventListener('click',closeMenu);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
 function goTab(name){document.querySelector('.tab[data-tab="'+name+'"]').click()}
 document.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){goTab(b.getAttribute('data-goto'))})});
+/* Planos — lista de fundadores por e-mail (sem servidor, sem cobrança) */
+function founderEmailBody(){var full=(state.profile.name||'').trim();var nome=full||'[seu nome]';var abertura=full?('Sou '+full+' e quero entrar na lista de fundadores do plano Completo do O plano perfeito.'):'Quero entrar na lista de fundadores do plano Completo do O plano perfeito.';return 'Olá, Leonardo!\n\n'+abertura+'\n\nNome: '+nome+'\nE-mail para aviso do lançamento: [seu e-mail]\n\nPode me avisar quando a venda abrir, para eu garantir o preço de fundador. Sei que entrar na lista não cobra nada e não me compromete a comprar.\n\nObrigado!'}
+function renderPlanos(){var n=firstName();var t=$('planosTitle');if(t)t.textContent=n?('Planos, '+n+' — o que é grátis e o que vem aí'):'Planos — o que é grátis e o que vem aí';var i=$('planosIntro');if(i)i.textContent=(n?(n+', tudo'):'Tudo')+' o que você já usa no O plano perfeito continua grátis para sempre. Estamos preparando um plano Completo, com recursos novos para quem quiser ir além — e esta página explica, sem letra miúda, o que fica em cada plano.';var f=$('planosFounderIntro');if(f)f.textContent=(n?(n+', quer'):'Quer')+' ser avisado quando o Completo abrir — e garantir o anual de fundadores de R$ 99,90? Entre na lista: é um e-mail rápido, já pronto, pedindo só o seu nome e o e-mail para o aviso.';var body=founderEmailBody();var btn=$('founderBtn');if(btn)btn.href='mailto:leooliveira2603@gmail.com?subject='+encodeURIComponent('Quero ser fundador do O plano perfeito Completo')+'&body='+encodeURIComponent(body);var ta=$('founderCopyText');if(ta)ta.value='Para: leooliveira2603@gmail.com\nAssunto: Quero ser fundador do O plano perfeito Completo\n\n'+body}
+if($('founderCopyBtn'))$('founderCopyBtn').addEventListener('click',function(){var ta=$('founderCopyText'),msg=$('founderCopyMsg');if(!ta)return;function ok(){if(msg)msg.textContent='Mensagem copiada. Agora é só colar no seu e-mail e enviar.'}function manual(){ta.focus();ta.select();if(msg)msg.textContent='Selecionei a mensagem para você — copie e cole no seu e-mail.'}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(ok).catch(manual)}else{try{ta.focus();ta.select();if(document.execCommand('copy'))ok();else manual()}catch(e){manual()}}});
 /* Meu perfil — foto/inicial, notificações e aparência */
 function profileInitial(){var n=(state.profile.name||'').trim();return n?n.charAt(0).toUpperCase():'?'}
 function applyTheme(theme){var t=(theme==='light'||theme==='dark')?theme:'system';state.profile.theme=t;try{localStorage.setItem('opp_theme_pref',t)}catch(e){}if(t==='system'){document.documentElement.removeAttribute('data-theme')}else{document.documentElement.setAttribute('data-theme',t)}document.querySelectorAll('[data-theme-opt]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-theme-opt')===t)});var ts=$('themeStatus');if(ts)ts.textContent=t==='light'?'Aparência atual: tema claro.':t==='dark'?'Aparência atual: tema escuro.':'Aparência atual: automático — segue o tema claro ou escuro do seu aparelho.'}
-function updateProfileUI(){var ini=profileInitial();var photo=state.profile.photo||'';var bi=$('profileBtnInitial'),bimg=$('profileBtnImg');if(bi)bi.textContent=ini;if(bimg){if(photo){bimg.src=photo;bimg.style.display='block';if(bi)bi.style.display='none'}else{bimg.removeAttribute('src');bimg.style.display='none';if(bi)bi.style.display=''}}var pb=$('profileBtn');if(pb)pb.setAttribute('aria-label','Abrir Meu perfil — '+(state.profile.name||'usuário'));var li=$('profileAvatarInitial'),limg=$('profileAvatarImg');if(li)li.textContent=ini;if(limg){if(photo){limg.src=photo;limg.style.display='block';if(li)li.style.display='none'}else{limg.removeAttribute('src');limg.style.display='none';if(li)li.style.display=''}}var dn=$('profileDisplayName');if(dn)dn.textContent=state.profile.name||'Seu nome';var dl=$('profileDisplayLogin');if(dl)dl.textContent=state.profile.login?('@'+state.profile.login+' · conta neste aparelho'):'';var ni=$('profileNameInput');if(ni&&document.activeElement!==ni)ni.value=state.profile.name||'';var rp=$('profileRemovePhoto');if(rp)rp.style.display=photo?'':'none';var tg=$('notifToggle');if(tg)tg.setAttribute('aria-checked',state.profile.notifications?'true':'false');var ns=$('notifStatus');if(ns){if(!('Notification' in window)){ns.textContent=state.profile.notifications?'Você ativou as notificações aqui, mas este navegador não suporta notificações do sistema.':'Notificações desativadas. Este navegador não suporta notificações do sistema.'}else if(state.profile.notifications){ns.textContent=Notification.permission==='granted'?'Notificações ativadas neste aparelho.':Notification.permission==='denied'?'Você ativou aqui, mas o navegador bloqueou as notificações. Libere nas configurações do navegador para receber.':'Notificações ativadas aqui. Se o navegador pedir permissão, toque em Permitir.'}else{ns.textContent='Notificações desativadas.'}}var nt=$('notifTest');if(nt)nt.style.display=(state.profile.notifications&&'Notification' in window&&Notification.permission==='granted')?'':'none';applyTheme(state.profile.theme||'system')}
+function updateProfileUI(){var ini=profileInitial();var photo=state.profile.photo||'';var bi=$('profileBtnInitial'),bimg=$('profileBtnImg');if(bi)bi.textContent=ini;if(bimg){if(photo){bimg.src=photo;bimg.style.display='block';if(bi)bi.style.display='none'}else{bimg.removeAttribute('src');bimg.style.display='none';if(bi)bi.style.display=''}}var pb=$('profileBtn');if(pb)pb.setAttribute('aria-label','Abrir Meu perfil — '+(state.profile.name||'usuário'));var li=$('profileAvatarInitial'),limg=$('profileAvatarImg');if(li)li.textContent=ini;if(limg){if(photo){limg.src=photo;limg.style.display='block';if(li)li.style.display='none'}else{limg.removeAttribute('src');limg.style.display='none';if(li)li.style.display=''}}var dn=$('profileDisplayName');if(dn)dn.textContent=state.profile.name||'Seu nome';var dl=$('profileDisplayLogin');if(dl)dl.textContent=state.profile.login?('@'+state.profile.login+' · conta neste aparelho'):'';var ni=$('profileNameInput');if(ni&&document.activeElement!==ni)ni.value=state.profile.name||'';var rp=$('profileRemovePhoto');if(rp)rp.style.display=photo?'':'none';var tg=$('notifToggle');if(tg)tg.setAttribute('aria-checked',state.profile.notifications?'true':'false');var ns=$('notifStatus');if(ns){if(!('Notification' in window)){ns.textContent=state.profile.notifications?'Você ativou as notificações aqui, mas este navegador não suporta notificações do sistema.':'Notificações desativadas. Este navegador não suporta notificações do sistema.'}else if(state.profile.notifications){ns.textContent=Notification.permission==='granted'?'Notificações ativadas neste aparelho.':Notification.permission==='denied'?'Você ativou aqui, mas o navegador bloqueou as notificações. Libere nas configurações do navegador para receber.':'Notificações ativadas aqui. Se o navegador pedir permissão, toque em Permitir.'}else{ns.textContent='Notificações desativadas.'}}var nt=$('notifTest');if(nt)nt.style.display=(state.profile.notifications&&'Notification' in window&&Notification.permission==='granted')?'':'none';syncReloginUI();applyTheme(state.profile.theme||'system')}
 function openProfile(){tabs.forEach(function(x){x.classList.remove('active')});document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});document.body.classList.remove('on-inicio');var panel=$('panel-perfil');if(panel)panel.classList.add('active');var lbl=$('currentTabLabel');if(lbl)lbl.textContent='Meu perfil';closeMenu();updateProfileUI();window.scrollTo({top:0,behavior:'smooth'})}
 if($('profileBtn'))$('profileBtn').addEventListener('click',openProfile);
 if($('profileLogout'))$('profileLogout').addEventListener('click',function(){var lb=$('logoutBtn');if(lb)lb.click()});
@@ -3519,9 +3637,14 @@ if($('dlSw'))$('dlSw').addEventListener('click',function(){download('sw.js',PWA_
 if($('dlIcon192'))$('dlIcon192').addEventListener('click',function(){downloadIcon(192)});
 if($('dlIcon512'))$('dlIcon512').addEventListener('click',function(){downloadIcon(512)});
 /* Cadastro, login e nome */
-function showAuth(mode){var ov=$('authOverlay');if(!ov)return;var acc=loadAccounts();var hasAny=Object.keys(acc).length>0;var useLogin=(mode==='login')||(mode!=='register'&&hasAny);$('registerForm').style.display=useLogin?'none':'';$('loginForm').style.display=useLogin?'':'none';$('authTitle').textContent=useLogin?'Que bom te ver de novo!':'Bem-vindo ao O plano perfeito';$('authIntro').textContent=useLogin?'Entre com o login e a senha que você cadastrou neste aparelho para abrir o seu plano.':'É a sua primeira vez aqui? Crie sua conta com seu nome, um login e uma senha. É com esse nome que o app vai falar com você — e ele vai aprendendo o seu estilo, começando pelos livros que você lê, avalia e favorita.';$('authMsg').textContent='';ov.classList.add('open')}
+function showAuth(mode,opts){var ov=$('authOverlay');if(!ov)return;opts=opts||{};var acc=loadAccounts();var hasAny=Object.keys(acc).length>0;var useLogin=(mode==='login')||(mode!=='register'&&hasAny);$('registerForm').style.display=useLogin?'none':'';$('loginForm').style.display=useLogin?'':'none';var fb=$('forgotBox');if(fb)fb.style.display='none';
+if(useLogin&&opts.expired){$('authTitle').textContent='Que bom te ver de novo!';$('authIntro').textContent='Faz um tempo que você não abre o app, então, por segurança, confirme seu login e sua senha para continuar. Seus dados estão guardados aqui, do jeitinho que você deixou.'}
+else{$('authTitle').textContent=useLogin?'Que bom te ver de novo!':'Bem-vindo ao O plano perfeito';$('authIntro').textContent=useLogin?'Entre com o login e a senha que você cadastrou neste aparelho para abrir o seu plano.':'É a sua primeira vez aqui? Crie sua conta com seu nome, um login e uma senha. É com esse nome que o app vai falar com você — e ele vai aprendendo o seu estilo, começando pelos livros que você lê, avalia e favorita.'}
+$('authMsg').textContent=opts.msg||'';
+if(useLogin){if(opts.login)$('logLogin').value=opts.login;$('logPass').value='';if(opts.login)setTimeout(function(){try{$('logPass').focus()}catch(e){}},80)}
+ov.classList.add('open')}
 function hideAuth(){$('authOverlay').classList.remove('open')}
-function enterApp(acc){var gt='system';try{gt=localStorage.getItem('opp_theme_pref')||'system'}catch(e){}state.profile={name:acc.name,login:acc.login,photo:'',notifications:false,theme:gt};try{localStorage.setItem(SES_KEY,acc.login)}catch(e){}loadDataFor(acc.login);recomputePrefs();applyName();renderAll();renderTaste();renderPersonal();goTab('inicio');hideAuth()}
+function enterApp(acc){var gt='system';try{gt=localStorage.getItem('opp_theme_pref')||'system'}catch(e){}state.profile={name:acc.name,login:acc.login,photo:'',notifications:false,theme:gt};try{localStorage.setItem(SES_KEY,acc.login)}catch(e){}touchAccess(acc.login);if($('logPass'))$('logPass').value='';if($('regPass'))$('regPass').value='';if($('regPass2'))$('regPass2').value='';loadDataFor(acc.login);recomputePrefs();applyName();renderAll();renderTaste();renderPersonal();goTab('inicio');hideAuth()}
 $('goLogin').addEventListener('click',function(e){e.preventDefault();showAuth('login')});
 $('goRegister').addEventListener('click',function(e){e.preventDefault();showAuth('register')});
 $('registerForm').addEventListener('submit',function(e){e.preventDefault();var name=$('regName').value.trim(),login=$('regLogin').value.trim().toLowerCase(),pw=$('regPass').value,pw2=$('regPass2').value;var msg=$('authMsg');
@@ -3530,15 +3653,24 @@ if(login.length<3){msg.textContent='Crie um login com pelo menos 3 caracteres.';
 if(pw.length<4){msg.textContent='Sua senha precisa de pelo menos 4 caracteres.';return}
 if(pw!==pw2){msg.textContent='As senhas não conferem. Confira e tente de novo.';return}
 var acc=loadAccounts();if(acc[login]){msg.textContent='Esse login já existe neste aparelho. Tente entrar com ele ou escolha outro login.';return}
-var salt='s'+Math.random().toString(36).slice(2,8);acc[login]={name:name,login:login,salt:salt,hash:hashPw(salt+'::'+pw)};saveAccounts(acc);enterApp(acc[login]);saveLocal()});
+var salt='s'+Math.random().toString(36).slice(2,8);acc[login]={name:name,login:login,salt:salt,hash:hashPw(salt+'::'+pw),reloginDays:7,lastAccess:Date.now()};saveAccounts(acc);enterApp(acc[login]);saveLocal()});
 $('loginForm').addEventListener('submit',function(e){e.preventDefault();var login=$('logLogin').value.trim().toLowerCase(),pw=$('logPass').value;var acc=loadAccounts();var a=acc[login];var msg=$('authMsg');
 if(!a){msg.textContent='Não achei esse login neste aparelho. Confira a escrita ou crie uma conta.';return}
 if(a.hash!==hashPw(a.salt+'::'+pw)){msg.textContent='Senha incorreta. Tente de novo.';return}
 enterApp(a)});
-$('logoutBtn').addEventListener('click',function(){saveLocal();try{localStorage.removeItem(SES_KEY)}catch(e){}var keepTheme=state.profile.theme||'system';state.profile={name:'',login:'',photo:'',notifications:false,theme:keepTheme};applyName();showAuth('login')});
+function doLogout(){var login=state.profile.login;saveLocal();try{localStorage.removeItem(SES_KEY)}catch(e){}var keepTheme=state.profile.theme||'system';state.profile={name:'',login:'',photo:'',notifications:false,theme:keepTheme};if(typeof closeMenu==='function')closeMenu();applyName();showAuth('login',{login:login,msg:login?'Você saiu da conta @'+login+'. Seus dados continuam guardados neste aparelho — é só entrar de novo quando quiser.':''})}
+$('logoutBtn').addEventListener('click',doLogout);
+if($('drawerLogout'))$('drawerLogout').addEventListener('click',doLogout);
+if($('forgotLink'))$('forgotLink').addEventListener('click',function(e){e.preventDefault();var fb=$('forgotBox');if(fb)fb.style.display=fb.style.display==='none'?'':'none'});
+if($('reloginSelect'))$('reloginSelect').addEventListener('change',function(){var d=parseInt(this.value,10);if(!(d===0||d===1||d===7||d===30))d=7;var acc=loadAccounts();if(state.profile.login&&acc[state.profile.login]){acc[state.profile.login].reloginDays=d;acc[state.profile.login].lastAccess=Date.now();saveAccounts(acc)}var st=$('reloginStatus');if(st)st.textContent='Pronto: agora o app vai '+reloginLabel(d)+'. A escolha ficou salva na sua conta, neste aparelho.'});
 $('editNameBtn').addEventListener('click',function(){var b=$('editNameBox');b.style.display=b.style.display==='none'?'':'none';if(state.profile.name)$('editNameInput').value=state.profile.name});
 $('saveNameBtn').addEventListener('click',function(){var v=$('editNameInput').value.trim();if(v.length<2)return;state.profile.name=v;var acc=loadAccounts();if(state.profile.login&&acc[state.profile.login]){acc[state.profile.login].name=v;saveAccounts(acc)}saveLocal();applyName();renderTaste();renderPersonal();renderCatalog();$('editNameBox').style.display='none'});
-function initAuth(){var ses=null;try{ses=localStorage.getItem(SES_KEY)}catch(e){}var acc=loadAccounts();if(ses&&acc[ses]){enterApp(acc[ses])}else{applyName();showAuth(Object.keys(acc).length?'login':'register')}}
+function expireSession(login){saveLocal();try{localStorage.removeItem(SES_KEY)}catch(e){}var keepTheme=state.profile.theme||'system';state.profile={name:'',login:'',photo:'',notifications:false,theme:keepTheme};if(typeof closeMenu==='function')closeMenu();applyName();showAuth('login',{expired:true,login:login})}
+function initAuth(){var ses=null;try{ses=localStorage.getItem(SES_KEY)}catch(e){}var acc=loadAccounts();if(ses&&acc[ses]){if(sessionExpired(acc[ses])){applyName();try{localStorage.removeItem(SES_KEY)}catch(e){}showAuth('login',{expired:true,login:ses})}else{enterApp(acc[ses])}}else{applyName();showAuth(Object.keys(acc).length?'login':'register')}}
+/* App aberto = em uso: renova o ultimo acesso. Ao voltar de segundo plano
+   depois do periodo escolhido, pede login e senha de novo, sem apagar dados. */
+document.addEventListener('visibilitychange',function(){if(!state.profile.login)return;if(document.hidden){touchAccess(state.profile.login);return}var acc=loadAccounts();var a=acc[state.profile.login];if(a&&sessionExpired(a)){expireSession(state.profile.login)}else{touchAccess(state.profile.login)}});
+setInterval(function(){if(state.profile.login&&!document.hidden)touchAccess(state.profile.login)},5*60*1000);
 /* Desempenho — Estudo: planos de estudo personalizados, vários por usuário */
 var STUDY_DAYS=[{v:1,label:'Segunda-feira',short:'Seg'},{v:2,label:'Terça-feira',short:'Ter'},{v:3,label:'Quarta-feira',short:'Qua'},{v:4,label:'Quinta-feira',short:'Qui'},{v:5,label:'Sexta-feira',short:'Sex'},{v:6,label:'Sábado',short:'Sáb'},{v:0,label:'Domingo',short:'Dom'}];
 var STUDY_METHODS=['Curso online','Livro / apostila','Vídeos','Questões e exercícios','Aulas presenciais','Aplicativo','Podcasts / áudios','Grupo de estudo','Resumos e mapas mentais'];
@@ -3892,7 +4024,7 @@ function openStudyForm(plan){
 })();
 
 /* Subtópicos — Opção 1: sub-abas no topo de cada aba */
-var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Ikigai','MOAT pessoal'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Vida','Profissão','Saúde — o físico','Saúde por inteiro','Projetos — ideias','Meus projetos','Estudo'],'panel-jogos':['Benefícios','Biblioteca de Jogos','Mente em Forma'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência']};
+var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Ikigai','MOAT pessoal'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Vida','Profissão','Saúde — o físico','Saúde por inteiro','Projetos — ideias','Meus projetos','Estudo'],'panel-jogos':['Benefícios','Biblioteca de Jogos','Mente em Forma'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência','Segurança']};
 function splitLivrosCard(){var form=$('bookForm');if(!form)return;var card=form.parentElement;if(!card||!card.classList.contains('card'))return;var cardAdd=document.createElement('div');cardAdd.className='card';card.parentElement.insertBefore(cardAdd,card.nextSibling);cardAdd.appendChild(form);var cardList=document.createElement('div');cardList.className='card';card.parentElement.insertBefore(cardList,cardAdd.nextSibling);var title=$('myBooksTitle');if(title)cardList.appendChild(title);var mb=$('myBooks');if(mb){var prev=mb.previousElementSibling;if(prev&&prev.tagName==='P')cardList.appendChild(prev);cardList.appendChild(mb)}}
 function subtabLabel(card,i,panelId){var map=SUBTAB_LABELS[panelId];if(map&&map[i])return map[i];var h=card.querySelector('h2,h3');if(!h)return 'Tópico '+(i+1);var t=h.textContent.trim();if(t.length>30)t=t.split('—')[0].trim();return t}
 function initSubtabs(){splitLivrosCard();document.querySelectorAll('section.panel').forEach(function(panel){var cards=Array.prototype.filter.call(panel.children,function(el){return el.classList&&el.classList.contains('card')});if(cards.length<2)return;var nav=document.createElement('div');nav.className='subtabs';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','Subtópicos desta aba');cards.forEach(function(card,i){var btn=document.createElement('button');btn.type='button';btn.className='subtab'+(i===0?' on':'');btn.textContent=subtabLabel(card,i,panel.id);btn.setAttribute('role','tab');btn.setAttribute('aria-selected',i===0?'true':'false');btn.addEventListener('click',function(){cards.forEach(function(c,j){c.style.display=(j===i?'':'none');nav.children[j].classList.toggle('on',j===i);nav.children[j].setAttribute('aria-selected',j===i?'true':'false')});window.scrollTo({top:0,behavior:'smooth'})});nav.appendChild(btn);if(i>0)card.style.display='none'});panel.insertBefore(nav,panel.firstChild)})}
