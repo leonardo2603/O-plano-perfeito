@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-19T16:28:47.780658-03:00",
-  "updated_label": "19 de dezembro de 2026, 16:28 (Brasília)",
+  "updated_at": "2026-12-19T23:10:07.902914-03:00",
+  "updated_label": "19 de dezembro de 2026, 23:10 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Sudão: refém de interesses internacionais em meio à guerra",
+      "s": "A paz no país africano, que enfrenta a pior crise humanitária do mundo pelo quarto ano consecutivo, ainda parece distante. Envolvimento de países estrangeiros no conflito dificulta prestação de ajuda.",
+      "src": "https://www.dw.com/pt-br/sudão-refém-de-interesses-internacionais-em-meio-à-guerra/a-80267154?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "\"Superpoderes\" de novo modelo da OpenAI geram alvoroço na internet",
+      "s": "GPT-6.3 Astra seria capaz de adivinhar senha de celulares, fazer leitura labial e reconstruir documentos picotados, segundo vídeos que circulam nas redes. Mas testes mostram que não é bem assim.",
+      "src": "https://www.dw.com/pt-br/superpoderes-de-novo-modelo-da-openai-geram-alvoroço-na-internet/a-80267070?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "A incrível história do Chester, invenção natalina do Brasil",
       "s": "\"Superfrango\" concorrente do peru foi desenvolvido a partir de melhoramento genético em Santa Catarina, na virada dos anos 1970 para os 1980.",
       "src": "https://www.dw.com/pt-br/a-incrível-história-do-chester-invenção-natalina-do-brasil/a-80240981?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Trump ameaça Coreia do Sul com retirada de tropas americanas",
-      "s": "Presidente dos EUA quer que Seul pague mais pela presença militar americana e elimine superávit comercial. Ele anunciou encontro com líder norte-coreano Kim Jong-un para 2027.",
-      "src": "https://www.dw.com/pt-br/trump-ameaça-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "EUA encaminham venda de bilhões de dólares em armas para Israel",
-      "s": "Washington apressa processo de venda de quase US$ 7 bilhões em armas a Israel antes do fim da atual legislatura. Democratas consideram medida prematura e criticam falta de transparência.",
-      "src": "https://www.dw.com/pt-br/eua-encaminham-venda-de-bilhões-de-dólares-em-armas-para-israel/a-80266890?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
@@ -32,80 +32,80 @@
     },
     {
       "c": "Política BR",
-      "t": "Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento'",
-      "s": "Em entrevista à BBC News Brasil, o escritor fala sobre nostalgia, vício em celular, luto e o cuidado com os pais idosos",
-      "src": "https://www.bbc.com/portuguese/articles/ck9q8p49zlwxo?at_medium=RSS&at_campaign=rss",
+      "t": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
+      "s": "Preocupação com as ações da Rússia contra países que apoiam a Ucrânia tem aumentado em toda a Europa",
+      "src": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Como enfrentar o primeiro Natal sem alguém querido",
-      "s": "Três mulheres que perderam pais ou filhos contam como enfrentam o período de festas de fim de ano",
-      "src": "https://www.bbc.com/portuguese/articles/c8752vv3k12do?at_medium=RSS&at_campaign=rss",
+      "t": "'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
+      "s": "A família do CEO, que foi assassinado em Nova York em 2024, fez declarações emocionadas sobre o impacto do crime na audiência realizada na sexta-feira.",
+      "src": "https://www.bbc.com/portuguese/articles/c5y4j4p423r7o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
-      "s": "Nova data ainda depende de aval do STF; medida atende a pedido de confederações empresariais The post Governo propõe acordo para adiar novos impostos da reforma tributária para março appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "t": "CBF divulga tabela completa do Brasileirão 2027; veja os jogos da primeira rodada",
+      "s": "O primeiro clássico paulista vai acontecer na 5ª rodada, marcada para os dias 10 e 11 de março (quarta e quinta-feira). O São Paulo vai receber o Corinthians no MorumBis The post CBF divulga tabela completa do Brasileirã",
+      "src": "https://www.infomoney.com.br/esportes/cbf-divulga-tabela-completa-do-brasileirao-2027-veja-os-jogos-da-primeira-rodada/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater",
-      "s": "Brasileiro de 32 anos venceu o australiano Ethan Ewing em Pipeline, no Havaí, e garantiu a conquista antes do fim da etapa The post Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater appeared ",
-      "src": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/",
+      "t": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
+      "s": "\"Fomos pegos de surpresa\", disse o deputado Luiz Carlos Hauly, que é um dos idealizadores da Reforma The post Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
-      "s": "Autoridades correm para impedir que o vírus desça o rio até Kinshasa, mas os esforços têm falhado; epidemia já matou quase 7 mil pessoas The post Ebola se aproxima de megacidade no Congo, e especialistas temem crise glob",
-      "src": "https://www.infomoney.com.br/business/global/ebola-se-aproxima-de-megacidade-no-congo-e-especialistas-temem-crise-global/",
+      "t": "Torcedores italianos comemoram o título histórico de Antonelli na F1 em Imola",
+      "s": "Seu triunfo também pôs fim à espera de 73 anos da Itália ​por um campeão mundial de Fórmula 1 The post Torcedores italianos comemoram o título histórico de Antonelli na F1 em Imola appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/torcedores-italianos-comemoram-o-titulo-historico-de-antonelli-na-f1-em-imola/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
-      "s": "Economista-chefe do Citi vê que cenário para 2027 combina inflação persistentemente elevada e desaceleração da atividade econômica",
-      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/choques-pressionam-inflacao-e-tiram-espaco-para-corte-dos-juros-pelo-bc-diz-porto/",
+      "t": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
+      "s": "Campanha de Lula pede a inelegibilidade dos investigados; corregedor-geral da Justiça Eleitoral determinou a preservação de provas e deu cinco dias para apresentação das defesas",
+      "src": "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Com juros apertados, BC mostra confiança em levar inflação à meta em 2028, diz economista",
-      "s": "Relatório de Política Montária mostra que autoridade monetária vê em 67% a chance de a inflação ultrapassar o teto da meta em dezembro de 2027",
-      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-juros-apertados-bc-mostra-confianca-em-levar-inflacao-a-meta-em-2028-diz-economista/",
+      "t": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
+      "s": "Ministro do STF homologou aditivo que dispensa o cumprimento de requisitos legais e a verificação pelo Tesouro Nacional de eventual financiamento com a Caixa",
+      "src": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-      "s": "Projeto do data center em Campinas (SP) Terranova O Brasil perdeu cerca de US$ 5 bilhões (R$ 28,4 bilhões) em investimentos previstos para a construção de novos data centers nos últimos seis meses. Outros US$ 10 bilhões ",
-      "src": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
+      "t": "Falta sinalização mais contundente sobre como resolver o problema fiscal, avalia investidor",
+      "s": "Projeto de ajuste fiscal inclui mecanismos de contenção de despesas públicas e tributação sobre big techs e bancos",
+      "src": "https://www.cnnbrasil.com.br/economia/money/mercado/falta-sinalizacao-mais-contundente-sobre-como-resolver-o-problema-fiscal-avalia-investidor/",
+      "sl": "Fonte: CNN Brasil"
+    },
+    {
+      "c": "Empregos",
+      "t": "Raízen contrata Moelis e Citi para vender unidade de distribuição de combustíveis",
+      "s": "Os bancos e a Raízen já chegaram a um acordo sobre a contratação, que ainda precisa ser assinada, ‌disse uma das fontes The post Raízen contrata Moelis e Citi para vender unidade de distribuição de combustíveis appeared ",
+      "src": "https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar fecha em queda, de olho na agenda fiscal e na alta dos juros no Japão; Ibovespa fica estável",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Empregos",
-      "t": "Vídeo: motorista procura vaga, perde controle e entra com carro em escadaria em Santos",
-      "s": "Veículo desceu lentamente os degraus do Parque Valongo após o condutor perder o controle ao procurar uma vaga para estacionar; imagens foram encaminhadas às autoridades de trânsito e policiais",
-      "src": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-motorista-procura-vaga-perde-controle-e-entra-com-carro-em-escadaria-em-santos/",
-      "sl": "Fonte: CNN Brasil"
-    },
-    {
-      "c": "Empregos",
-      "t": "“Contrato da morte”: Os imigrantes do sul da Ásia enganados para lutar pela Rússia na guerra com a Ucrânia",
-      "s": "Homens do sul asiatico relatam terem sido convencidos a ir para o país com promessas de emprego na área de construção civil, porém, poucos dias após chegarem em território russo, foram levados para o campo de guerra com ",
-      "src": "https://www.cnnbrasil.com.br/internacional/contrato-da-morte-os-imigrantes-do-sul-da-asia-enganados-para-lutar-pela-russia-na-guerra-com-a-ucrania/",
-      "sl": "Fonte: CNN Brasil"
-    },
-    {
-      "c": "Empregos",
-      "t": "Escala 5×2 impacta agro com contratação difícil para frigoríficos, avalia entidade",
-      "s": "Implementação da nova jornada preocupa setor agropecuário com dificuldades de contratação e impacto nas cadeias de proteína animal",
-      "src": "https://www.cnnbrasil.com.br/agro/escala-5x2-impacta-agro-com-contratacao-dificil-para-frigorificos-avalia-entidade/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Receita Federal publica edital de concurso com 146 vagas e salários de até R$ 22,9 mil",
+      "s": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A Receita Federal publicou nesta sexta-feira (18) o edital de um novo concurso público com 146 vagas para cargos de nível superior e salári",
+      "src": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/18/receita-federal-publica-edital-de-concurso.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Eventos",
