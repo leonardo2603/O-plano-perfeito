@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-20T12:44:42.515720-03:00",
-  "updated_label": "20 de dezembro de 2026, 12:44 (Brasília)",
+  "updated_at": "2026-12-20T16:44:36.128708-03:00",
+  "updated_label": "20 de dezembro de 2026, 16:44 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "EUA suspeitam de sabotagem russa em explosões na Sérvia, diz NYT",
-      "s": "Segundo jornal, inteligência americana vê indícios de ação do serviço secreto militar russo contra fábrica de explosivos que deixou 16 mortos e 1,8 mil feridos. Belgrado pede ajuda internacional nas investigações.",
-      "src": "https://www.dw.com/pt-br/eua-suspeitam-de-sabotagem-russa-em-explosões-na-sérvia-diz-nyt/a-80268053?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
+      "s": "Grupo islamista libanês reúne multidões em protesto contra iniciativas do governo para desarmá-lo. Tiroteio após a manifestação deixa dois mortos.",
+      "src": "https://www.dw.com/pt-br/hezbollah-reúne-200-mil-em-desafio-ao-governo-do-líbano/a-80268323?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "O que a solidão faz com as pessoas – não só no Natal",
-      "s": "Sentir-se sozinho pode causar depressão, transtornos de ansiedade e até mesmo dor física, além de aumentar a desconfiança e afetar a coesão social. Mas há opções para combater a solidão.",
-      "src": "https://www.dw.com/pt-br/o-que-a-solidão-faz-com-as-pessoas-não-só-no-natal/a-80232071?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Governo da Austrália vira alvo de hackers durante onda de ciberataques",
+      "s": "Departamento responsável por segurança cibernética teve que retirar parte dos serviços do ar. Autoridades atribuem à IA o desafio de conter ameaça, que afeta também supermercados e bancos.",
+      "src": "https://www.dw.com/pt-br/governo-da-austrália-vira-alvo-de-hackers-durante-onda-de-ciberataques/a-80268247?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Premiê de Israel diz que não vai ceder após protestos violentos",
-      "s": "Governo de Gadi Eisenkot responsabiliza oposição por violência em manifestações convocadas por Netanyahu, que contesta participação de partidos árabes-israelenses na coalizão governista.",
-      "src": "https://www.dw.com/pt-br/premiê-de-israel-diz-que-não-vai-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Polícia prende suspeito de planejar ataque a feira de Natal em Berlim",
+      "s": "Homem de origem síria teria violado proibição de visitar mercados, enquanto estava sob observação desde atentado a celebrações do Orgulho LGBT.",
+      "src": "https://www.dw.com/pt-br/polícia-prende-suspeito-de-planejar-ataque-a-feira-de-natal-em-berlim/a-80268180?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
+      "s": "Jogadores do game Delta Force na China pagam a gamers africanos para jogar as partes maçantes do jogo.",
+      "src": "https://www.bbc.com/portuguese/articles/cme8772re8jdo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -32,58 +39,51 @@
     },
     {
       "c": "Política BR",
-      "t": "As decisões que salvaram os sobreviventes do acidente aéreo nos Andes em 1972: 'Precisávamos sobreviver como grupo, não como indivíduos'",
-      "s": "A história do acidente aéreo que deixou uma equipe de rúgbi uruguaia presa nas remotas montanhas dos Andes, em outubro de 1972, já foi contada em livros e no cinema. Seus sobreviventes relataram à BBC como conseguiram su",
-      "src": "https://www.bbc.com/portuguese/articles/c6q8ll3l52qlo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-      "s": "A inteligência artificial (IA), combinada com um humilde roteador de wi-fi, vem ajudando os cientistas a rastrear os movimentos das pessoas através de paredes.",
-      "src": "https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&at_campaign=rss",
+      "t": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "s": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+      "src": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "“Não vamos nos render à violência”, diz Eisenkot após protesto pró-Netanyahu",
-      "s": "Ato de apoiadores do ex-premiê bloqueou rodovia e terminou em confronto com a polícia; Netanyahu pediu que protestos continuem até a queda do governo The post “Não vamos nos render à violência”, diz Eisenkot após protest",
-      "src": "https://www.infomoney.com.br/mundo/nao-vamos-nos-render-a-violencia-diz-eisenkot-apos-protesto-pro-netanyahu/",
+      "t": "Polícia francesa detém adolescentes por plano contra partido de extrema-esquerda",
+      "s": "Promotores antiterrorismo confirmaram o caso, mas não especificaram os alvos pretendidos The post Polícia francesa detém adolescentes por plano contra partido de extrema-esquerda appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mundo/policia-francesa-detem-adolescentes-por-plano-contra-partido-de-extrema-esquerda/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Mãe segue conselho de influenciadora e quase perde recém-nascido nos EUA; entenda",
-      "s": "Família recusou aplicação de vitamina vital para saúde dos bebês e lutou contra quadro hemorrágico The post Mãe segue conselho de influenciadora e quase perde recém-nascido nos EUA; entenda appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/saude/mae-segue-conselho-de-influenciadora-e-quase-perde-recem-nascido-nos-eua-entenda/",
+      "t": "Senado dos EUA proíbe relações sexuais entre senadores e funcionários",
+      "s": "Deputados democratas republicanos renunciaram em abril em meio a acusações de ⁠má ​conduta The post Senado dos EUA proíbe relações sexuais entre senadores e funcionários appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mundo/senado-dos-eua-proibe-relacoes-sexuais-entre-senadores-e-funcionarios/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Substância alimentar pode inibir crescimento do câncer relacionado ao estresse",
-      "s": "Pesquisa identificou como a quercetina é capaz de combater os efeitos cancerígeno da depressão The post Substância alimentar pode inibir crescimento do câncer relacionado ao estresse appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/saude/substancia-alimentares-pode-inibir-crescimento-do-cancer-relacionado-ao-estresse/",
+      "t": "Adiamento da reforma tributária: veja o que muda para as empresas",
+      "s": "Governo aceitou levar ao Supremo proposta que estende os testes até 1º de março e mantém PIS, Cofins e IPI em janeiro e fevereiro. Até a decisão da Corte, vale o calendário original The post Adiamento da reforma tributár",
+      "src": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Congresso dos EUA não aprova lei anual de Defesa pela primeira vez em 65 anos",
-      "s": "Os democratas lideraram a oposição como parte dos esforços para impedir que o presidente Donald Trump realize novas ações militares ofensivas contra o Irã The post Congresso dos EUA não aprova lei anual de Defesa pela pr",
-      "src": "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos/",
+      "t": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
+      "s": "Juros locais do Brasil e da Colômbia aparecem entre as apostas de maior convicção, enquanto a alta de juros nos EUA e o dólar forte pesam sobre a classe de ativos The post Da Pimco à BlackRock, as principais apostas em e",
+      "src": "https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Panamá, Granada e Venezuela: como foram as últimas intervenções militares dos EUA na América Latina",
-      "s": "Ação militar de 1989 mobilizou mais de 20 mil soldados e foi criticada pela ONU por violação do direito internacional; saída de Maduro fortaleceu histórico",
-      "src": "https://www.cnnbrasil.com.br/internacional/panama-granada-e-venezuela-como-foram-as-ultimas-intervencoes-militares-dos-eua-na-america-latina/",
+      "t": "Juros alto nos EUA ameaça empresas de inteligência artificial",
+      "s": "Alta de 0,25 ponto percentual no taxa dos Estados Unidos encarece o crédito e afeta o financiamento de empresas de inteligência artificial",
+      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-alto-nos-eua-ameaca-empresas-de-inteligencia-artificial/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Captação de clientes para imóveis: canais e estratégias para o corretor",
-      "s": "Redes sociais, portais imobiliários, indicações e atendimento presencial ajudam a aproximar corretores de potenciais compradores. Na MRV, ações comerciais, materiais de divulgação e ferramentas digitais complementam o tr",
-      "src": "https://www.cnnbrasil.com.br/economia/money/negocios/captacao-de-clientes-para-imoveis-canais-e-estrategias-para-o-corretor/",
+      "t": "Trump quer oferecer vitória ao seu eleitorado com invasão em Cuba, diz especialista",
+      "s": "Especialista avalia que Marco Rubio também tem forte interesse em ação militar dos EUA em território cubano",
+      "src": "https://www.cnnbrasil.com.br/internacional/trump-quer-oferecer-vitoria-ao-seu-eleitorado-com-invasao-em-cuba-diz-especialista/",
       "sl": "Fonte: CNN Brasil"
     },
     {
