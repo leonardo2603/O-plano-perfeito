@@ -44,7 +44,7 @@ button,input,select,textarea{font:inherit;min-height:44px}button{cursor:pointer}
 .hamburger span{display:block;width:22px;height:2.5px;background:var(--ink);border-radius:99px}
 .topbar-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
 .topbar-label{font-size:.75rem;color:var(--muted);font-weight:800;letter-spacing:.07em;text-transform:uppercase}
-.topbar-text strong{font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar-text strong{font-size:1.05rem;line-height:1.2;overflow-wrap:break-word}/* caminho completo no topo (ex.: Desempenho · Saúde · Físico), sem cortar */
 .drawer-overlay{position:fixed;inset:0;background:rgba(10,20,14,.52);z-index:52;opacity:0;pointer-events:none;transition:opacity .22s ease}
 .drawer-overlay.open{opacity:1;pointer-events:auto}
 /* Menu lateral de abas e sub-abas: expandido (ícone + nome, sub-abas em árvore)
@@ -137,7 +137,6 @@ label{display:block;font-weight:700;font-size:.9rem;margin:10px 0 4px}input,sele
 .subtabs{display:none!important}/* sub-abas vivem no menu lateral; este elemento guarda só o estado */
 .subtab{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800;min-height:44px;font-size:.92rem;cursor:pointer}
 .subtab.on{background:var(--green);border-color:var(--green);color:#fff}
-.saude-subtabs,.inner-subtabs{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 16px}
 .dl-group{margin:18px 0 4px;font-size:1.05rem}
 .wk-summary{font-weight:800;background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:0 0 12px}
 .wk-day{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:12px 0;background:var(--card)}
@@ -2310,7 +2309,6 @@ body.mf-bar-on{padding-bottom:170px}
 </div>
 
 <div class="card" id="saudeCard">
-<div class="saude-subtabs" role="tablist" aria-label="Saúde e Físico"><button type="button" class="subtab saude-subtab on" role="tab" aria-selected="true" data-saude-view="inteiro">Saúde</button><button type="button" class="subtab saude-subtab" role="tab" aria-selected="false" data-saude-view="fisico">Físico</button></div>
 <div id="saudeInteiroView">
 <h2>Saúde — cuidado de todo dia</h2><p class="muted">Saúde não é só treino: é sono na hora certa, água na medida, cabeça bem cuidada e tempo de tela sob controle. Marque os hábitos de hoje e preencha o cuidado do dia — o app devolve a leitura na hora.</p>
 <h3>Hábitos de hoje</h3><div id="habitList"></div><p class="muted small">Toque para marcar o hábito de hoje. Constância pequena vence intensidade rara.</p>
@@ -2367,7 +2365,6 @@ body.mf-bar-on{padding-bottom:170px}
 </div>
 
 <div class="card" id="projetosCard">
-<div class="inner-subtabs" role="tablist" aria-label="Meus projetos e Ideias"><button type="button" class="subtab projetos-subtab on" role="tab" aria-selected="true" data-projetos-view="meus">Meus projetos</button><button type="button" class="subtab projetos-subtab" role="tab" aria-selected="false" data-projetos-view="ideias">Ideias</button></div>
 <div id="projetosMeusView">
 <h2>Meus projetos para ganhar dinheiro</h2><p class="muted">Cada projeto seu fica salvo aqui: como ele ganha dinheiro, a próxima etapa, a meta mensal e quanto já entrou. Atualize a etapa e os ganhos conforme anda — e mande a próxima etapa direto para a Agenda.</p>
 <div class="kpi"><div><span class="muted small">Projetos ativos</span><b id="mpTotalProjects">0</b></div><div><span class="muted small">Meta somada / mês</span><b id="mpTotalTarget">R$ 0,00</b></div><div><span class="muted small">Já entrou com projetos</span><b id="mpTotalEarned">R$ 0,00</b></div></div>
@@ -3259,7 +3256,7 @@ Obrigado!</textarea>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.25.1</b></div>
+<div><span class="muted small">Versão do app</span><b>1.25.2</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -5557,42 +5554,30 @@ if($('dlPrimiciaCard'))$('dlPrimiciaCard').addEventListener('click',function(){
 var SUBTAB_LABELS={'panel-sonhos':['Meus sonhos','Metas anuais','Ikigai','MOAT pessoal','Planilha'],'panel-inicio':['Resumo de hoje','Por onde começar'],'panel-financas':['Visão geral','Entradas e Saídas','Gastos do mês','Devedores','Minhas aplicações','Objetivo','Seu progresso'],'panel-livros':['Seu estilo','Indicações de hoje','Adicionar um livro','Minha lista'],'panel-desempenho':['Visão geral','Profissão','Saúde','Meus projetos','Estudo','Escala de trabalho'],'panel-jogos':['Benefícios','Biblioteca de Jogos','Mente em Forma'],'panel-sobre':['Sobre o app','Informações do app'],'panel-perfil':['Meu perfil','Notificações','Aparência','Segurança']};
 function splitLivrosCard(){var form=$('bookForm');if(!form)return;var card=form.parentElement;if(!card||!card.classList.contains('card'))return;var cardAdd=document.createElement('div');cardAdd.className='card';card.parentElement.insertBefore(cardAdd,card.nextSibling);cardAdd.appendChild(form);var cardList=document.createElement('div');cardList.className='card';card.parentElement.insertBefore(cardList,cardAdd.nextSibling);var title=$('myBooksTitle');if(title)cardList.appendChild(title);var mb=$('myBooks');if(mb){var prev=mb.previousElementSibling;if(prev&&prev.tagName==='P')cardList.appendChild(prev);cardList.appendChild(mb)}}
 function subtabLabel(card,i,panelId){var map=SUBTAB_LABELS[panelId];if(map&&map[i])return map[i];var h=card.querySelector('h2,h3');if(!h)return 'Tópico '+(i+1);var t=h.textContent.trim();if(t.length>30)t=t.split('—')[0].trim();return t}
-/* Saúde (Desempenho): abre no cuidado de todo dia (antiga "Saúde por inteiro");
-   dentro dela, a sub-sub-aba Físico guarda a antiga "Saúde — o físico".
-   Só muda a exibição — os dados salvos (state.health e state.well) não mudam. */
+/* Saúde (Desempenho): abre só no cuidado de todo dia (antiga "Saúde por
+   inteiro"). Físico é sub-aba dentro de Saúde e só se entra nela pelo menu
+   lateral em árvore — sem botão/pílula dentro da tela. Vale para toda
+   sub-aba de sub-aba. Só muda a exibição — state.health/state.well ficam. */
 var saudeView='inteiro';
 function setSaudeView(view){
   saudeView=(view==='fisico')?'fisico':'inteiro';
   var a=$('saudeInteiroView'),b=$('saudeFisicoView');
   if(a)a.style.display=saudeView==='inteiro'?'':'none';
   if(b)b.style.display=saudeView==='fisico'?'':'none';
-  document.querySelectorAll('.saude-subtab').forEach(function(btn){
-    var on=btn.dataset.saudeView===saudeView;
-    btn.classList.toggle('on',on);btn.setAttribute('aria-selected',on?'true':'false');
-  });
   if(window.__syncSideNav)window.__syncSideNav();
 }
-document.querySelectorAll('.saude-subtab').forEach(function(btn){
-  btn.addEventListener('click',function(){setSaudeView(btn.dataset.saudeView);window.scrollTo({top:0,behavior:'smooth'})});
-});
-/* Meus projetos (Desempenho): abre nos projetos salvos; dentro dela, a
-   sub-sub-aba Ideias guarda a antiga "Projetos — ideias".
-   Só muda a exibição — state.moneyProjects e state.moneyProfile não mudam. */
+/* Meus projetos (Desempenho): abre só nos projetos salvos. Ideias é sub-aba
+   dentro de Meus projetos e só se entra nela pelo menu lateral em árvore —
+   sem botão/pílula dentro da tela, como em Saúde > Físico.
+   Só muda a exibição — state.moneyProjects/state.moneyProfile ficam. */
 var projetosView='meus';
 function setProjetosView(view){
   projetosView=(view==='ideias')?'ideias':'meus';
   var a=$('projetosMeusView'),b=$('projetosIdeiasView');
   if(a)a.style.display=projetosView==='meus'?'':'none';
   if(b)b.style.display=projetosView==='ideias'?'':'none';
-  document.querySelectorAll('.projetos-subtab').forEach(function(btn){
-    var on=btn.dataset.projetosView===projetosView;
-    btn.classList.toggle('on',on);btn.setAttribute('aria-selected',on?'true':'false');
-  });
   if(window.__syncSideNav)window.__syncSideNav();
 }
-document.querySelectorAll('.projetos-subtab').forEach(function(btn){
-  btn.addEventListener('click',function(){setProjetosView(btn.dataset.projetosView);window.scrollTo({top:0,behavior:'smooth'})});
-});
 function initSubtabs(){
 splitLivrosCard();
 var nav=$('tabsNav');
