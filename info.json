@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T19:49:09.113452-03:00",
-  "updated_label": "21 de dezembro de 2026, 19:49 (Brasília)",
+  "updated_at": "2026-12-22T01:03:57.913598-03:00",
+  "updated_label": "22 de dezembro de 2026, 01:03 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
@@ -39,10 +39,17 @@
     },
     {
       "c": "Política BR",
-      "t": "O que aconteceu com meninas que defenderam igualdade de gênero em 1971: 'Todos os melhores trabalhos da BBC são feitos por homens'",
+      "t": "O que aconteceu com meninas que pediam igualdade em 1971: 'Melhores trabalhos da BBC são feitos por homens'",
       "s": "Em 1971, Polly Weitzman e Vivienne Cole questionavam por que as mulheres tinham tão poucas oportunidades profissionais, com comentários bem à frente de seu tempo.",
       "src": "https://www.bbc.com/portuguese/watch/c6kgg2rmyrzro?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
+    },
+    {
+      "c": "Finanças",
+      "t": "AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’",
+      "s": "Mandatário do Estado de São Paulo tem 53% de aprovação The post AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’ appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/atlasintel-tarcisio-cai-tres-posicoes-em-ranking-dos-governadores/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
@@ -56,13 +63,6 @@
       "t": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
       "s": "Segundo agência, empresa está em negociações com bancos para obter um adiantamento dos recursos provenientes da venda da cimenteira do grupo The post CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta",
       "src": "https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
-      "c": "Finanças",
-      "t": "Wall Street tem quarto dia seguido de ganhos com alta da Alphabet e da Meta",
-      "s": "Semana é encurtada por feriado The post Wall Street tem quarto dia seguido de ganhos com alta da Alphabet e da Meta appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-ganhos-em-acoes-de-megacaps/",
       "sl": "Fonte: InfoMoney"
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "c": "Investimentos",
-      "t": "Ibovespa engata 4ª alta seguida, em linha com exterior; dólar vira no final e recua",
-      "s": "Índices nos EUA fecham com ganhos na abertura de semana mais curta The post Ibovespa engata 4ª alta seguida, em linha com exterior; dólar vira no final e recua appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Mcdonalds inicia parcelamento de lanches em 3x em lojas selecionadas para “testes”",
+      "s": "Clientes das unidades selecionadas podem parcelar pedidos a partir de R$ 85 sem juros no cartão",
+      "src": "https://www.cnnbrasil.com.br/economia/mcdonalds-inicia-parcelamento-de-lanches-em-3x-em-lojas-selecionadas-para-testes/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
