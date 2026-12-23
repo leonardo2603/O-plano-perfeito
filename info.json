@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-23T14:28:59.678195-03:00",
-  "updated_label": "23 de dezembro de 2026, 14:28 (Brasília)",
+  "updated_at": "2026-12-23T18:00:08.343260-03:00",
+  "updated_label": "23 de dezembro de 2026, 18:00 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Alemanha pressiona TikTok a entregar controle na Europa",
+      "s": "Plataforma de empresa chinesa recusa joint venture para operar na UE e, segundo ministro, poderá sofrer consequências políticas e econômicas.",
+      "src": "https://www.dw.com/pt-br/alemanha-pressiona-tiktok-a-entregar-controle-na-europa/a-80289913?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "O que se sabe do grupo que planejou atacar Brasília na posse de Lula",
+      "s": "Operação da Polícia Civil mira 15 suspeitos ao redor do país, que haviam ameaçado Congresso, Planalto e aeroportos nas redes. Um deles foi preso em flagrante por posse de explosivos.",
+      "src": "https://www.dw.com/pt-br/o-que-se-sabe-do-grupo-que-planejou-atacar-brasília-na-posse-de-lula/a-80289323?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Trégua de Natal pode abrir caminho para o fim da guerra na Ucrânia?",
@@ -10,92 +24,71 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Sírias vivem há semanas em \"limbo\" no aeroporto de Munique",
-      "s": "Mulher síria e sua filha de 4 anos estão retidas desde 14 de novembro na área de trânsito do aeroporto alemão, em meio a uma disputa judicial e tentativa fracassada de deportação. Conselho de refugiados critica condições",
-      "src": "https://www.dw.com/pt-br/sírias-vivem-há-semanas-em-limbo-no-aeroporto-de-munique/a-80288044?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Como se preparar psicologicamente para o Natal em família",
-      "s": "Expectativas de harmonia, ressentimentos antigos e perguntas invasivas podem tornar as festas de fim de ano emocionalmente desgastantes. Psicólogas explicam como lidar com esses encontros.",
-      "src": "https://www.dw.com/pt-br/como-se-preparar-psicologicamente-para-o-natal-em-família/a-80284402?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
       "c": "Política BR",
-      "t": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres",
-      "s": "A partir 2027, licença para homens aumentará gradualmente até atingir 20 dias, enquanto outros países já adotam o modelo da licença parental, compartilhada entre o casal, com resultados muito positivos, segundo pesquisas",
-      "src": "https://www.bbc.com/portuguese/articles/cmrrg4gngql4o?at_medium=RSS&at_campaign=rss",
+      "t": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
+      "s": "Para investigadores, ex-ministro ajudou a dar credibilidade ao grupo Onil e a atrair investidores para esquema suspeito; defesa diz que indiciamento é \"vazio de provas\".",
+      "src": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "A trágica história por trás de uma das mais famosas canções de Natal",
-      "s": "Autor de um dos maiores clássicos natalinos do Brasil, Assis Valente transformou a própria solidão em música.",
-      "src": "https://www.bbc.com/portuguese/articles/c6vg2zzn5231o?at_medium=RSS&at_campaign=rss",
+      "t": "Lula anuncia leva de ministros petistas: quem são os nomes confirmados para novo mandato do presidente",
+      "s": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+      "src": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Como surgiu a crença na virgindade de Maria, mãe de Jesus?",
-      "s": "Tradução dos textos sagrados para o grego, que depois deu origem à versão em latim e à maioria dos idiomas contemporâneos, pode estar na raíz dessa crença.",
-      "src": "https://www.bbc.com/portuguese/articles/c94ggr2ep5l7o?at_medium=RSS&at_campaign=rss",
+      "t": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo",
+      "s": "Ex-ministro da Educação e ex-governador do Ceará foi confirmado como novo nome forte no próximo mandato petista.",
+      "src": "https://www.bbc.com/portuguese/articles/cr8680z96w7eo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeção de queda",
-      "s": "Já os estoques de gasolina subiram 900 mil de barris, a 227,2 milhões de barris, enquanto a projeção era de alta de 1,6 milhão de barris The post Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeçã",
-      "src": "https://www.infomoney.com.br/mercados/estoque-de-petroleo-dos-eua-sobe-828-mil-de-barris-na-semana-ante-projecao-de-queda/",
+      "t": "Família Arnault oferecerá 426 euros por ação para comprar fatia restante na Dior",
+      "s": "A família anunciou em setembro um plano de reestruturação para simplificar sua estrutura societária por meio da ⁠incorporação ‌de sua holding Agache pela Christian ⁠Dior The post Família Arnault oferecerá 426 euros por a",
+      "src": "https://www.infomoney.com.br/mercados/familia-arnault-oferecera-426-euros-por-acao-para-comprar-fatia-restante-na-dior/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica",
-      "s": "Bolsas dos EUA têm leve alta com investidores repercutindo PCE The post Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+      "t": "O que fará o Ministério dos Idosos, nova pasta de Lula comandada por Benedita",
+      "s": "Ex-governadora do Rio de Janeiro voltará ao Executivo federal após mais de duas décadas para chefiar uma das novas pastas do governo The post O que fará o Ministério dos Idosos, nova pasta de Lula comandada por Benedita ",
+      "src": "https://www.infomoney.com.br/politica/o-que-fara-o-ministerio-dos-idosos-nova-pasta-de-lula-comandada-por-benedita/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
-      "s": "Grande parte das notícias negativas já estão incorporadas nos preços, apontam analistas, o que pode trazer algum alívio The post Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa? appeared first on",
-      "src": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
+      "t": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
+      "s": "Os agentes avaliaram dados de inflação do Brasil e dos Estados Unidos, além da divulgação de novos nomes que irão compor a equipe econômica The post Dólar hoje fecha em leve queda após dados de inflação e anúncio de equi",
+      "src": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica",
-      "s": "Bolsas dos EUA têm leve alta com investidores repercutindo PCE The post Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+      "t": "Família Arnault oferecerá 426 euros por ação para comprar fatia restante na Dior",
+      "s": "A família anunciou em setembro um plano de reestruturação para simplificar sua estrutura societária por meio da ⁠incorporação ‌de sua holding Agache pela Christian ⁠Dior The post Família Arnault oferecerá 426 euros por a",
+      "src": "https://www.infomoney.com.br/mercados/familia-arnault-oferecera-426-euros-por-acao-para-comprar-fatia-restante-na-dior/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
-      "s": "Grande parte das notícias negativas já estão incorporadas nos preços, apontam analistas, o que pode trazer algum alívio The post Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa? appeared first on",
-      "src": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
+      "t": "AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma",
+      "s": "A assembleia contou com acionistas que representam cerca de 74,07% do capital com direito a voto, excluídas as ações em tesouraria The post AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma appeared first on InfoMone",
+      "src": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta",
-      "s": "Os preços do petróleo caíam depois que o presidente Donald Trump sinalizou não ter planos a curto prazo para ataques ao Irã The post Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta appeared fir",
-      "src": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
-      "sl": "Fonte: InfoMoney"
-    },
-    {
-      "c": "Empregos",
-      "t": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027; veja",
-      "s": "Partidas vão confirmar as últimas três vagas para o Mundial do ano que vem, que será disputado no Brasil",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-define-sede-da-repescagem-para-a-copa-do-mundo-feminina-de-2027-veja/",
+      "t": "Uma mala da bagagem de um passageiro escondia R$ 2 milhões em notas durante tentativa de embarque no Santos Dumont",
+      "s": "Apreensão ocorreu durante uma ação na tarde da última terça-feira (22); destino final do passageiro detido seria Manaus, no norte do país",
+      "src": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/uma-mala-da-bagagem-de-um-passageiro-escondia-r-2-milhoes-em-notas-durante-tentativa-de-embarque-no-santos-dumont/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Dólar opera em queda, após Trabuco anunciar nova equipe econômica; Ibovespa sobe",
+      "t": "Dólar cai e fecha a R$ 5,64, após Trabuco anunciar nova equipe econômica; Ibovespa sobe",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
@@ -105,6 +98,13 @@
       "t": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
       "s": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+      "sl": "Fonte: G1 Economia"
+    },
+    {
+      "c": "Empregos",
+      "t": "Mais da metade dos profissionais qualificados quer mudar de emprego em 2027, diz pesquisa",
+      "s": "Mais da metade dos profissionais quer mudar de emprego em 2027, diz pesquisa Reprodução/Freepik Mais da metade dos profissionais qualificados que trabalham no Brasil (57%) pretende buscar um novo emprego em 2027. É o que",
+      "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/mais-da-metade-dos-profissionais-qualificados-quer-mudar-de-emprego-em-2027-diz-pesquisa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
