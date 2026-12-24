@@ -1,39 +1,32 @@
 {
-  "updated_at": "2026-12-23T18:00:08.343260-03:00",
-  "updated_label": "23 de dezembro de 2026, 18:00 (Brasília)",
+  "updated_at": "2026-12-24T00:35:49.615725-03:00",
+  "updated_label": "24 de dezembro de 2026, 00:35 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Alemanha pressiona TikTok a entregar controle na Europa",
-      "s": "Plataforma de empresa chinesa recusa joint venture para operar na UE e, segundo ministro, poderá sofrer consequências políticas e econômicas.",
-      "src": "https://www.dw.com/pt-br/alemanha-pressiona-tiktok-a-entregar-controle-na-europa/a-80289913?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Como a inteligência artificial impulsionou as fake news em 2026",
+      "s": "De eleições a conflitos armados, conteúdos falsos se espalharam pelas redes. Neste ano, a IA facilitou e barateou a produção de notícias enganosas, enquanto a checagem se tornou mais difícil.",
+      "src": "https://www.dw.com/pt-br/como-a-inteligência-artificial-impulsionou-as-fake-news-em-2026/a-80284699?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "O que se sabe do grupo que planejou atacar Brasília na posse de Lula",
-      "s": "Operação da Polícia Civil mira 15 suspeitos ao redor do país, que haviam ameaçado Congresso, Planalto e aeroportos nas redes. Um deles foi preso em flagrante por posse de explosivos.",
-      "src": "https://www.dw.com/pt-br/o-que-se-sabe-do-grupo-que-planejou-atacar-brasília-na-posse-de-lula/a-80289323?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Finlândia abate objeto voador proveniente da Rússia",
+      "s": "Artefato foi neutralizado a mais de 200 quilômetros da fronteira. Autoridades não detalharam se era drone ou míssil, nem se carregava explosivos. Tensão no espaço aéreo tornou-se comum por causa da guerra na Ucrânia.",
+      "src": "https://www.dw.com/pt-br/finlândia-abate-objeto-voador-proveniente-da-rússia/a-80289957?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Trégua de Natal pode abrir caminho para o fim da guerra na Ucrânia?",
-      "s": "Rússia e Ucrânia se preparam para três breves pausas nos combates durante as festas de fim de ano. Especialistas apontam motivações políticas e veem poucas chances de paz duradoura.",
-      "src": "https://www.dw.com/pt-br/trégua-de-natal-pode-abrir-caminho-para-o-fim-da-guerra-na-ucrânia/a-80287652?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "AfD nomeia condenado por atropelar manifestante a chefia de gabinete",
+      "s": "Segundo a imprensa alemã, Felix Cassel, condenado por atropelar um manifestante anti-AfD em 2019, assumiu a chefia de gabinete da Secretaria de Justiça do governo da Saxônia-Anhalt.",
+      "src": "https://www.dw.com/pt-br/afd-nomeia-condenado-por-atropelar-manifestante-a-chefia-de-gabinete/a-80289930?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
-      "s": "Para investigadores, ex-ministro ajudou a dar credibilidade ao grupo Onil e a atrair investidores para esquema suspeito; defesa diz que indiciamento é \"vazio de provas\".",
-      "src": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
       "t": "Lula anuncia leva de ministros petistas: quem são os nomes confirmados para novo mandato do presidente",
-      "s": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+      "s": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; ",
       "src": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
@@ -45,50 +38,57 @@
       "sl": "Fonte: BBC Brasil"
     },
     {
+      "c": "Política BR",
+      "t": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
+      "s": "Para investigadores, ex-ministro ajudou a dar credibilidade ao grupo Onil e a atrair investidores para esquema suspeito; defesa diz que indiciamento é \"vazio de provas\".",
+      "src": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
+    },
+    {
       "c": "Finanças",
-      "t": "Família Arnault oferecerá 426 euros por ação para comprar fatia restante na Dior",
-      "s": "A família anunciou em setembro um plano de reestruturação para simplificar sua estrutura societária por meio da ⁠incorporação ‌de sua holding Agache pela Christian ⁠Dior The post Família Arnault oferecerá 426 euros por a",
-      "src": "https://www.infomoney.com.br/mercados/familia-arnault-oferecera-426-euros-por-acao-para-comprar-fatia-restante-na-dior/",
+      "t": "+Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23)",
+      "s": "O prêmio estimado para este concurso é de R$ 129 milhões The post +Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23) appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/consumo/milionaria-concurso-418/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "O que fará o Ministério dos Idosos, nova pasta de Lula comandada por Benedita",
-      "s": "Ex-governadora do Rio de Janeiro voltará ao Executivo federal após mais de duas décadas para chefiar uma das novas pastas do governo The post O que fará o Ministério dos Idosos, nova pasta de Lula comandada por Benedita ",
-      "src": "https://www.infomoney.com.br/politica/o-que-fara-o-ministerio-dos-idosos-nova-pasta-de-lula-comandada-por-benedita/",
+      "t": "Rio entra em nível 5 de calor pela primeira vez; entenda o que isso significa",
+      "s": "Protocolo da prefeitura prevê suspensão de atividades ao ar livre, restrições a eventos e recomendação de trabalho remoto The post Rio entra em nível 5 de calor pela primeira vez; entenda o que isso significa appeared fi",
+      "src": "https://www.infomoney.com.br/brasil/rio-entra-em-nivel-5-de-calor-pela-primeira-vez-entenda-o-que-isso-significa/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
-      "s": "Os agentes avaliaram dados de inflação do Brasil e dos Estados Unidos, além da divulgação de novos nomes que irão compor a equipe econômica The post Dólar hoje fecha em leve queda após dados de inflação e anúncio de equi",
-      "src": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
+      "t": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan",
+      "s": "Prorrogação de controle de disputa tarifária dura seis meses, até 10 de julho de 2027 The post Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/politica/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Família Arnault oferecerá 426 euros por ação para comprar fatia restante na Dior",
-      "s": "A família anunciou em setembro um plano de reestruturação para simplificar sua estrutura societária por meio da ⁠incorporação ‌de sua holding Agache pela Christian ⁠Dior The post Família Arnault oferecerá 426 euros por a",
-      "src": "https://www.infomoney.com.br/mercados/familia-arnault-oferecera-426-euros-por-acao-para-comprar-fatia-restante-na-dior/",
+      "t": "PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos de R$ 1,15 bi",
+      "s": "A companhia também aprovou o cancelamento de aproximadamente 82,5 milhões ‌de ações ​mantidas em tesouraria, sem redução do capital ⁠social The post PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos ",
+      "src": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma",
-      "s": "A assembleia contou com acionistas que representam cerca de 74,07% do capital com direito a voto, excluídas as ações em tesouraria The post AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma appeared first on InfoMone",
-      "src": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
+      "t": "Copasa: revisão divide avaliações, com riscos e surpresas positivas; ação cai 4,39%",
+      "s": "Bancos destacam receitas extraordinárias e incentivos acima do esperado, mas apontam incertezas sobre a base de ativos regulatórios The post Copasa: revisão divide avaliações, com riscos e surpresas positivas; ação cai 4",
+      "src": "https://www.infomoney.com.br/mercados/copasa-revisao-divide-avaliacoes-com-riscos-e-surpresas-positivas-acoes-caem/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Uma mala da bagagem de um passageiro escondia R$ 2 milhões em notas durante tentativa de embarque no Santos Dumont",
-      "s": "Apreensão ocorreu durante uma ação na tarde da última terça-feira (22); destino final do passageiro detido seria Manaus, no norte do país",
-      "src": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/uma-mala-da-bagagem-de-um-passageiro-escondia-r-2-milhoes-em-notas-durante-tentativa-de-embarque-no-santos-dumont/",
+      "t": "Ministério da Saúde envia alerta sobre queimadas pelo WhatsApp no PA",
+      "s": "Cerca de 500 mil pessoas na região Norte receberam orientações sobre os riscos da fumaça e medidas para evitar problemas de saúde. No Pará, a ação contempla municípios do Baixo Amazonas, Tapajós e Xingu",
+      "src": "https://www.cnnbrasil.com.br/nacional/norte/pa/ministerio-da-saude-envia-alerta-sobre-queimadas-pelo-whatsapp-no-pa/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Dólar cai e fecha a R$ 5,64, após Trabuco anunciar nova equipe econômica; Ibovespa sobe",
+      "t": "Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63%",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
