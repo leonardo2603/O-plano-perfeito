@@ -1,27 +1,41 @@
 {
-  "updated_at": "2026-12-26T13:32:50.586905-03:00",
-  "updated_label": "26 de dezembro de 2026, 13:32 (Brasília)",
+  "updated_at": "2026-12-26T16:52:54.718826-03:00",
+  "updated_label": "26 de dezembro de 2026, 16:52 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
-      "s": "Passageiros de cruzeiro avistam embarcação militar americana a pouca distância da costa do país, onde crescem os temores de uma intervenção dos EUA. Washington afirma realizar exercícios militares no Caribe.",
-      "src": "https://www.dw.com/pt-br/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tensões/a-80297925?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Criança é deportada com a mãe da Alemanha após drama em aeroporto",
+      "s": "Menina de quatro anos foi enviada com a mãe de volta para a Síria. Dupla ficou retida no aeroporto de Munique por semanas e teve pedido de reunião familiar com o pai, um refugiado sírio, negado.",
+      "src": "https://www.dw.com/pt-br/criança-é-deportada-com-a-mãe-da-alemanha-após-drama-em-aeroporto/a-80298904?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Como ondas de calor podem afetar o sono e a saúde",
-      "s": "Temperaturas cada vez mais intensas aumentam a privação de sono. Problema, que também é global, pode agravar doenças, reduzir a produtividade e ampliar desigualdades sociais.",
-      "src": "https://www.dw.com/pt-br/como-ondas-de-calor-podem-afetar-o-sono-e-a-saúde/a-78054353?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Japão vive momento decisivo na luta pelo casamento gay",
+      "s": "Com apoio de cerca de 70% da população, ativistas esperam que decisão da Suprema Corte em 2027 abra caminho para legalizar uniões entre pessoas do mesmo sexo.",
+      "src": "https://www.dw.com/pt-br/japão-vive-momento-decisivo-na-luta-pelo-casamento-gay/a-80298515?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Calor mata mais mulheres, e causa pode ser social",
-      "s": "Estudos mostram que elas morrem mais durante ondas de calor. Mas especialistas apontam que fatores sociais, demográficos e de trabalho pesam mais do que diferenças biológicas.",
-      "src": "https://www.dw.com/pt-br/calor-mata-mais-mulheres-e-causa-pode-ser-social/a-78214149?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Coreia do Norte quer atrair turistas com novo resort de esqui",
+      "s": "Público-alvo seriam chineses e russos. Regime de Kim Jong-un precisa de moeda estrangeira para compensar as sanções internacionais.",
+      "src": "https://www.dw.com/pt-br/coreia-do-norte-quer-atrair-turistas-com-novo-resort-de-esqui/a-80298513?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+      "s": "As notícias sobre uma possível operação militar dos Estados Unidos em Cuba se sucedem nas últimas semanas. É um cenário sempre presente na mente de gerações de cidadãos cubanos.",
+      "src": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "Taybeh, o último vilarejo totalmente cristão da Cisjordânia, que vive sob ataques de colonos judeus",
+      "s": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
+      "src": "https://www.bbc.com/portuguese/articles/c6744572vq7eo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -31,38 +45,24 @@
       "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Política BR",
-      "t": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
-      "s": "Vítimas eram pacientes de casa de repouso em Porto Belo, no litoral norte do Estado; sete pessoas foram resgatadas, e causa do fogo ainda não foi divulgada",
-      "src": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Lula anuncia Kassab no Ministério das Cidades: quem são os nomes que vão compor novo mandato do presidente",
-      "s": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; ",
-      "src": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
       "c": "Finanças",
-      "t": "Da guerra de preços à inovação: os bastidores da transformação da Seara",
-      "s": "Diretora de marketing revela como a companhia buscou reconquistar a confiança dos consumidores após a aquisição pela JBS, em 2013 The post Da guerra de preços à inovação: os bastidores da transformação da Seara appeared ",
-      "src": "https://www.infomoney.com.br/business/seara-jbs-transformacao-estrategia-inovacao/",
+      "t": "Cidade de São Paulo bate recorde de calor neste sábado com 37,2º",
+      "s": "Segundo o Climatempo, em Interlagos, na zona sul, termômetros marcaram 37,2º The post Cidade de São Paulo bate recorde de calor neste sábado com 37,2º appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias para o banho",
-      "s": "Segundo a Cetesb, 54 de 175 praias monitoras estão em condições impróprias para o banho; todos os locais na Praia Grande estão impróprios The post Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias p",
-      "src": "https://www.infomoney.com.br/brasil/cetesb-aponta-que-308-das-praias-do-litoral-paulista-estao-improprias-para-o-banho/",
+      "t": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
+      "s": "Nível do rio Paraguai atingiu a marca histórica de 9,09 metros (29,8 pés) neste sábado, em Assunção; país declarou estado de desastre climático em nível nacional The post Rio Paraguai bate recorde histórico, provoca ench",
+      "src": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "O mais novo luxo nas pistas: neve feita com água de esgoto tratada",
-      "s": "Escassez hídrica tem levado espaços de sky a reaproveitarem água de banho e descarga The post O mais novo luxo nas pistas: neve feita com água de esgoto tratada appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/business/o-mais-novo-luxo-nas-pistas-neve-feita-com-agua-de-esgoto-tratada/",
+      "t": "Vizinho que ajudou resgatar vítimas de incêndio em SC teve 26% do corpo queimado",
+      "s": "Homem teria sido responsável por ajudar a resgatar de três a cinco pessoas na casa de repouso, informou o Corpo de Bombeiros; estruturas de madeira e cilindros de oxigênio fizeram o fogo se alastrar rapidamente The post ",
+      "src": "https://www.infomoney.com.br/brasil/vizinho-que-ajudou-resgatar-vitimas-de-incendio-em-sc-teve-26-do-corpo-queimado/",
       "sl": "Fonte: InfoMoney"
     },
     {
@@ -88,6 +88,13 @@
     },
     {
       "c": "Empregos",
+      "t": "Lula confirma Kassab no comando das Cidades e diz que presidente do PSD tem direito de ser “ministro de qualquer coisa”",
+      "s": "Presidente afirma que dirigente do PSD \"sabe como funciona o ministério\"; partido terá duas vagas na equipe ministerial no próximo ano",
+      "src": "https://www.cnnbrasil.com.br/politica/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades/",
+      "sl": "Fonte: CNN Brasil"
+    },
+    {
+      "c": "Empregos",
       "t": "Dólar fecha em queda, a R$ 5,64, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
@@ -98,13 +105,6 @@
       "t": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
       "s": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Mais da metade dos profissionais qualificados quer mudar de emprego em 2027, diz pesquisa",
-      "s": "Mais da metade dos profissionais quer mudar de emprego em 2027, diz pesquisa Reprodução/Freepik Mais da metade dos profissionais qualificados que trabalham no Brasil (57%) pretende buscar um novo emprego em 2027. É o que",
-      "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/mais-da-metade-dos-profissionais-qualificados-quer-mudar-de-emprego-em-2027-diz-pesquisa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
