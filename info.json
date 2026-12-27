@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-27T14:02:09.253309-03:00",
-  "updated_label": "27 de dezembro de 2026, 14:02 (Brasília)",
+  "updated_at": "2026-12-27T17:18:34.466594-03:00",
+  "updated_label": "27 de dezembro de 2026, 17:18 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Antes de ser um país só, Alemanha já teve mais de 40 fronteiras",
+      "s": "A Alemanha como nação só passou a existir em 1871. Antes disso, reis e nobres brigavam entre si por cada pedacinho de terra. Fragmentação deixou marcas que persistem até hoje.",
+      "src": "https://www.dw.com/pt-br/antes-de-ser-um-país-só-alemanha-já-teve-mais-de-40-fronteiras/a-80301723?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Tumulto em show de rapper francês deixa dezenas de mortos em Camarões",
+      "s": "Multidão tentava entrar em estádio na capital do país para assistir a apresentação do rapper Tiakola. Incidente provocou mais de 20 mortes e deixou feridos. Espetáculo foi cancelado após a tragédia.",
+      "src": "https://www.dw.com/pt-br/tumulto-em-show-de-rapper-francês-deixa-dezenas-de-mortos-em-camarões/a-80301552?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
@@ -10,18 +24,18 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "O legado contemporâneo de Marlene Dietrich",
-      "s": "Dietrich completaria 125 anos neste 27 de dezembro. Ícone do estilo, atriz alemã que conquistou Hollywood também se destacou por sua oposição ao nazismo. Cosmopolita e independente, sua vida ainda serve de modelo.",
-      "src": "https://www.dw.com/pt-br/o-legado-contemporâneo-de-marlene-dietrich/a-60267649?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros",
+      "s": "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação dos brasileiros à entrega de Sergey Cherkasov há pelo menos cinco meses.",
+      "src": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Calor pode potencializar efeitos colaterais de remédios",
-      "s": "Diante de ondas de calor cada vez mais intensas, especialistas alertam para riscos associados ao uso de medicamentos e defendem maior atenção de médicos e pacientes para ajuste de doses e até mudanças regulatórias.",
-      "src": "https://www.dw.com/pt-br/calor-pode-potencializar-efeitos-colaterais-de-remédios/a-75305377?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
+      "c": "Política BR",
+      "t": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
+      "s": "Apesar dos alertas sobre os riscos de viajar para Burkina Faso, o país tem atraído criadores de conteúdo de várias partes do mundo",
+      "src": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -31,53 +45,39 @@
       "sl": "Fonte: BBC Brasil"
     },
     {
-      "c": "Política BR",
-      "t": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
-      "s": "Em 2027, será inaugurada a primeira fase de um ambicioso museu da civilização indiana. O arquiteto responsável pelo projeto revela como irá contar os 5 mil anos de história do país.",
-      "src": "https://www.bbc.com/portuguese/articles/cqvg2rgp8g04o?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Como nosso corpo sofre (e se adapta) em uma onda de calor",
-      "s": "Exposição ao calor causa sintomas graves, como exaustão pelo calor e insolação: saiba como se proteger.",
-      "src": "https://www.bbc.com/portuguese/articles/cwyvrmn343mo?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
       "c": "Finanças",
-      "t": "MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026?",
-      "s": "Após um ano de forte volatilidade, marcado por juros elevados, resultados pressionados e recuperação das vendas, ações do Magalu chegaram ao fim de dezembro próximas da estabilidade The post MGLU3: Quanto você teria hoje",
-      "src": "https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/",
+      "t": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+      "s": "Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA colo",
+      "src": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Por que as ondas de calor estão ficando mais frequentes no Brasil?",
-      "s": "Estudo científico aponta que número médio anual de episódios de calor extremo mais que dobrou e avançou sobre regiões onde o fenômeno era menos comum The post Por que as ondas de calor estão ficando mais frequentes no Br",
-      "src": "https://www.infomoney.com.br/brasil/por-que-as-ondas-de-calor-estao-ficando-mais-frequentes-no-brasil/",
+      "t": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "s": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Hackers usam IA para invadir mais de 50 instituições de pagamento na China",
-      "s": "Ataques levaram ao desvio de milhões de yuans e motivaram um alerta das autoridades financeiras chinesas; prejuízo total ainda é desconhecido The post Hackers usam IA para invadir mais de 50 instituições de pagamento na ",
-      "src": "https://www.infomoney.com.br/mundo/hackers-usam-ia-para-invadir-mais-de-50-instituicoes-de-pagamento-na-china/",
+      "t": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos",
+      "s": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos The post Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/esportes/tatyana-tarasova-treinadora-de-muitos-campeoes-olimpicos-morre-aos-79-anos/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026?",
-      "s": "Após um ano de forte volatilidade, marcado por juros elevados, resultados pressionados e recuperação das vendas, ações do Magalu chegaram ao fim de dezembro próximas da estabilidade The post MGLU3: Quanto você teria hoje",
-      "src": "https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/",
+      "t": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "s": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Após 90 anos, aeroporto de SP volta a receber voos comerciais; veja os destinos",
-      "s": "Campo de Marte passa a oferecer viagens para o litoral fluminense após investimentos de R$ 120 milhões em modernização The post Após 90 anos, aeroporto de SP volta a receber voos comerciais; veja os destinos appeared fir",
-      "src": "https://www.infomoney.com.br/brasil/apos-90-anos-aeroporto-de-sp-volta-a-receber-voos-comerciais-veja-os-destinos/",
-      "sl": "Fonte: InfoMoney"
+      "t": "Justiça nega pedido do Novo para barrar uso de dinheiro público em festival da posse de Lula",
+      "s": "Juiz vê cunho político-ideológico na ação e não identifica, em análise preliminar, irregularidades; evento terá mais de 70 artistas",
+      "src": "https://www.cnnbrasil.com.br/politica/justica-nega-pedido-do-novo-para-barrar-uso-de-dinheiro-publico-em-festival-da-posse-de-lula/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
@@ -85,6 +85,13 @@
       "s": "Presidente declarou que a Rússia utilizou mísseis balísticos de fabricação norte-coreana contra a infraestrutura energética da Ucrânia, como parte de uma ação militar que envolveu 11 mísseis balísticos e dezenas de drone",
       "src": "https://www.cnnbrasil.com.br/internacional/zelensky-alerta-para-mais-ataques-russos-apos-ofensiva-contra-kiev-deixar-areas-sem-agua-e-energia/",
       "sl": "Fonte: CNN Brasil"
+    },
+    {
+      "c": "Empregos",
+      "t": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "s": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
+      "src": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Empregos",
@@ -98,13 +105,6 @@
       "t": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
       "s": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Mais da metade dos profissionais qualificados quer mudar de emprego em 2027, diz pesquisa",
-      "s": "Mais da metade dos profissionais quer mudar de emprego em 2027, diz pesquisa Reprodução/Freepik Mais da metade dos profissionais qualificados que trabalham no Brasil (57%) pretende buscar um novo emprego em 2027. É o que",
-      "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/mais-da-metade-dos-profissionais-qualificados-quer-mudar-de-emprego-em-2027-diz-pesquisa.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
