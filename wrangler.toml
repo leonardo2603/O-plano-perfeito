@@ -1,0 +1,13 @@
+name = "o-plano-perfeito"
+# Raiz do repositório: é onde vivem index.html, sw.js, manifest, ícones e
+# info.json (Jornal) no deploy automático a partir do GitHub.
+pages_build_output_dir = "."
+compatibility_date = "2026-12-22"
+compatibility_flags = ["nodejs_compat"]
+
+# Banco SEPARADO do Casa Cheia (casa-cheia-db). Criado em 2026-12-28.
+[[d1_databases]]
+binding = "DB"
+database_name = "o-plano-perfeito-db"
+database_id = "212c9031-a66e-4194-b8a4-c011594b82f0"
+migrations_dir = "migrations"

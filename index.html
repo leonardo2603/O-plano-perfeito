@@ -1898,12 +1898,12 @@ body.mf-bar-on{padding-bottom:170px}
 <label>Crie um login</label><input required id="regLogin" autocomplete="username" placeholder="Ex.: leo2603">
 <label>Crie uma senha</label><input required type="password" id="regPass" autocomplete="new-password" placeholder="Mínimo de 4 caracteres">
 <label>Confirme a senha</label><input required type="password" id="regPass2" autocomplete="new-password" placeholder="Repita a senha">
-<p class="small muted" style="margin:10px 0 0">Guarde bem essa senha: como a sua conta fica só neste aparelho, sem servidor, não há recuperação por e-mail se você esquecer.</p>
+<p class="small muted" style="margin:10px 0 0">Sua conta fica na nuvem: com esse login e senha você entra em qualquer aparelho e os seus dados estão lá. Guarde bem a senha — se esquecer, peça um código de novo acesso ao suporte do app.</p>
 <div style="margin-top:14px"><button class="btn" type="submit" style="width:100%">Criar conta e entrar</button></div>
-<p class="small" style="text-align:center;margin:10px 0 0">Já tem conta neste aparelho? <a href="#" id="goLogin">Entrar com meu login</a></p>
+<p class="small" style="text-align:center;margin:10px 0 0">Já tem conta? <a href="#" id="goLogin">Entrar com meu login</a></p>
 </form>
 <form id="loginForm" style="display:none">
-<label>Seu login</label><input required id="logLogin" autocomplete="username" placeholder="O login que você cadastrou">
+<label>Seu login</label><input required id="logLogin" autocomplete="username" placeholder="Seu login da nuvem (ou o deste aparelho)">
 <label>Sua senha</label><input required type="password" id="logPass" autocomplete="current-password" placeholder="Sua senha">
 <div style="margin-top:14px"><button class="btn" type="submit" style="width:100%">Entrar</button></div>
 <p class="small" style="text-align:center;margin:10px 0 0"><a href="#" id="forgotLink">Esqueci minha senha</a></p>
@@ -1916,7 +1916,7 @@ body.mf-bar-on{padding-bottom:170px}
 <p class="small" style="text-align:center;margin:10px 0 0">Ainda não tem conta? <a href="#" id="goRegister">Criar conta</a></p>
 </form>
 <p class="small" id="authMsg" role="status" style="min-height:1.2em;font-weight:700"></p>
-<p class="small muted" style="margin-bottom:0">Sua conta, seu nome e suas preferências ficam guardados só neste aparelho. Quem usa todo dia entra direto; mas, por segurança, se você ficar um tempo sem abrir o app (7 dias, no padrão), ele pede login e senha de novo — dá para ajustar esse período em Meu perfil, na sub-aba Segurança. Cada pessoa que usar este aparelho pode ter a sua própria conta, com os seus próprios dados.</p>
+<p class="small muted" style="margin-bottom:0">Sua conta fica na nuvem: entre com o mesmo login e senha em qualquer aparelho — celular, iPhone ou computador — e os seus dados estão lá. Sem internet, o app continua com a cópia deste aparelho e sincroniza quando a conexão voltar. Quem usa todo dia entra direto; por segurança, se ficar um tempo sem abrir o app (7 dias, no padrão), ele pede login e senha de novo — dá para ajustar em Meu perfil, na sub-aba Segurança.</p>
 </div>
 </div>
 <div class="wrap">
@@ -2433,7 +2433,7 @@ body.mf-bar-on{padding-bottom:170px}
 <div id="studyDetail" style="display:none"></div>
 </div>
 
-<div class="card" id="shiftCard"><h2 id="shiftTitle">Escala de trabalho</h2><p class="muted">Registre cada dia de trabalho: data, cargo, valor que vai ganhar e se já recebeu. Ao salvar, o app marca o compromisso automaticamente na <strong>Agenda</strong> naquele dia — se você editar a data, o compromisso muda junto, sem duplicar; se excluir a escala, ele some da Agenda. Tudo fica salvo na sua conta, neste aparelho.</p>
+<div class="card" id="shiftCard"><h2 id="shiftTitle">Escala de trabalho</h2><p class="muted">Registre cada dia de trabalho: data, cargo, valor que vai ganhar e se já recebeu. Ao salvar, o app marca o compromisso automaticamente na <strong>Agenda</strong> naquele dia — se você editar a data, o compromisso muda junto, sem duplicar; se excluir a escala, ele some da Agenda. Tudo fica salvo na sua conta, sincronizado na nuvem.</p>
 
 <div class="kpi"><div><span class="muted small">A receber (pendentes)</span><b id="wsTotalPending">R$ 0,00</b></div><div><span class="muted small">Já recebido</span><b id="wsTotalReceived">R$ 0,00</b></div><div><span class="muted small" id="wsTotalMonthLabel">Total deste mês</span><b id="wsTotalMonth">R$ 0,00</b></div></div>
 <p class="small muted" id="wsTotalsNote" style="margin:8px 0 0"></p>
@@ -2487,7 +2487,7 @@ body.mf-bar-on{padding-bottom:170px}
 </section>
 
 <!-- FAVORITOS -->
-<section class="panel" id="panel-favoritos"><div class="card"><h2>Favoritos ★</h2><p class="muted">Tudo que você favoritou na aba Jornal fica guardado aqui, salvo na sua conta neste aparelho — sem prazo para sair. Um favorito só sai daqui se você tirar manualmente, no botão de cada item.</p><div id="favList"></div></div></section>
+<section class="panel" id="panel-favoritos"><div class="card"><h2>Favoritos ★</h2><p class="muted">Tudo que você favoritou na aba Jornal fica guardado na sua conta, sincronizado na nuvem — sem prazo para sair. Um favorito só sai daqui se você tirar manualmente, no botão de cada item.</p><div id="favList"></div></div></section>
 
 <!-- ARQUIVOS -->
 <section class="panel" id="panel-arquivos">
@@ -3252,11 +3252,11 @@ Obrigado!</textarea>
 <p>O <strong>O plano perfeito</strong> é o seu organizador pessoal completo, reunindo em um só lugar tudo o que você precisa para planejar a vida e acompanhar o seu progresso: sonhos, dinheiro, leitura, agenda, carreira, saúde e projetos.</p>
 <p>Na aba <strong>Início</strong>, você vê o resumo do dia: sonhos ativos, livros lidos, saldo do mês, favoritos e total investido. Em <strong>Sonhos</strong>, seus projetos são organizados por prazo — curto prazo (até 1 ano), médio prazo (de 1 a 5 anos), longo prazo (de 5 a 10 anos) e para vida (mais de 10 anos) — com custo estimado, próxima etapa e envio para a Agenda; na sub-aba <strong>Metas anuais</strong> você anota as metas de cada ano, com área da vida, mês limite e o porquê de cada uma, marcando como concluídas conforme avança; na sub-aba <strong>Planilha</strong>, todos os sonhos e metas anuais aparecem juntos numa tabela única, organizada por prazo e por ano, com filtro por tipo e download em CSV para abrir no Excel ou no Google Planilhas; e na sub-aba <strong>Ikigai</strong> você responde às perguntas das quatro áreas — o que ama fazer, o que faz bem, o que o mundo precisa e pelo que pode ser pago — e o app formula o seu Ikigai a partir das suas respostas, salvo na sua conta, com opções de editar e excluir quando quiser. Em <strong>Finanças</strong>, a visão geral mostra no topo os dados gerais do seu mês — total de entradas, total de saídas e saldo — vindos da sub-aba <strong>Entradas e Saídas</strong>, e logo abaixo a sua própria regra de divisão da renda (como 50/30/20 ou qualquer divisão que você criar), calculada sobre o total de entradas do mês, com metas e gráficos sincronizados; você acompanha os gastos do mês — inclusive os recorrentes —, lança na sub-aba <strong>Entradas e Saídas</strong> quanto entra e quanto sai, mês a mês — escolhendo adicionar os dados diariamente, semanalmente ou mensalmente, com cada lançamento visível na lista, com Editar e Excluir, e os totais de entradas, saídas e saldo aparecendo de forma geral no topo da visão geral —, anota em Devedores quem está te devendo, com categoria, dinheiro ou cartão, vencimento e recorrência — cada anotação fica salva com os botões Marcar como pago, Editar e Excluir, e cada parcela mostra o mês a que pertence, cadastra aplicações com projeção de juros compostos, define sua meta de liberdade financeira e baixa uma planilha (CSV) separada de cada sub-aba — Devedores, Minhas aplicações e Objetivo — além da planilha completa de Finanças e dos gráficos do seu progresso.</p>
 <p>Em <strong>Livros</strong>, você monta a sua lista e o app aprende o seu gosto a partir do que você lê, avalia e favorita, sugerindo novas leituras cada vez mais parecidas com você. A <strong>Agenda</strong> organiza o seu dia hora a hora. Em <strong>Desempenho</strong>, você recebe dicas para melhorar na sua profissão, um plano de saúde completo — com cálculo de calorias, proteína, carboidratos, água, sono e bem-estar — ideias de projetos para ganhar dinheiro e, na sub-aba <strong>Estudo</strong>, planos de estudo personalizados: você nomeia o que está estudando — Inglês, um concurso, Programação — monta a grade da semana, marca os tópicos vencidos e registra cada dia estudado, com quantos planos quiser. A <strong>Primícia</strong> traz uma passagem da Bíblia por dia, com tema e reflexão, e o <strong>Jornal</strong> reúne o panorama de notícias, vagas e oportunidades para você decidir melhor, com tudo o que importa salvo em <strong>Favoritos</strong>. E na aba <strong>Jogos</strong>, a sub-aba <strong>Benefícios</strong> explica o que os jogos de lógica fazem pela sua atenção, memória e humor — com o que a neurociência realmente diz sobre isso — e a <strong>Biblioteca de Jogos</strong> reúne os jogos do app, com o <strong>Cadê Minha Foto?</strong>, de 90 fases e uma foto da sua galeria como peça, o <strong>Repete Aí!</strong>, jogo de memória de cores e sons em que você repete a sequência que cresce a cada rodada, o <strong>Sai da Frente!</strong>, quebra-cabeça de setas com 90 fases em que cada seta só sai se o caminho até a borda estiver livre, o <strong>Ponto a Ponto!</strong>, de ligar os pares da mesma cor sem cruzar caminhos e preenchendo toda a grade, em 90 fases, o <strong>Reage Aí!</strong>, de velocidade de reação em 5 rodadas medidas em milissegundos, e o <strong>Conta Rápida!</strong>, de contas contra o tempo com 4 alternativas — todos com progresso, estrelas e recorde salvos na sua conta. E a sub-aba <strong>Mente em Forma</strong> monta um treino cerebral curto por dia com três desses jogos, mostra as áreas treinadas — memória, atenção, lógica, velocidade e cálculo — e guarda seu progresso, sua sequência de dias e seu gráfico da semana na sua conta.</p>
-<p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e todos os dados ficam salvos no aparelho, separados por conta — com backup completo em JSON na aba Arquivos, para levar suas informações de um aparelho para outro. Para sua segurança, após um período sem abrir o app (7 dias no padrão, ajustável em Meu perfil, na sub-aba Segurança), ele pede login e senha de novo, sem apagar nada; e o botão Sair da conta, no menu e em Meu perfil, fecha a conta neste aparelho quando você quiser. E na aba <strong>Planos</strong> você vê o que continua grátis para sempre e o que vem no plano Completo, ainda em preparação — com a lista de fundadores para quem quiser ser avisado do lançamento, sem custo e sem compromisso.</p>
+<p>O app fala com você pelo seu nome, pode ser instalado no celular como aplicativo e funciona mesmo sem internet depois da primeira abertura. Cada pessoa cria a sua própria conta com login e senha, e os dados ficam sincronizados na nuvem, separados por conta: entre com o mesmo login e senha em qualquer aparelho e está tudo lá — e o backup completo em JSON continua na aba Arquivos. Para sua segurança, após um período sem abrir o app (7 dias no padrão, ajustável em Meu perfil, na sub-aba Segurança), ele pede login e senha de novo, sem apagar nada; e o botão Sair da conta, no menu e em Meu perfil, fecha a conta neste aparelho quando você quiser. E na aba <strong>Planos</strong> você vê o que continua grátis para sempre e o que vem no plano Completo, ainda em preparação — com a lista de fundadores para quem quiser ser avisado do lançamento, sem custo e sem compromisso.</p>
 </div>
 <div class="card"><h2 style="font-size:1.35rem">Informações do app</h2>
 <div class="kpi">
-<div><span class="muted small">Versão do app</span><b>1.25.2</b></div>
+<div><span class="muted small">Versão do app</span><b>1.26.0</b></div>
 <div><span class="muted small">Desenvolvedor</span><b>Leonardo Assis</b></div>
 <div><span class="muted small">Plataforma</span><b>Web — instalável no celular</b></div>
 </div>
@@ -3268,7 +3268,7 @@ Obrigado!</textarea>
 
 <!-- MEU PERFIL -->
 <section class="panel" id="panel-perfil">
-<div class="card"><h2>Meu perfil</h2><p class="muted">Sua foto, seu nome e as preferências deste app. Tudo fica salvo na sua conta, neste aparelho.</p>
+<div class="card"><h2>Meu perfil</h2><p class="muted">Sua foto, seu nome e as preferências deste app. Tudo fica salvo na sua conta, sincronizado na nuvem.</p>
 <div class="profile-head" style="margin-top:16px">
 <div class="avatar-large" id="profileAvatarLarge"><span id="profileAvatarInitial">?</span><img id="profileAvatarImg" alt="Sua foto de perfil" style="display:none"></div>
 <div style="flex:1;min-width:220px">
@@ -3968,7 +3968,7 @@ document.querySelectorAll('.filter-flow').forEach(function(b){b.addEventListener
 if($('flowCancelEdit'))$('flowCancelEdit').addEventListener('click',cancelFlowEdit);
 if($('flowForm'))$('flowForm').addEventListener('submit',function(e){e.preventDefault();var type=$('flowType').value||'entrada';var desc=($('flowDesc').value||'').trim();var value=+$('flowValue').value||0;var date=$('flowDate').value||'';var category=$('flowCategory')?$('flowCategory').value:'';var payType=$('flowPayType')?$('flowPayType').value:'';var bank=($('flowBank')&&$('flowBank').value||'').trim();var msg=$('flowMsg');var btn=$('flowSubmitBtn');if(!(value>0)||!date||!desc||!category||!payType){if(msg)msg.textContent='Preencha o valor, '+(type==='saida'?'para o que está saindo':'de onde veio o dinheiro')+', a categoria, a data e a forma (dinheiro, Pix ou cartão) do lançamento.';return}if(payType==='cartao'&&!bank){if(msg)msg.textContent='Você marcou Cartão: informe o nome do banco do cartão.';return}var entry={type:type,desc:desc,value:value,freq:flowFreq(),date:date,category:category,payType:payType,bank:payType==='cartao'?bank:''};var wasEdit=editingFlow>=0&&!!(state.flow||[])[editingFlow];if(wasEdit){state.flow[editingFlow]=entry;editingFlow=-1;saveLocal();e.target.reset();resetFlowFormExtras();setFlowDateDefault();if(btn)btn.textContent='Adicionar lançamento';var cbE=$('flowCancelEdit');if(cbE)cbE.hidden=true;state.flowMonthOffset=flowMonthOffsetFor(date);state.flowFilter='all';renderFlow();if(msg)msg.textContent='Pronto: lançamento atualizado e salvo — mês de '+dueMonthLabel(date)+'. Os totais da visão geral já acompanham.';showAddToast('✓ Lançamento atualizado e salvo');return}state.flow=state.flow||[];state.flow.push(entry);saveLocal();e.target.reset();resetFlowFormExtras();setFlowDateDefault();state.flowMonthOffset=flowMonthOffsetFor(date);state.flowFilter='all';renderFlow();if(msg)msg.textContent='Pronto: '+(type==='saida'?'saída':'entrada')+' de '+BRL(flowMonthly(entry))+' registrada e salva em '+dueMonthLabel(date)+' — valor exato deste lançamento, já somado nos totais abaixo e na visão geral.';if(btn){btn.classList.add('added-confirm');btn.textContent='✓ Lançamento adicionado!';btn.disabled=true;showAddToast('✓ Lançamento adicionado');setTimeout(function(){btn.classList.remove('added-confirm');btn.textContent='Adicionar lançamento';btn.disabled=false},1900)}});
 setFlowDateDefault();
-function renderFinanceProgress(){var sb=$('progBalance');if(!sb)return;var mi=monthlyIncomeFromInputs();sb.textContent=BRL(mi.flowBal!=null?mi.flowBal:(mi.total-totalActuals()));var pi=$('progInvested');if(pi)pi.textContent=BRL(totalInvested());var g=state.goal||{};var target=g.type==='renda'?((+g.value||0)*12/0.04):(+g.value||0);var pct=target>0?Math.min(100,(+g.now||0)/target*100):0;var pg=$('progGoalPct');if(pg)pg.textContent=pct.toFixed(1).replace('.',',')+'%';var bar=$('progGoalBar');if(bar)bar.style.width=pct+'%';var gt=$('progGoalText');if(gt)gt.textContent=target>0?('Meta de liberdade financeira: '+BRL(+g.now||0)+' de '+BRL(target)+' — '+pct.toFixed(1).replace('.',',')+'% do caminho, com aporte de '+BRL(+g.monthly||0)+'/mês.'):'';var nowD=new Date();var tot=0,paid=0;state.expenses.forEach(function(x){if(isInCurrentMonth(x,nowD)){tot+=+x.value||0;if(x.paid)paid+=+x.value||0}});var pe=$('progExpText');if(pe)pe.textContent=tot>0?('Gastos deste mês: '+BRL(tot)+' no total · '+BRL(paid)+' pagos ('+Math.round(paid/tot*100)+'% pago) · '+BRL(tot-paid)+' pendentes.'):('Nenhum gasto lançado neste mês ainda — os gastos que você anotar aparecem aqui e ficam salvos.');var pd=$('progDebText');if(pd){var dTot=0,dRec=0;(state.debtors||[]).forEach(function(x){if(isInCurrentMonth(x,nowD)){dTot+=+x.value||0;if(x.received)dRec+=+x.value||0}});pd.textContent=dTot>0?('Devedores deste mês: '+BRL(dTot)+' a receber no total · '+BRL(dRec)+' já pagos ('+Math.round(dRec/dTot*100)+'% pago) · '+BRL(dTot-dRec)+' pendentes.'):('Nenhum devedor lançado neste mês ainda — as dívidas que anotarem para você aparecem aqui e ficam salvas.')}var ss=$('finSavedStatus');if(ss)ss.textContent='✓ Tudo de Finanças salvo neste aparelho, na sua conta · atualizado às '+nowD.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}
+function renderFinanceProgress(){var sb=$('progBalance');if(!sb)return;var mi=monthlyIncomeFromInputs();sb.textContent=BRL(mi.flowBal!=null?mi.flowBal:(mi.total-totalActuals()));var pi=$('progInvested');if(pi)pi.textContent=BRL(totalInvested());var g=state.goal||{};var target=g.type==='renda'?((+g.value||0)*12/0.04):(+g.value||0);var pct=target>0?Math.min(100,(+g.now||0)/target*100):0;var pg=$('progGoalPct');if(pg)pg.textContent=pct.toFixed(1).replace('.',',')+'%';var bar=$('progGoalBar');if(bar)bar.style.width=pct+'%';var gt=$('progGoalText');if(gt)gt.textContent=target>0?('Meta de liberdade financeira: '+BRL(+g.now||0)+' de '+BRL(target)+' — '+pct.toFixed(1).replace('.',',')+'% do caminho, com aporte de '+BRL(+g.monthly||0)+'/mês.'):'';var nowD=new Date();var tot=0,paid=0;state.expenses.forEach(function(x){if(isInCurrentMonth(x,nowD)){tot+=+x.value||0;if(x.paid)paid+=+x.value||0}});var pe=$('progExpText');if(pe)pe.textContent=tot>0?('Gastos deste mês: '+BRL(tot)+' no total · '+BRL(paid)+' pagos ('+Math.round(paid/tot*100)+'% pago) · '+BRL(tot-paid)+' pendentes.'):('Nenhum gasto lançado neste mês ainda — os gastos que você anotar aparecem aqui e ficam salvos.');var pd=$('progDebText');if(pd){var dTot=0,dRec=0;(state.debtors||[]).forEach(function(x){if(isInCurrentMonth(x,nowD)){dTot+=+x.value||0;if(x.received)dRec+=+x.value||0}});pd.textContent=dTot>0?('Devedores deste mês: '+BRL(dTot)+' a receber no total · '+BRL(dRec)+' já pagos ('+Math.round(dRec/dTot*100)+'% pago) · '+BRL(dTot-dRec)+' pendentes.'):('Nenhum devedor lançado neste mês ainda — as dívidas que anotarem para você aparecem aqui e ficam salvas.')}var ss=$('finSavedStatus');if(ss)ss.textContent='✓ Tudo de Finanças salvo na sua conta e sincronizado com a nuvem · atualizado às '+nowD.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}
 if($('csvAllFinance'))$('csvAllFinance').onclick=function(){var miAll=monthlyIncomeFromInputs();var inc=miAll.total;var out=(miAll.flowOut!=null?miAll.flowOut:0);var rule=ensureRule();var g=state.goal||{};var target=g.type==='renda'?((+g.value||0)*12/0.04):(+g.value||0);var pct=target>0?((+g.now||0)/target*100):0;var L=[];L.push('FINANÇAS — PLANILHA COMPLETA');L.push('Gerada em;'+new Date().toLocaleString('pt-BR'));L.push('');L.push('VISÃO GERAL — DADOS GERAIS DE ENTRADAS E SAÍDAS');L.push('Item;Valor mensal (R$)');L.push('Total de entradas do mês;'+inc.toFixed(2).replace('.',','));L.push('Total de saídas do mês;'+out.toFixed(2).replace('.',','));L.push('Saldo do mês;'+(miAll.flowBal!=null?miAll.flowBal:(inc-out)).toFixed(2).replace('.',','));L.push('');L.push('SUA REGRA DE DIVISÃO;'+csvEscape(rule.name||rulePattern()));L.push('Parte;Porcentagem;Meta (R$) — calculada sobre o total de entradas do mês');rule.buckets.forEach(function(b){L.push(csvEscape(b.label||'Parte sem nome')+';'+(+b.pct||0)+'%;'+(inc*(+b.pct||0)/100).toFixed(2).replace('.',','))});L.push('');L.push('GASTOS');L.push('Nome;Forma de pagamento;Categoria;Valor (R$);Vencimento;Status;Recorrente;Tipo de recorrência;Repetição');state.expenses.forEach(function(x){L.push([csvEscape(x.name),csvEscape(x.desc),csvEscape(x.category||'Outros'),(+x.value||0).toFixed(2).replace('.',','),x.due||'',x.paid?'Pago':'Pendente',x.recurring?'Sim':'Não',x.recurring?recTypeLabel(x.recType):'',x.recurring?((x.recIndex||1)+' de '+(x.recCount||'')):''].join(';'))});L.push('');L.push('DEVEDORES');L.push('Devedor;Forma (dinheiro ou cartão);Categoria da dívida;Valor (R$);Vencimento;Mês da parcela;Parcela;Status;Recorrente;Tipo de recorrência;Repetição');(state.debtors||[]).forEach(function(x){L.push([csvEscape(x.name),csvEscape(x.desc),csvEscape(debtorCategoryLabel(x)),(+x.value||0).toFixed(2).replace('.',','),x.due||'',csvEscape(dueMonthLabel(x.due)),csvEscape(x.recurring?debtorParcelaLabel(x):''),x.received?'Pago':'Pendente',x.recurring?'Sim':'Não',x.recurring?recTypeLabel(x.recType):'',x.recurring?((x.recIndex||1)+' de '+(x.recCount||'')):''].join(';'))});L.push('');L.push('ENTRADAS E SAÍDAS');L.push('Tipo;De onde veio / para o que saiu;Categoria;Forma (dinheiro, Pix ou cartão);Valor lançado (R$);Frequência do lançamento;Valor somado no mês (R$);Data;Mês');(state.flow||[]).forEach(function(x){L.push([(x.type==='saida'?'Saída':'Entrada'),csvEscape(x.desc||''),csvEscape(x.category||''),csvEscape(flowPayLabel(x)),(+x.value||0).toFixed(2).replace('.',','),freqName(validFreq(x.freq)),flowMonthly(x).toFixed(2).replace('.',','),x.date||'',csvEscape(dueMonthLabel(x.date))].join(';'))});var ft=flowTotalsFor(new Date());L.push('Total de entradas deste mês;'+ft.inn.toFixed(2).replace('.',','));L.push('Total de saídas deste mês;'+ft.out.toFixed(2).replace('.',','));L.push('Saldo deste mês (Entradas e Saídas);'+ft.bal.toFixed(2).replace('.',','));L.push('');L.push('APLICAÇÕES');L.push('Nome;Objetivo;Saldo atual (R$);Aporte mensal (R$);Rendimento (% ao ano);Projeção 1 ano (R$);Projeção 5 anos (R$);Projeção 10 anos (R$)');state.apps.forEach(function(a){L.push([csvEscape(a.name),csvEscape(a.goal||''),(+a.bal||0).toFixed(2).replace('.',','),(+a.monthly||0).toFixed(2).replace('.',','),planilhaCsvNum(a.rate),fv(a.bal,a.monthly,a.rate,1).toFixed(2).replace('.',','),fv(a.bal,a.monthly,a.rate,5).toFixed(2).replace('.',','),fv(a.bal,a.monthly,a.rate,10).toFixed(2).replace('.',',')].join(';'))});L.push('Total investido (soma dos saldos);'+totalInvested().toFixed(2).replace('.',','));L.push('');L.push('META — LIBERDADE FINANCEIRA');L.push('Tipo;'+(g.type==='renda'?'Renda mensal desejada':'Patrimônio total'));L.push('Valor definido (R$);'+(+g.value||0).toFixed(2).replace('.',','));L.push('Patrimônio necessário (R$);'+target.toFixed(2).replace('.',','));L.push('Já investido (R$);'+(+g.now||0).toFixed(2).replace('.',','));L.push('Aporte mensal (R$);'+(+g.monthly||0).toFixed(2).replace('.',','));L.push('Rendimento (% ao ano);'+planilhaCsvNum(g.rate));L.push('Progresso (%);'+pct.toFixed(1).replace('.',','));download('financas-completa.csv',L.join('\n'),'text/csv;charset=utf-8')};
 /* Books */
 var catalog=[
@@ -4949,7 +4949,7 @@ if($('dlIcon512'))$('dlIcon512').addEventListener('click',function(){downloadIco
 /* Cadastro, login e nome */
 function showAuth(mode,opts){var ov=$('authOverlay');if(!ov)return;opts=opts||{};var acc=loadAccounts();var hasAny=Object.keys(acc).length>0;var useLogin=(mode==='login')||(mode!=='register'&&hasAny);$('registerForm').style.display=useLogin?'none':'';$('loginForm').style.display=useLogin?'':'none';var fb=$('forgotBox');if(fb)fb.style.display='none';
 if(useLogin&&opts.expired){$('authTitle').textContent='Que bom te ver de novo!';$('authIntro').textContent='Faz um tempo que você não abre o app, então, por segurança, confirme seu login e sua senha para continuar. Seus dados estão guardados aqui, do jeitinho que você deixou.'}
-else{$('authTitle').textContent=useLogin?'Que bom te ver de novo!':'Bem-vindo ao O plano perfeito';$('authIntro').textContent=useLogin?'Entre com o login e a senha que você cadastrou neste aparelho para abrir o seu plano.':'É a sua primeira vez aqui? Crie sua conta com seu nome, um login e uma senha. É com esse nome que o app vai falar com você — e ele vai aprendendo o seu estilo, começando pelos livros que você lê, avalia e favorita.'}
+else{$('authTitle').textContent=useLogin?'Que bom te ver de novo!':'Bem-vindo ao O plano perfeito';$('authIntro').textContent=useLogin?'Entre com o seu login e senha. Vale em qualquer aparelho — os seus dados estão na nuvem, do jeitinho que você deixou.':'É a sua primeira vez aqui? Crie sua conta com seu nome, um login e uma senha. É com esse nome que o app vai falar com você — e ele vai aprendendo o seu estilo, começando pelos livros que você lê, avalia e favorita.'}
 $('authMsg').textContent=opts.msg||'';
 if(useLogin){if(opts.login)$('logLogin').value=opts.login;$('logPass').value='';if(opts.login)setTimeout(function(){try{$('logPass').focus()}catch(e){}},80)}
 ov.classList.add('open')}
@@ -4968,7 +4968,7 @@ $('loginForm').addEventListener('submit',function(e){e.preventDefault();var logi
 if(!a){msg.textContent='Não achei esse login neste aparelho. Confira a escrita ou crie uma conta.';return}
 if(a.hash!==hashPw(a.salt+'::'+pw)){msg.textContent='Senha incorreta. Tente de novo.';return}
 enterApp(a)});
-function doLogout(){var login=state.profile.login;saveLocal();resetUserData();renderAll();try{localStorage.removeItem(SES_KEY)}catch(e){}var keepTheme=state.profile.theme||'system';state.profile={name:'',login:'',photo:'',notifications:false,theme:keepTheme};if(typeof closeMenu==='function')closeMenu();applyName();showAuth('login',{login:login,msg:login?'Você saiu da conta @'+login+'. Seus dados continuam guardados neste aparelho — é só entrar de novo quando quiser.':''})}
+function doLogout(){var login=state.profile.login;saveLocal();resetUserData();renderAll();try{localStorage.removeItem(SES_KEY)}catch(e){}var keepTheme=state.profile.theme||'system';state.profile={name:'',login:'',photo:'',notifications:false,theme:keepTheme};if(typeof closeMenu==='function')closeMenu();applyName();showAuth('login',{login:login,msg:login?'Você saiu da conta @'+login+'. Seus dados continuam na nuvem e neste aparelho — é só entrar de novo, aqui ou em outro aparelho, quando quiser.':''})}
 $('logoutBtn').addEventListener('click',doLogout);
 if($('drawerLogout'))$('drawerLogout').addEventListener('click',doLogout);
 if($('forgotLink'))$('forgotLink').addEventListener('click',function(e){e.preventDefault();var fb=$('forgotBox');if(fb)fb.style.display=fb.style.display==='none'?'':'none'});
@@ -9329,6 +9329,443 @@ document.addEventListener("click",function(e){
 render();
 window.__menteEmForma={render:render,dailyGames:dailyGames,load:load,streak:streak};
 })();
+</script>
+<script>
+/* ===== O plano perfeito — conta e sincronização na nuvem (1.26.0) =====
+   A conta agora vive na nuvem: login e senha valem em qualquer aparelho e os
+   dados acompanham. O aparelho guarda uma cópia local (funciona offline) e
+   sincroniza quando há conexão. Conflito: por chave de dados, vence o
+   salvamento mais recente. Quem já usava só neste aparelho migra na primeira
+   entrada: os dados locais sobem para a conta, sem apagar nada. */
+(function () {
+  'use strict';
+  var rawSet = localStorage.setItem.bind(localStorage);
+  var rawRemove = localStorage.removeItem.bind(localStorage);
+  var applyingRemote = false;
+  var pushTimer = null;
+  var lastPull = 0;
+  var cloudUser = null; // {login,name,isOwner}
+
+  function $(id) { return document.getElementById(id); }
+  function currentLogin() {
+    try { return (window.state && state.profile && state.profile.login) || ''; } catch (e) { return ''; }
+  }
+  function tokenKey(login) { return 'opp_cloud_token_' + login; }
+  function metaKey(login) { return 'opp_sync_meta_' + login; }
+  function getToken(login) { try { return localStorage.getItem(tokenKey(login)); } catch (e) { return null; } }
+  function loadMeta(login) {
+    try { return JSON.parse(localStorage.getItem(metaKey(login)) || 'null') || { keys: {}, lastSync: 0, everSynced: false }; }
+    catch (e) { return { keys: {}, lastSync: 0, everSynced: false }; }
+  }
+  function saveMeta(login, meta) { try { rawSet(metaKey(login), JSON.stringify(meta)); } catch (e) {} }
+  function syncable(key, login) {
+    return !!login && /^opp_[a-z0-9_]+$/.test(key) && key.slice(-(login.length + 1)) === '_' + login &&
+      key.indexOf('opp_sync_meta_') !== 0 && key.indexOf('opp_cloud_token_') !== 0 &&
+      key.indexOf('opp_backup_pre_sync_') !== 0;
+  }
+  function localKeys(login) {
+    var out = [];
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (k && syncable(k, login)) out.push(k);
+    }
+    return out;
+  }
+  function api(action, args, token) {
+    return fetch('/api/actions', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ action: action, args: args || {}, token: token || null })
+    }).then(function (r) {
+      return r.json().catch(function () { throw new Error('resposta inválida'); }).then(function (body) {
+        if (!body.ok) { var e = new Error(body.error || 'Algo deu errado.'); e.code = body.code; throw e; }
+        return body.result;
+      });
+    });
+  }
+  function setStatus(text) {
+    var el = $('cloudSyncStatus');
+    if (el) el.textContent = text;
+  }
+  function statusIdle(login) {
+    var meta = loadMeta(login);
+    var dirty = Object.keys(meta.keys).filter(function (k) { return meta.keys[k].dirty; }).length;
+    if (!getToken(login)) { setStatus('Conta só neste aparelho. Entre com internet para ativar a nuvem.'); return; }
+    if (dirty) setStatus('Há alterações esperando conexão para sincronizar (' + dirty + ').');
+    else if (meta.lastSync) setStatus('Sincronizado com a nuvem em ' + new Date(meta.lastSync).toLocaleString('pt-BR') + '.');
+    else setStatus('Conta na nuvem ativa neste aparelho.');
+  }
+
+  /* Marca alterações locais para subir (vale para dados principais e jogos,
+     porque tudo salva em chaves opp_*_<login>). */
+  localStorage.setItem = function (key, value) {
+    rawSet(key, value);
+    if (applyingRemote) return;
+    var login = currentLogin();
+    if (login && syncable(key, login)) {
+      var meta = loadMeta(login);
+      meta.keys[key] = { ts: Date.now(), dirty: true };
+      saveMeta(login, meta);
+      schedulePush();
+    }
+  };
+  localStorage.removeItem = function (key) {
+    rawRemove(key);
+    if (applyingRemote) return;
+    var login = currentLogin();
+    if (login && syncable(key, login)) {
+      var meta = loadMeta(login);
+      meta.keys[key] = { ts: Date.now(), dirty: true, deleted: true };
+      saveMeta(login, meta);
+      schedulePush();
+    }
+  };
+
+  function schedulePush() {
+    if (pushTimer) clearTimeout(pushTimer);
+    pushTimer = setTimeout(function () { pushDirty().catch(function () {}); }, 1500);
+  }
+
+  function pushDirty() {
+    var login = currentLogin();
+    var token = login && getToken(login);
+    if (!login || !token) return Promise.resolve(false);
+    var meta = loadMeta(login);
+    var items = [];
+    Object.keys(meta.keys).forEach(function (k) {
+      var m = meta.keys[k];
+      if (!m.dirty) return;
+      var v = m.deleted ? null : localStorage.getItem(k);
+      if (v !== null && v.length > 2000000) return; // grande demais: fica só local
+      items.push({ key: k, value: v, updatedAt: m.ts });
+    });
+    if (!items.length) { statusIdle(login); return Promise.resolve(true); }
+    return api('push', { items: items }, token).then(function (res) {
+      var meta2 = loadMeta(login);
+      (res.accepted || []).forEach(function (k) { if (meta2.keys[k]) meta2.keys[k].dirty = false; });
+      meta2.lastSync = Date.now(); meta2.everSynced = true;
+      saveMeta(login, meta2);
+      statusIdle(login);
+      return true;
+    }).catch(function (e) {
+      if (e.code === 'SESSION_EXPIRED') setStatus('Sessão da nuvem expirada. Saia e entre de novo para sincronizar.');
+      else statusIdle(login);
+      throw e;
+    });
+  }
+
+  function applyRemote(login, items) {
+    var meta = loadMeta(login);
+    var changed = false;
+    applyingRemote = true;
+    try {
+      items.forEach(function (item) {
+        var local = meta.keys[item.key];
+        var localTs = local ? local.ts : 0;
+        if (item.updated_at >= localTs) {
+          if (localStorage.getItem(item.key) !== item.value) { rawSet(item.key, item.value); changed = true; }
+          meta.keys[item.key] = { ts: item.updated_at, dirty: false };
+        }
+      });
+    } finally { applyingRemote = false; }
+    meta.lastSync = Date.now(); meta.everSynced = true;
+    saveMeta(login, meta);
+    return changed;
+  }
+
+  function refreshAppData(login) {
+    try {
+      loadDataFor(login); recomputePrefs(); applyName(); renderAll();
+      if (typeof renderTaste === 'function') renderTaste();
+      if (typeof renderPersonal === 'function') renderPersonal();
+    } catch (e) {}
+  }
+
+  /* Primeira sincronização / migração: junta o que está no aparelho com o que
+     está na nuvem. Se os dois lados têm dados e este aparelho nunca sincronizou,
+     pergunta qual vale e guarda uma cópia local de segurança antes de trocar. */
+  function syncNow(interactive) {
+    var login = currentLogin();
+    var token = login && getToken(login);
+    if (!login || !token) return Promise.resolve(false);
+    setStatus('Sincronizando com a nuvem…');
+    return api('pull', {}, token).then(function (res) {
+      lastPull = Date.now();
+      var items = res.items || [];
+      var meta = loadMeta(login);
+      var local = localKeys(login);
+      var serverKeys = {};
+      items.forEach(function (i) { serverKeys[i.key] = i; });
+      var mainKey = 'opp_data_v1_' + login;
+      var localMain = localStorage.getItem(mainKey);
+      var serverMain = serverKeys[mainKey];
+      if (!meta.everSynced && serverMain && localMain && serverMain.value !== localMain) {
+        var useCloud = true;
+        if (interactive) {
+          useCloud = window.confirm(
+            'Encontrei dados na nuvem e dados diferentes neste aparelho para a conta @' + login + '.\n\n' +
+            'OK = usar os dados da nuvem (os deste aparelho ficam guardados numa cópia de segurança local).\n' +
+            'Cancelar = enviar os dados deste aparelho para a nuvem, por cima dos de lá.');
+        }
+        try { rawSet('opp_backup_pre_sync_' + login, localMain); } catch (e) {}
+        if (useCloud) {
+          applyRemote(login, items);
+          refreshAppData(login);
+        } else {
+          var m2 = loadMeta(login);
+          local.forEach(function (k) { m2.keys[k] = { ts: Date.now(), dirty: true }; });
+          saveMeta(login, m2);
+        }
+      } else {
+        var changed = applyRemote(login, items);
+        // O que existe só neste aparelho sobe (migração de quem já usava).
+        var m3 = loadMeta(login);
+        local.forEach(function (k) {
+          if (!serverKeys[k] && !(m3.keys[k] && !m3.keys[k].dirty && m3.everSynced)) {
+            if (!m3.keys[k] || m3.keys[k].dirty) m3.keys[k] = { ts: (m3.keys[k] && m3.keys[k].ts) || Date.now(), dirty: true };
+          }
+        });
+        saveMeta(login, m3);
+        if (changed) refreshAppData(login);
+      }
+      return pushDirty().then(function () { statusIdle(login); return true; });
+    }).catch(function (e) {
+      if (e.code === 'SESSION_EXPIRED') setStatus('Sessão da nuvem expirada. Saia e entre de novo para sincronizar.');
+      else statusIdle(login);
+      return false;
+    });
+  }
+
+  function mirrorLocalAccount(name, login, password) {
+    var acc = loadAccounts();
+    var salt = 's' + Math.random().toString(36).slice(2, 8);
+    var prev = acc[login] || {};
+    acc[login] = {
+      name: name, login: login, salt: salt, hash: hashPw(salt + '::' + password),
+      reloginDays: prev.reloginDays == null ? 7 : prev.reloginDays, lastAccess: Date.now()
+    };
+    saveAccounts(acc);
+    return acc[login];
+  }
+  function localAccountOk(login, password) {
+    var acc = loadAccounts();
+    var a = acc[login];
+    return a && a.hash === hashPw(a.salt + '::' + password) ? a : null;
+  }
+  function enterCloud(result, password, interactive) {
+    cloudUser = result.user;
+    try { rawSet(tokenKey(result.user.login), result.token); } catch (e) {}
+    var acc = mirrorLocalAccount(result.user.name, result.user.login, password);
+    enterApp(acc);
+    buildCloudCard();
+    return syncNow(interactive).then(function () { saveLocal(); return pushDirty().catch(function () {}); });
+  }
+
+  function msg(text) { var m = $('authMsg'); if (m) m.textContent = text; }
+
+  /* Cadastro: cria a conta na nuvem (e migra dados locais se já existiam
+     neste aparelho com o mesmo login). Sem internet, cria só local e a
+     migração acontece na primeira entrada com conexão. */
+  document.addEventListener('submit', function (e) {
+    if (e.target.id !== 'registerForm' && e.target.id !== 'loginForm') return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (e.target.id === 'registerForm') {
+      var name = $('regName').value.trim(), login = $('regLogin').value.trim().toLowerCase();
+      var pw = $('regPass').value, pw2 = $('regPass2').value;
+      if (name.length < 2) return msg('Me conta seu nome com pelo menos 2 letras, para eu falar com você do jeito certo.');
+      if (login.length < 3) return msg('Crie um login com pelo menos 3 caracteres.');
+      if (pw.length < 4) return msg('Sua senha precisa de pelo menos 4 caracteres.');
+      if (pw !== pw2) return msg('As senhas não conferem. Confira e tente de novo.');
+      msg('Criando sua conta na nuvem…');
+      api('register', { name: name, login: login, password: pw }).then(function (result) {
+        return enterCloud(result, pw, true);
+      }).catch(function (err) {
+        if (err.code === 'LOGIN_EXISTS') return msg('Esse login já existe na nuvem. Toque em "Entrar com meu login" e use a sua senha.');
+        if (err.code) return msg(err.message);
+        // Sem conexão: conta local por enquanto.
+        var acc = loadAccounts();
+        if (acc[login]) return msg('Esse login já existe neste aparelho. Tente entrar com ele.');
+        var a = mirrorLocalAccount(name, login, pw);
+        enterApp(a); saveLocal(); buildCloudCard();
+        msg('');
+        setStatus('Sem internet agora: conta criada neste aparelho. Na primeira entrada com conexão, ela sobe para a nuvem.');
+      });
+    } else {
+      var login2 = $('logLogin').value.trim().toLowerCase(), pw3 = $('logPass').value;
+      if (!login2 || !pw3) return msg('Confira o login e a senha.');
+      msg('Entrando…');
+      api('login', { login: login2, password: pw3 }).then(function (result) {
+        return enterCloud(result, pw3, true);
+      }).catch(function (err) {
+        if (err.code === 'USER_NOT_FOUND') {
+          // Conta antiga só neste aparelho: migra para a nuvem com o mesmo login/senha.
+          var local = localAccountOk(login2, pw3);
+          if (local) {
+            msg('Conta encontrada neste aparelho. Levando ela e os seus dados para a nuvem…');
+            return api('register', { name: local.name, login: login2, password: pw3 })
+              .then(function (result) { return enterCloud(result, pw3, true); })
+              .catch(function (e2) { msg(e2.message || 'Não consegui migrar agora. Tente de novo.'); });
+          }
+          return msg('Não encontrei esse login. Confira o login ou crie uma conta.');
+        }
+        if (err.code === 'WRONG_PASSWORD') return msg('Senha incorreta. Tente de novo — ou use "Esqueci minha senha".');
+        if (err.code) return msg(err.message);
+        // Sem conexão: entra com a conta local deste aparelho.
+        var local2 = localAccountOk(login2, pw3);
+        if (local2) { enterApp(local2); buildCloudCard(); statusIdle(login2); return; }
+        msg('Sem internet e sem conta neste aparelho com esse login. Conecte-se para entrar na sua conta da nuvem.');
+      });
+    }
+  }, true);
+
+  /* Sair: encerra a sessão da nuvem neste aparelho (dados locais ficam). */
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('#logoutBtn,#drawerLogout,#profileLogout');
+    if (!t) return;
+    var login = currentLogin();
+    var token = login && getToken(login);
+    if (token) api('logout', {}, token).catch(function () {});
+    if (login) { try { rawRemove(tokenKey(login)); } catch (err) {} }
+    cloudUser = null;
+  }, true);
+
+  /* Nome trocado no app também atualiza na nuvem. */
+  document.addEventListener('click', function (e) {
+    if (e.target.id !== 'saveNameBtn') return;
+    setTimeout(function () {
+      var login = currentLogin(); var token = login && getToken(login);
+      if (token && state.profile.name) api('updateName', { name: state.profile.name }, token).catch(function () {});
+    }, 300);
+  });
+
+  window.addEventListener('online', function () { syncNow(false); });
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && currentLogin() && Date.now() - lastPull > 60000) syncNow(false);
+  });
+  setInterval(function () { if (currentLogin()) pushDirty().catch(function () {}); }, 30000);
+
+  /* ---- Esqueci minha senha: código liberado pelo suporte (Leonardo) ---- */
+  function buildForgot() {
+    var fb = $('forgotBox');
+    if (!fb || $('cloudRecoveryForm')) return;
+    fb.innerHTML =
+      '<p class="small" style="margin-top:0"><strong>Esqueceu a senha?</strong> Peça um <strong>código de novo acesso</strong> ao suporte do app (Leonardo). Com o código, você cria uma senha nova aqui e os seus dados continuam os mesmos, em qualquer aparelho.</p>' +
+      '<div id="cloudRecoveryForm">' +
+      '<label>Seu login</label><input id="recLogin" autocomplete="username" placeholder="O login da sua conta">' +
+      '<label>Código de novo acesso</label><input id="recCode" placeholder="Ex.: OPP-1A2B3C4D" style="text-transform:uppercase">' +
+      '<label>Nova senha</label><input id="recPass" type="password" autocomplete="new-password" placeholder="Mínimo de 4 caracteres">' +
+      '<div style="margin-top:12px"><button class="btn" type="button" id="recBtn" style="width:100%">Usar código e entrar</button></div></div>';
+    $('recBtn').addEventListener('click', function () {
+      var login = $('recLogin').value.trim().toLowerCase();
+      var code = $('recCode').value.trim().toUpperCase();
+      var pw = $('recPass').value;
+      if (!login || !code || pw.length < 4) return msg('Confira login, código e nova senha (mínimo de 4 caracteres).');
+      msg('Conferindo o código…');
+      api('redeemRecovery', { login: login, code: code, newPassword: pw })
+        .then(function (result) { return enterCloud(result, pw, true); })
+        .catch(function (err) { msg(err.code ? err.message : 'Sem internet agora. Tente de novo quando conectar.'); });
+    });
+  }
+
+  /* ---- Cartão da nuvem em Meu perfil > Segurança ---- */
+  function buildCloudCard() {
+    var anchor = $('reloginSelect');
+    if (!anchor || $('cloudCard')) { statusIdle(currentLogin()); return; }
+    var card = anchor.closest('.card') || anchor.parentElement;
+    var div = document.createElement('div');
+    div.id = 'cloudCard';
+    div.style.cssText = 'margin-top:18px;border-top:1px solid var(--line);padding-top:14px';
+    div.innerHTML =
+      '<h3 style="margin:0 0 6px">Conta na nuvem</h3>' +
+      '<p class="small muted" style="margin-top:0">Seu login e sua senha valem em qualquer aparelho — celular, iPhone ou computador — e os seus dados acompanham. Sem internet, o app continua funcionando com a cópia deste aparelho e sincroniza quando a conexão voltar.</p>' +
+      '<p class="small" id="cloudSyncStatus" role="status" style="font-weight:700"></p>' +
+      '<div class="row"><button class="btn secondary" type="button" id="cloudSyncBtn">Sincronizar agora</button></div>' +
+      '<h4 style="margin:16px 0 6px">Trocar a senha</h4>' +
+      '<label>Senha atual</label><input id="cloudCurPass" type="password" autocomplete="current-password">' +
+      '<label>Nova senha</label><input id="cloudNewPass" type="password" autocomplete="new-password" placeholder="Mínimo de 4 caracteres">' +
+      '<div class="row" style="margin-top:10px"><button class="btn secondary" type="button" id="cloudPassBtn">Trocar senha</button></div>' +
+      '<p class="small" id="cloudPassMsg" role="status" style="font-weight:700"></p>' +
+      '<div id="ownerPanel"></div>';
+    card.appendChild(div);
+    $('cloudSyncBtn').addEventListener('click', function () { syncNow(true); });
+    $('cloudPassBtn').addEventListener('click', function () {
+      var login = currentLogin(); var token = login && getToken(login);
+      var cur = $('cloudCurPass').value, next = $('cloudNewPass').value;
+      var m = $('cloudPassMsg');
+      if (!token) { m.textContent = 'Entre com internet para trocar a senha da nuvem.'; return; }
+      if (next.length < 4) { m.textContent = 'A nova senha precisa de pelo menos 4 caracteres.'; return; }
+      api('changePassword', { currentPassword: cur, newPassword: next }, token).then(function () {
+        mirrorLocalAccount(state.profile.name, login, next);
+        $('cloudCurPass').value = ''; $('cloudNewPass').value = '';
+        m.textContent = 'Senha trocada ✓ Vale em todos os aparelhos; as outras sessões foram encerradas.';
+      }).catch(function (err) { m.textContent = err.code ? err.message : 'Sem internet agora. Tente de novo quando conectar.'; });
+    });
+    buildOwnerPanel();
+    statusIdle(currentLogin());
+  }
+
+  /* ---- Painel do dono do sistema (Leonardo): liberar código de novo acesso ---- */
+  function buildOwnerPanel() {
+    var host = $('ownerPanel');
+    if (!host) return;
+    var login = currentLogin(); var token = login && getToken(login);
+    if (!token) return;
+    api('me', {}, token).then(function (res) {
+      cloudUser = res.user;
+      if (!res.user.isOwner) {
+        host.innerHTML =
+          '<details style="margin-top:16px"><summary class="small" style="cursor:pointer;font-weight:700">Sou o dono do sistema</summary>' +
+          '<p class="small muted">Primeira vez: informe o código de instalação e crie a senha-mestra do painel. Depois disso, este painel serve para liberar código de novo acesso para quem esquecer a senha.</p>' +
+          '<label>Código de instalação</label><input id="ownerSetupCode" style="text-transform:uppercase" placeholder="OPP-XXXXXXXX">' +
+          '<label>Crie a senha-mestra do painel</label><input id="ownerMasterNew" type="password" placeholder="Mínimo de 6 caracteres">' +
+          '<div class="row" style="margin-top:10px"><button class="btn secondary" type="button" id="ownerClaimBtn">Assumir o painel</button></div>' +
+          '<p class="small" id="ownerMsg" role="status" style="font-weight:700"></p></details>';
+        $('ownerClaimBtn').addEventListener('click', function () {
+          api('ownerClaim', { setupCode: $('ownerSetupCode').value.trim().toUpperCase(), masterKey: $('ownerMasterNew').value }, token)
+            .then(function () { host.innerHTML = ''; buildOwnerPanel(); })
+            .catch(function (err) { $('ownerMsg').textContent = err.code ? err.message : 'Sem internet agora.'; });
+        });
+        return;
+      }
+      host.innerHTML =
+        '<h4 style="margin:16px 0 6px">Painel do dono do sistema</h4>' +
+        '<p class="small muted" style="margin-top:0">Para quem esqueceu a senha: informe o login da pessoa e a senha-mestra. O código vale 24 horas, uma vez só — a pessoa usa em "Esqueci minha senha" e cria uma senha nova, sem perder os dados.</p>' +
+        '<label>Login da pessoa</label><input id="ownerTargetLogin" placeholder="Ex.: gabriely">' +
+        '<label>Senha-mestra do painel</label><input id="ownerMaster" type="password">' +
+        '<div class="row" style="margin-top:10px"><button class="btn secondary" type="button" id="ownerReleaseBtn">Liberar código de novo acesso</button>' +
+        '<button class="btn secondary" type="button" id="ownerListBtn">Ver contas</button></div>' +
+        '<p class="small" id="ownerMsg" role="status" style="font-weight:700"></p><div id="ownerList"></div>';
+      $('ownerReleaseBtn').addEventListener('click', function () {
+        api('ownerReleaseRecovery', { login: $('ownerTargetLogin').value.trim().toLowerCase(), masterKey: $('ownerMaster').value }, token)
+          .then(function (r) {
+            $('ownerMsg').innerHTML = 'Código para <strong>@' + r.login + '</strong> (' + r.name + '): <strong style="font-size:1.15em">' + r.code + '</strong><br>Vale até ' + new Date(r.expiresAt).toLocaleString('pt-BR') + '. Passe só para essa pessoa.';
+          })
+          .catch(function (err) { $('ownerMsg').textContent = err.code ? err.message : 'Sem internet agora.'; });
+      });
+      $('ownerListBtn').addEventListener('click', function () {
+        api('ownerListUsers', { masterKey: $('ownerMaster').value }, token)
+          .then(function (r) {
+            $('ownerList').innerHTML = '<ul class="small">' + r.users.map(function (u) {
+              return '<li><strong>@' + u.login + '</strong> — ' + u.name + (u.is_owner ? ' (dono do sistema)' : '') +
+                '<br><span class="muted">Conta criada em ' + new Date(u.created_at).toLocaleDateString('pt-BR') +
+                (u.last_sync ? ' · última sincronização em ' + new Date(u.last_sync).toLocaleString('pt-BR') : ' · ainda sem sincronização') + '</span></li>';
+            }).join('') + '</ul>';
+          })
+          .catch(function (err) { $('ownerMsg').textContent = err.code ? err.message : 'Sem internet agora.'; });
+      });
+    }).catch(function () {});
+  }
+
+  function init() {
+    buildForgot();
+    var login = currentLogin();
+    if (login) { buildCloudCard(); syncNow(false); }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 300); });
+  else setTimeout(init, 300);
+  window.oppCloudSync = syncNow;
+})();
+
 </script>
 </body>
 </html>
