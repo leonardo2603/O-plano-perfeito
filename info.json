@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-27T17:18:34.466594-03:00",
-  "updated_label": "27 de dezembro de 2026, 17:18 (Brasília)",
+  "updated_at": "2026-12-28T00:06:33.077820-03:00",
+  "updated_label": "28 de dezembro de 2026, 00:06 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
+      "s": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de asilo, e ritmo de naturalizações caiu em sete de 18 países.",
+      "src": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-união-europeia-está-mais-difícil/a-80302318?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Rússia liberta atleta brasileira que relatou abusos em colônia penal",
+      "s": "Após mais de um ano presa na Rússia, Letícia Villar retorna ao Brasil com outros cinco brasileiros. Negociação diplomática teria envolvido a extradição de um suposto espião russo.",
+      "src": "https://www.dw.com/pt-br/rússia-liberta-atleta-brasileira-que-relatou-abusos-em-colônia-penal/a-80301967?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Antes de ser um país só, Alemanha já teve mais de 40 fronteiras",
@@ -10,22 +24,8 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Tumulto em show de rapper francês deixa dezenas de mortos em Camarões",
-      "s": "Multidão tentava entrar em estádio na capital do país para assistir a apresentação do rapper Tiakola. Incidente provocou mais de 20 mortes e deixou feridos. Espetáculo foi cancelado após a tragédia.",
-      "src": "https://www.dw.com/pt-br/tumulto-em-show-de-rapper-francês-deixa-dezenas-de-mortos-em-camarões/a-80301552?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
-      "s": "Segundo o presidente Volodimir Zelenski, operação contra fábrica russa de armas envolveu mísseis de cruzeiro e o FP-7, míssil balístico​​​​​​​ desenvolvido recentemente no país.",
-      "src": "https://www.dw.com/pt-br/ucrânia-anuncia-ataque-inédito-à-rússia-usando-apenas-mísseis-próprios/a-80301595?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
       "c": "Política BR",
-      "t": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros",
+      "t": "Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo",
       "s": "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação dos brasileiros à entrega de Sergey Cherkasov há pelo menos cinco meses.",
       "src": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
@@ -39,30 +39,30 @@
     },
     {
       "c": "Política BR",
-      "t": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
-      "s": "A Câmara dos Lordes sobreviveu a uma revolução e viu partir seus aristocratas hereditários. Agora, a pergunta sobre quem deve fazer as leis em uma democracia volta a colocá-la contra a parede",
-      "src": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo?at_medium=RSS&at_campaign=rss",
+      "t": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+      "s": "Organizações de direitos humanos afirmam que o Irã intensificou a prática da tortura contra presos desde a repressão aos protestos de janeiro",
+      "src": "https://www.bbc.com/portuguese/articles/ck4ggqpzdv9zo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
-      "s": "Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA colo",
-      "src": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
+      "t": "Trump não assina lei de controle de chips para preservar relação com China",
+      "s": "O ato de modernização de controles de exportação de 2026 é um projeto de lei pelo Congresso dos EUA em dezembro de 2026 The post Trump não assina lei de controle de chips para preservar relação com China appeared first o",
+      "src": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
-      "s": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+      "t": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
+      "s": "Segundo autoridades brasileiras e americanas, ele se passava por brasileiro para conseguir se infiltrar em instituições de outros países The post Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de ",
+      "src": "https://www.infomoney.com.br/brasil/quem-e-sergei-cherkasov-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos",
-      "s": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos The post Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/esportes/tatyana-tarasova-treinadora-de-muitos-campeoes-olimpicos-morre-aos-79-anos/",
+      "t": "Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia",
+      "s": "O presidente afirmou que o Fed destrói a riqueza nacional e impede que a economia atinja seu pleno potencial The post Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia appeared first on InfoMoney ",
+      "src": "https://www.infomoney.com.br/mundo/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/",
       "sl": "Fonte: InfoMoney"
     },
     {
@@ -74,16 +74,16 @@
     },
     {
       "c": "Investimentos",
-      "t": "Justiça nega pedido do Novo para barrar uso de dinheiro público em festival da posse de Lula",
-      "s": "Juiz vê cunho político-ideológico na ação e não identifica, em análise preliminar, irregularidades; evento terá mais de 70 artistas",
-      "src": "https://www.cnnbrasil.com.br/politica/justica-nega-pedido-do-novo-para-barrar-uso-de-dinheiro-publico-em-festival-da-posse-de-lula/",
+      "t": "“Não queremos guerra, mas não temos medo dela”, diz presidente cubano em meio à pressão dos EUA",
+      "s": "Miguel Díaz-Canel declarou que uma eventual ação militar de Washington não teria qualquer justificativa ou legalidade; presença militar americana se intensifica na Flórida enquanto governo Trump avalia possíveis ações co",
+      "src": "https://www.cnnbrasil.com.br/internacional/nao-queremos-guerra-mas-nao-temos-medo-dela-diz-presidente-cubano-em-meio-a-pressao-dos-eua/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Zelensky alerta para mais ataques russos após ofensiva contra Kiev deixar áreas sem água e energia",
-      "s": "Presidente declarou que a Rússia utilizou mísseis balísticos de fabricação norte-coreana contra a infraestrutura energética da Ucrânia, como parte de uma ação militar que envolveu 11 mísseis balísticos e dezenas de drone",
-      "src": "https://www.cnnbrasil.com.br/internacional/zelensky-alerta-para-mais-ataques-russos-apos-ofensiva-contra-kiev-deixar-areas-sem-agua-e-energia/",
+      "t": "EUA x Cuba: Países do Caribe se oferecem para mediar negociações em meio a tensões",
+      "s": "Bloco caribenho Caricom demonstra preocupação com possível ação militar norte-americana e pede moderação às partes envolvidas; governo mexicano confirma envio de ajuda humanitária e faz apelo pelo fim do embargo econômic",
+      "src": "https://www.cnnbrasil.com.br/internacional/eua-x-cuba-paises-do-caribe-se-oferecem-para-mediar-negociacoes-em-meio-a-tensoes/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -92,19 +92,19 @@
       "s": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
       "src": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
       "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
+      "s": "Concurso da ANPD abre 50 vagas com salários de R$ 17,7 mil katemangostar/Freepik As inscrições para o primeiro concurso público da Agência Nacional de Proteção de Dados (ANPD) começam nesta segunda-feira (28), às 10h. Sã",
+      "src": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Empregos",
       "t": "Dólar fecha em queda, a R$ 5,64, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
-      "s": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com",
-      "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
