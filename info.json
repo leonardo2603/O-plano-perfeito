@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-28T17:57:59.786726-03:00",
-  "updated_label": "28 de dezembro de 2026, 17:57 (Brasília)",
+  "updated_at": "2026-12-28T21:24:04.842730-03:00",
+  "updated_label": "28 de dezembro de 2026, 21:24 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
+      "s": "Marca foi atingida após a confirmação da morte de um profissional de saúde palestino. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, 1.849 palestinos foram mortos por Israel desde entrada em vigor de cessar-fogo",
+      "src": "https://www.dw.com/pt-br/número-de-palestinos-mortos-na-faixa-de-gaza-cruza-marca-de-75-mil/a-80311021?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
+      "s": "Ataque militar dos EUA contra Cuba abre uma nova fase no longo conflito entre Washington e Havana. O que Trump planeja para o futuro da ilha não está claro.",
+      "src": "https://www.dw.com/pt-br/das-sanções-às-bombas-o-que-trump-busca-com-seu-ataque-a-cuba/a-80309658?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
@@ -10,23 +24,9 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Após ataque a Cuba, Trump ameaça regime com mesmo destino da Venezuela",
-      "s": "Trump afirma que EUA destruíram instalação militar num \"ataque de precisão\" ao porto de Havana e ameaça com novos ataques se houver retaliação. Cuba chama ação de \"totalmente injustificada\" e rompe relações.",
-      "src": "https://www.dw.com/pt-br/após-ataque-a-cuba-trump-ameaça-regime-com-mesmo-destino-da-venezuela/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
-      "s": "De origem cubana, chefe da diplomacia dos EUA ascendeu politicamente entre comunidade exilada da Flórida e vê mudança de regime na ilha comunista como uma cruzada pessoal.",
-      "src": "https://www.dw.com/pt-br/quem-é-marco-rubio-o-arquiteto-do-cerco-de-trump-a-cuba/a-80309049?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
       "c": "Política BR",
-      "t": "'Podemos ir até o fim': Trump pressiona Cuba a dar 'respostas certas' após ataques dos EUA",
-      "s": "Republicano diz que ilha enfrentará ataque 'devastador' caso decida retaliar; presidente de Cuba afirma que seu país nunca atacará os Estados Unidos ou qualquer outra nação, mas não renunciará ao 'direito soberano de se ",
+      "t": "Conselho de Segurança da ONU fará reunião de emergência sobre ataque a Cuba nesta terça",
+      "s": "Trump diz que ilha enfrentará ataque 'devastador' caso decida retaliar e pressiona Havana a negociar; presidente de Cuba afirma que seu país nunca atacará os Estados Unidos, mas se não renunciará ao 'direito soberano de ",
       "src": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
@@ -39,56 +39,63 @@
     },
     {
       "c": "Política BR",
-      "t": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
-      "s": "Trump diz que os EUA atacaram uma instalação naval em Havana, após dias de especulação sobre uma possível ação militar",
-      "src": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
+      "t": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
+      "s": "Ação anunciada por Donald Trump vai muito além de ambições militares — ela traz recados sobre a política externa do republicano para a América Latina.",
+      "src": "https://www.bbc.com/portuguese/articles/cqkggy1kdkmjo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Do roubo de US$ 6,3 bi na Binance a bancos: as empresas atacadas por hackers em 2026",
-      "s": "Hackers munidos de IA e sistemas legados vulneráveis expõem dados de milhões de pessoas e derrubam serviços essenciais em todo o mundo The post Do roubo de US$ 6,3 bi na Binance a bancos: as empresas atacadas por hackers",
-      "src": "https://www.infomoney.com.br/business/do-roubo-de-us-63-bi-na-binance-a-bancos-as-empresas-atacadas-por-hackers-em-2026/",
+      "t": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
+      "s": "Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira The post Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afront",
+      "src": "https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Série de “Harry Potter” alcança recorde de 47 milhões de espectadores, diz HBO",
-      "s": "Produção teve a maior estreia de uma série na história da emissora e gerou número “sem precedentes” de novas assinaturas do HBO Max, segundo a empresa The post Série de “Harry Potter” alcança recorde de 47 milhões de esp",
-      "src": "https://www.infomoney.com.br/business/serie-de-harry-potter-alcanca-recorde-de-47-milhoes-de-espectadores-diz-hbo/",
+      "t": "La Niña pode ganhar força em meados de 2027 após enfraquecimento do El Niño, diz NOAA",
+      "s": "Fenômeno deve passar por uma fase de neutralidade entre abril e agosto; La Niña é ligeiramente mais provável entre julho e setembro The post La Niña pode ganhar força em meados de 2027 após enfraquecimento do El Niño, di",
+      "src": "https://www.infomoney.com.br/mundo/la-nina-pode-ganhar-forca-em-meados-de-2027-apos-enfraquecimento-do-el-nino-diz-noaa/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "São Silvestre antecipa largadas em prevenção ao calor intenso de São Paulo",
-      "s": "Corrida que marca a 101ª edição da São Silvestre ocorrerá na quinta-feira (31) The post São Silvestre antecipa largadas em prevenção ao calor intenso de São Paulo appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/brasil/sao-silvestre-antecipa-largadas-em-prevencao-ao-calor-intenso-de-sao-paulo/",
+      "t": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
+      "s": "Os contratos futuros do Brent fecharam com queda de 0,7%, a US$90,15 por barril, enquanto os contratos futuros do West Texas Intermediate (WTI) dos EUA foram negociados em baixa de 1,3%, a US$79,89 por barril The post Pr",
+      "src": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Díaz-Canel sinaliza diálogo com EUA, mas diz que Cuba tem direito de se defender",
-      "s": "O presidente também fez um apelo à comunidade internacional, pedindo que condenem a ação norte-americana e se mobilizem contra ameaças globais The post Díaz-Canel sinaliza diálogo com EUA, mas diz que Cuba tem direito de",
-      "src": "https://www.infomoney.com.br/mundo/diaz-canel-sinaliza-dialogo-com-eua-mas-diz-que-cuba-tem-direito-de-se-defender/",
+      "t": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
+      "s": "Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira The post Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afront",
+      "src": "https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Vinci Highways vê ambiente favorável para investimentos e avalia novas oportunidades no Brasil",
-      "s": "Em entrevista à CNN, diretor-executivo do grupo francês no país destaca estabilidade regulatória e vê possibilidades no mercado secundário de concessões rodoviárias, mas ressalta disciplina de capital",
-      "src": "https://www.cnnbrasil.com.br/infra/vinci-highways-ve-ambiente-favoravel-para-investimentos-e-avalia-novas-oportunidades-no-brasil/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips",
+      "s": "Dow Jones, S&P 500 e Nasdaq recuaram, enquanto investidores acompanharam as tensões geopolíticas e as novas restrições à exportação de chips avançados The post Wall Street fecha em baixa com tensão entre EUA e Cuba e inc",
+      "src": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/",
+      "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Equipe econômica de Trabuco: O que pensam nomes escolhidos para compor a Fazenda",
-      "s": "Novos integrantes assumem cargos em janeiro de 2027, em meio à pressão sobre as contas públicas e aos juros ainda em patamares elevados",
-      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/equipe-economica-de-trabuco-o-que-pensam-nomes-escolhidos-para-compor-a-fazenda/",
+      "t": "EUA têm déficit comercial recorde com alta das importações impulsionadas pela IA",
+      "s": "Aumento de 8,7% no saldo negativo foi impulsionado por investimentos intensos no setor de inteligência artificial",
+      "src": "https://www.cnnbrasil.com.br/economia/eua-tem-deficit-comercial-recorde-com-alta-das-importacoes-impulsionadas-pela-ia/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa recua",
+      "t": "BC abre concurso com 150 vagas e salários de até R$ 20 mil em Brasília, SP e RJ",
+      "s": "Editais oferecem 100 vagas para auditor e 50 para técnico; inscrições começam em janeiro e provas estão previstas para abril de 2027",
+      "src": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/bc-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil-em-brasilia-sp-e-rj/",
+      "sl": "Fonte: CNN Brasil"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa avança",
       "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
       "src": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
       "sl": "Fonte: G1 Economia"
@@ -98,13 +105,6 @@
       "t": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
       "s": "Calcula-se que cerca de quatro milhões de mulheres chegaram à menopausa em 2027 na América Latina e no Caribe. Getty Images (via BBC) Nora Castro deixou seu cargo em um importante banco mexicano durante a perimenopausa. ",
       "src": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
-      "s": "Concurso da ANPD abre 50 vagas com salários de R$ 17,7 mil katemangostar/Freepik As inscrições para o primeiro concurso público da Agência Nacional de Proteção de Dados (ANPD) começam nesta segunda-feira (28), às 10h. Sã",
-      "src": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
