@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-29T15:11:34.266972-03:00",
-  "updated_label": "29 de dezembro de 2026, 15:11 (Brasília)",
+  "updated_at": "2026-12-29T18:59:24.436375-03:00",
+  "updated_label": "29 de dezembro de 2026, 18:59 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Por que o Brasil quer construir um escudo antiaéreo?",
-      "s": "Em meio ao aumento das tensões geopolíticas, Brasil planeja adquirir 12 baterias antiaéreas de longoe médio alcance. Especialistas questionam a capacidade de proteção e as prioridades da defesa nacional",
-      "src": "https://www.dw.com/pt-br/por-que-o-brasil-quer-construir-um-escudo-antiaéreo/a-80313203?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Equipes buscam sobreviventes após desabamento de prédio na Alemanha",
+      "s": "Quatro pessoas morreram após explosão e desabamento de prédio residencial em Leverkusen. Bombeiros correm contra o tempo para localizar quatro desaparecidos. Presença de amianto nos destroços dificulta operação.",
+      "src": "https://www.dw.com/pt-br/equipes-buscam-sobreviventes-após-desabamento-de-prédio-na-alemanha/a-80312984?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Como cidades globais se preparam para era de calor extremo",
-      "s": "Capitais como Atenas, Daca, Freetown e Santiago definem profissionais exclusivos para planejar ações contra o aumento das temperaturas. Calor extremo causa 500 mil mortes por ano, segundo a OMS.",
-      "src": "https://www.dw.com/pt-br/como-cidades-globais-se-preparam-para-era-de-calor-extremo/a-75287872?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Juristas dizem que ataque dos EUA a Cuba viola Direito internacional",
+      "s": "\"Completamente ilegal\" e \"sem qualquer fundamento no Direito internacional\": o que juristas dizem sobre o ataque a Cuba ordenado por Trump.",
+      "src": "https://www.dw.com/pt-br/juristas-dizem-que-ataque-dos-eua-a-cuba-viola-direito-internacional/a-80312134?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Quando as mortes por calor ameaçam mais os jovens do que idosos",
-      "s": "Estudo que analisou dados no México revelou que 75% das mortes relacionadas ao calor em duas décadas envolveram pessoas com menos de 35 anos, que estavam mais expostas a ambientes externos do que os idosos.",
-      "src": "https://www.dw.com/pt-br/quando-as-mortes-por-calor-ameaçam-mais-os-jovens-do-que-idosos/a-71037500?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "Alemanha quebra recorde de exportações de armas em 2026",
+      "s": "Governo autorizou vendas de 20,71 bilhões de euros, quase 55% a mais que o recorde anterior de 13,4 bilhões de euros em 2024. Ministro do Exterior defende negócios: \"É um toma lá, dá cá.\"",
+      "src": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exportações-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
+      "s": "A Pequena Havana de Miami, nos Estados Unidos, ficou repleta de pessoas que se reuniram para comemorar o ataque norte-americano contra Cuba desta segunda-feira (28/12). Mas também houve aqueles que rejeitaram a ideia de ",
+      "src": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -32,80 +39,73 @@
     },
     {
       "c": "Política BR",
-      "t": "Ataque a Cuba: China e Rússia chamam ofensiva dos EUA de 'ilegal' e embaixador americano defende Trump na ONU",
-      "s": "Encontro foi solicitado por China e Rússia para discutir ação militar ordenada por Trump. Escudo das Américas, grupo convocado por Trump, também tem encontro previsto para esta terça-feira, dia seguinte da ofensiva norte",
-      "src": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Três possíveis respostas de Cuba ao ataque dos EUA",
-      "s": "Especialistas consultados pela BBC afirmam que Havana tem pouca margem de manobra para responder aos ataques de Washington.",
-      "src": "https://www.bbc.com/portuguese/articles/cw8rrkypgxdjo?at_medium=RSS&at_campaign=rss",
+      "t": "Por que Trump terá dificuldade para replicar em Cuba o que fez na Venezuela",
+      "s": "A captura de Nicolás Maduro na Venezuela inaugurou uma nova fase de pressões americanas contra Cuba. Mas as diferenças políticas, militares e institucionais entre os dois países latino-americanos fazem com que seja muito",
+      "src": "https://www.bbc.com/portuguese/articles/cm866p474yvjo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
-      "s": "Minsitro do STF fez pedido após denúncia sobre irregularidades The post TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos/",
+      "t": "Ações nos EUA fecham em baixa, com IA e alta dos rendimentos gerando cautela",
+      "s": "O mais recente obstáculo para o setor de IA surgiu depois que o presidente Donald Trump afirmou, no domingo, que permitiria que a legislação que impõe restrições ao acesso da China à tecnologia avançada dos EUA entrasse ",
+      "src": "https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Secretário-geral da ONU pede moderação em reunião do Conselho de Segurança sobre Cuba",
-      "s": "O ex-primeiro-ministro português falou poucos dias antes de seu mandato de dez anos à frente do órgão mundial chegar ao fim no final do ano The post Secretário-geral da ONU pede moderação em reunião do Conselho de Segura",
-      "src": "https://www.infomoney.com.br/mundo/secretario-geral-da-onu-pede-moderacao-em-reuniao-do-conselho-de-seguranca-sobre-cuba/",
+      "t": "Cuba endurece repressão após ataque dos EUA, dizem grupos de direitos humanos",
+      "s": "Pelo menos cinco pessoas foram detidas, dez estão em prisão domiciliar e presos políticos foram transferidos para locais desconhecidos após o ataque dos EUA a Havana The post Cuba endurece repressão após ataque dos EUA, ",
+      "src": "https://www.infomoney.com.br/mundo/cuba-endurece-repressao-apos-ataque-dos-eua-dizem-grupos-de-direitos-humanos/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures",
-      "s": "Com a nova captação, companhia soma mais de R$ 47 bilhões levantados nos mercados nacional e internacional desde a privatização, em julho de 2024 The post Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures appe",
-      "src": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-conclui-emissao-de-r-5-bilhoes-em-debentures/",
+      "t": "Os melhores e os piores pregões do Ibovespa em 2026; veja lista",
+      "s": "Um levantamento elaborado pela Elos Ayta Consultoria, com as cinco maiores altas e as cinco maiores quedas diárias do índice no ano, mostra como fatores domésticos e turbulência internacional afetaram o índice brasileiro",
+      "src": "https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Governo central tem déficit primário de R$ 9,06 bilhões em novembro",
-      "s": "Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro The post Governo central tem déficit primário de R$ 9,06 bilhões em novembro a",
-      "src": "https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/",
+      "t": "Ações nos EUA fecham em baixa, com IA e alta dos rendimentos gerando cautela",
+      "s": "O mais recente obstáculo para o setor de IA surgiu depois que o presidente Donald Trump afirmou, no domingo, que permitiria que a legislação que impõe restrições ao acesso da China à tecnologia avançada dos EUA entrasse ",
+      "src": "https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Calendário Econômico de 2027: confira as principais datas para o investidor",
-      "s": "No centro das atenções estarão as decisões de política monetária dos principais bancos centrais do mundo The post Calendário Econômico de 2027: confira as principais datas para o investidor appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/",
+      "t": "Os melhores e os piores pregões do Ibovespa em 2026; veja lista",
+      "s": "Um levantamento elaborado pela Elos Ayta Consultoria, com as cinco maiores altas e as cinco maiores quedas diárias do índice no ano, mostra como fatores domésticos e turbulência internacional afetaram o índice brasileiro",
+      "src": "https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "13º salário: veja como dividir o dinheiro entre dívidas, reserva e investimentos",
-      "s": "Planejar o destino da gratificação natalina ajuda a reduzir juros, organizar o orçamento, construir uma reserva de emergência e começar o próximo ano com mais tranquilidade financeira",
-      "src": "https://www.cnnbrasil.com.br/economia/money/negocios/13o-salario-veja-como-dividir-o-dinheiro-entre-dividas-reserva-e-investimentos/",
-      "sl": "Fonte: CNN Brasil"
-    },
-    {
-      "c": "Empregos",
-      "t": "Mudança na jornada deve ter efeito mais claro no emprego em até 3 meses, diz IBGE",
-      "s": "Segundo analista, empresas ainda avaliam impactos sobre custos e receitas para decidir se vão contratar mais ou mudar horários The post Mudança na jornada deve ter efeito mais claro no emprego em até 3 meses, diz IBGE ap",
-      "src": "https://www.infomoney.com.br/economia/mudanca-na-jornada-deve-ter-efeito-mais-claro-no-emprego-em-ate-3-meses-diz-ibge/",
+      "t": "Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA",
+      "s": "Ações da Sherritt, da Antilles Gold e da Melbana Energy dispararam após ataques dos EUA a Cuba, em meio a apostas de que uma mudança nas relações entre os países possa reabrir oportunidades de negócios na ilha The post A",
+      "src": "https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Empregos",
-      "t": "BBB 27: veja as cinco cidades que receberão as Casas de Vidro",
-      "s": "Cada cidade representa uma região do país e receberá quatro participantes em busca de uma vaga no reality show; definição será feita por votação popular",
-      "src": "https://www.cnnbrasil.com.br/pop/bbb/bbb-27-veja-as-cinco-cidades-que-receberao-as-casas-de-vidro/",
+      "t": "Alcolumbre eleva valor do auxílio-moradia e da cota parlamentar de senadores; mudanças valem a partir de 2027",
+      "s": "Presidente do Senado também permitiu utilização de parte da verba indenizatória da cota parlamentar para a contratação de serviços de inteligência artificial e de computação em nuvem",
+      "src": "https://www.cnnbrasil.com.br/politica/alcolumbre-eleva-valor-do-auxilio-moradia-e-da-cota-parlamentar-de-senadores-mudancas-valem-a-partir-de-2027/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Alcolumbre promulga reajustes salariais de servidores do Judiciário, MPU, Senado e TCU",
-      "s": "Também foram promulgadas outras duas medidas, que possibilitam um FGTS menor para jovens no 1° emprego e que trabalhadores rurais continuem recebendo benefícios sociais quando contratados por safra",
-      "src": "https://www.cnnbrasil.com.br/politica/alcolumbre-promulga-reajustes-salariais-de-servidores-do-judiciario-mpu-senado-e-tcu/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
+    },
+    {
+      "c": "Empregos",
+      "t": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa avança",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Eventos",
