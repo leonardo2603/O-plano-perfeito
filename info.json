@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-30T14:52:11.542093-03:00",
-  "updated_label": "30 de dezembro de 2026, 14:52 (Brasília)",
+  "updated_at": "2026-12-30T18:46:10.026874-03:00",
+  "updated_label": "30 de dezembro de 2026, 18:46 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+      "s": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
+      "src": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Geopolítica",
+      "t": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+      "s": "Enquanto 700 militares são libertados, bombardeios deixam mortos e provocam apagões. Nova trégua de 48 horas está prevista para o Ano-Novo.",
+      "src": "https://www.dw.com/pt-br/rússia-e-ucrânia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Bombeiros encontram oito mortos após desabamento de prédio na Alemanha",
@@ -10,31 +24,17 @@
       "sl": "Fonte: DW Brasil"
     },
     {
-      "c": "Geopolítica",
-      "t": "Goleiro do Santos morre em acidente de lancha em Búzios",
-      "s": "Corpo de Diógenes é encontrado após buscas no litoral do Rio de Janeiro. Acidente também mata mãe do jogador, seu filho de 11 meses e a babá da criança.",
-      "src": "https://www.dw.com/pt-br/goleiro-do-santos-morre-em-acidente-de-lancha-em-búzios/a-80322052?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Cresce pressão na Alemanha para proibir venda de fogos de artifício",
-      "s": "Petição assinada por 3,6 milhões de pessoas pede \"proibição nacional já\" para venda de fogos, que atualmente é liberada no período de Ano-Novo. Para vítimas de ferimentos, médicos e polícia, mais do que passou da hora.",
-      "src": "https://www.dw.com/pt-br/cresce-pressão-na-alemanha-para-proibir-venda-de-fogos-de-artifício/a-80248980?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
       "c": "Política BR",
-      "t": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-      "s": "'Eu não defenderia a revolução, mesmo que os americanos invadissem', disse um cubano entrevistado pela BBC em Havana após ataque do EUA; outros, continuam apoiando o governo.",
-      "src": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
+      "t": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "s": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa",
+      "src": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
-      "t": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
-      "s": "Nesta retrospectiva, relembramos a trajetória de algumas das personalidades que morreram em 2026, suas contribuições em diferentes áreas e o legado que deixaram",
-      "src": "https://www.bbc.com/portuguese/articles/cxm227033npqo?at_medium=RSS&at_campaign=rss",
+      "t": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
+      "s": "Filho de imigrantes cubanos, Marco Rubio já foi um dos principais críticos de Trump. Agora, como secretário de Estado, ele tem a missão de negociar com Cuba.",
+      "src": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
@@ -46,66 +46,66 @@
     },
     {
       "c": "Finanças",
-      "t": "Moderna escapa de conta extra de US$ 1,3 bi em disputa de patentes sobre vacinas",
-      "s": "Pelo acordo de março, a Moderna teria de pagar até US$ 1,3 bilhão adicional caso perdesse o recurso sobre a condição de contratada do governo The post Moderna escapa de conta extra de US$ 1,3 bi em disputa de patentes so",
-      "src": "https://www.infomoney.com.br/business/moderna-escapa-de-conta-extra-de-us-13-bi-em-disputa-de-patentes-sobre-vacinas/",
+      "t": "Anthropic diz ter barrado tentativas de invasão semelhantes às do Google",
+      "s": "Empresa afirma não haver indícios de roubo; Google teve código de modelos Gemini furtado no Natal e Mistral também relatou incidente de segurança The post Anthropic diz ter barrado tentativas de invasão semelhantes às do",
+      "src": "https://www.infomoney.com.br/business/anthropic-diz-ter-barrado-tentativas-de-invasao-semelhantes-as-do-google/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Ministério da Saúde aciona Força Nacional do SUS no Rio para conter impactos do calor",
-      "s": "A atuação será concentrada na capital e na região metropolitana The post Ministério da Saúde aciona Força Nacional do SUS no Rio para conter impactos do calor appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/ministerio-da-saude-aciona-forca-nacional-do-sus-no-rio-para-conter-impactos-do-calor/",
+      "t": "Mercado vê 85% de chance de nova alta de juros do Fed em janeiro",
+      "s": "Após ata de dezembro, investidores mantêm apostas; até março, probabilidade majoritária é de juros entre 4,50% e 4,75% ao ano The post Mercado vê 85% de chance de nova alta de juros do Fed em janeiro appeared first on In",
+      "src": "https://www.infomoney.com.br/economia/mercado-ve-85-de-chance-de-nova-alta-de-juros-do-fed-em-janeiro/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Brasil segue com alerta vermelho para onda de calor, segundo o Inmet; veja regiões",
-      "s": "Conforme o instituto, o alerta está em vigor desde domingo, 27, havendo risco à saúde em razão da temperatura 5ºC acima da média ao longo deste período The post Brasil segue com alerta vermelho para onda de calor, segund",
-      "src": "https://www.infomoney.com.br/brasil/brasil-segue-com-alerta-vermelho-para-onda-de-calor-segundo-o-inmet-veja-regioes/",
+      "t": "Ibovespa fecha em queda, mas tem alta de 4,3% em 2026 com força da Petrobras",
+      "s": "O desempenho assegura um encerramento positivo em 2026, com alta de 4,45% acumulada até o momento, mas distante dos recordes registrados em outubro The post Ibovespa fecha em queda, mas tem alta de 4,3% em 2026 com força",
+      "src": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Dona do Snapchat acerta com estados americanos ações sobre saúde mental de jovens",
-      "s": "Controladora do Snapchat fecha acordo nos EUA sobre alegações de danos à saúde mental de adolescentes The post Dona do Snapchat acerta com estados americanos ações sobre saúde mental de jovens appeared first on InfoMoney",
-      "src": "https://www.infomoney.com.br/business/dona-do-snapchat-acerta-com-estados-americanos-acoes-sobre-saude-mental-de-jovens/",
+      "t": "Mercado vê 85% de chance de nova alta de juros do Fed em janeiro",
+      "s": "Após ata de dezembro, investidores mantêm apostas; até março, probabilidade majoritária é de juros entre 4,50% e 4,75% ao ano The post Mercado vê 85% de chance de nova alta de juros do Fed em janeiro appeared first on In",
+      "src": "https://www.infomoney.com.br/economia/mercado-ve-85-de-chance-de-nova-alta-de-juros-do-fed-em-janeiro/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas formais",
-      "s": "Prefixado 2029 vai de 13,45% para 13,24% ao ano, no dia em que o país registra o pior novembro para o emprego formal desde 2016 The post Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas forma",
-      "src": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-30122026/",
+      "t": "Ibovespa fecha em queda, mas tem alta de 4,3% em 2026 com força da Petrobras",
+      "s": "O desempenho assegura um encerramento positivo em 2026, com alta de 4,45% acumulada até o momento, mas distante dos recordes registrados em outubro The post Ibovespa fecha em queda, mas tem alta de 4,3% em 2026 com força",
+      "src": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Com R$ 100 milhões do BNDES, biodiesel brasileiro avança em eficiência energética e ambiental",
-      "s": "Financiamento à Binatural prevê investimentos na melhoria de processos industriais, diversificação de matérias-primas e redução da intensidade de carbono",
-      "src": "https://www.cnnbrasil.com.br/agro/com-r-100-milhoes-do-bndes-biodiesel-brasileiro-avanca-em-eficiencia-energetica-e-ambiental/",
+      "t": "Moody’s atribui nota B3 à Raízen Energia após reestruturação",
+      "s": "Dívida pro forma cai de R$ 57,1 bilhões para R$ 13,4 bilhões, com perspectiva estável, mas agência cita volatilidade operacional e governança a comprovar The post Moody’s atribui nota B3 à Raízen Energia após reestrutura",
+      "src": "https://www.infomoney.com.br/mercados/moodys-atribui-nota-b3-a-raizen-energia-apos-reestruturacao/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Empregos",
+      "t": "Botafogo anuncia contratação do volante Jair, ex-Vasco",
+      "s": "Aos 32 anos, jogador chega para reforçar o meio-campo do Glorioso e assinou contrato até dezembro de 2028",
+      "src": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-contratacao-do-volante-jair-ex-vasco/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas formais",
-      "s": "Prefixado 2029 vai de 13,45% para 13,24% ao ano, no dia em que o país registra o pior novembro para o emprego formal desde 2016 The post Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas forma",
-      "src": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-30122026/",
-      "sl": "Fonte: InfoMoney"
+      "t": "PIS/Pasep 2026: prazo para saque do abono salarial termina nesta quarta-feira; veja como receber",
+      "s": "Segundo Ministério do Trabalho e Emprego, mais de R$ 263 milhões ainda estavam disponíveis para saque na última semana",
+      "src": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/pis-pasep-2026-prazo-para-saque-do-abono-salarial-termina-nesta-quarta-feira-veja-como-receber/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Empregos",
-      "t": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-      "s": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro:",
-      "src": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
-      "sl": "Fonte: G1 Economia"
-    },
-    {
-      "c": "Empregos",
-      "t": "Dólar opera em alta de olho em ata do Fed; Ibovespa avança",
-      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
-      "src": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
-      "sl": "Fonte: G1 Economia"
+      "t": "Fim da 6×1 não tem “nenhuma relação” com fechamento de vagas em novembro, diz Marinho",
+      "s": "Ministro do Trabalho e Emprego voltou a responsabilizar juros elevados pela desaceleração da economia e do mercado de trabalho",
+      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fim-da-6x1-nao-tem-nenhuma-relacao-com-fechamento-de-vagas-em-novembro-diz-marinho/",
+      "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Eventos",
