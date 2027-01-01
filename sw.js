@@ -1,7 +1,7 @@
 /* O plano perfeito — service worker.
    Rede primeiro para o app (atualização chega na hora); cache só como
    reserva offline. A API da nuvem nunca passa pelo cache. */
-const CACHE_NAME = "o-plano-perfeito-v2";
+const CACHE_NAME = "o-plano-perfeito-v3-1.30.0";
 const ASSETS = ["/", "/index.html", "/manifest.json", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {
