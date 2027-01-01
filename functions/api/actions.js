@@ -51,7 +51,21 @@ function newToken() {
   return toHex(crypto.getRandomValues(new Uint8Array(32)));
 }
 function cleanLogin(v) {
-  return String(v || "").trim().toLowerCase();
+  // Normalização única do login (1.26.3): contas antigas podiam ter espaço,
+  // acento e maiúscula ("@leonardo assis"). A chave na nuvem vira
+  // "leonardo.assis" e digitar com espaço, ponto ou maiúscula entra na
+  // mesma conta. Cadastro, login, recuperação e painel usam esta função.
+  return String(v || "")
+    .trim()
+    .replace(/^@+/, "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9._-]+/g, ".")
+    .replace(/\.{2,}/g, ".")
+    .replace(/^[._-]+|[._-]+$/g, "")
+    .slice(0, 40)
+    .replace(/[._-]+$/g, "");
 }
 function validLogin(login) {
   return /^[a-z0-9._-]{3,40}$/.test(login);
@@ -91,7 +105,7 @@ const actions = {
     const login = cleanLogin(args.login);
     const password = String(args.password || "");
     if (name.length < 2) return fail("Me conta seu nome com pelo menos 2 letras.");
-    if (!validLogin(login)) return fail("Crie um login com pelo menos 3 caracteres (letras, números, ponto, hífen ou underline).");
+    if (!validLogin(login)) return fail("Crie um login com pelo menos 3 caracteres. Espaço vira ponto: leonardo assis entra como @leonardo.assis.");
     if (password.length < 4) return fail("Sua senha precisa de pelo menos 4 caracteres.");
     const existing = await db.prepare("SELECT id FROM users WHERE login = ?").bind(login).first();
     if (existing) return fail("Esse login já existe na nuvem. Tente entrar com ele.", "LOGIN_EXISTS", 409);
@@ -179,7 +193,7 @@ const actions = {
       const key = String(item.key || "");
       const value = typeof item.value === "string" ? item.value : null;
       let updatedAt = Math.floor(+item.updatedAt || 0);
-      if (!/^opp_[a-z0-9_]+$/.test(key)) continue;
+      if (!/^opp_[a-z0-9_.]+$/.test(key)) continue; // login normalizado pode ter ponto (leonardo.assis)
       if (key === "opp_accounts_v1" || key === "opp_session_v1") continue;
       if (!key.endsWith("_" + user.login)) continue; // só as chaves do próprio usuário
       if (value !== null && value.length > MAX_VALUE) continue;
