@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-31T18:40:57.549839-03:00",
-  "updated_label": "31 de dezembro de 2026, 18:40 (Brasília)",
+  "updated_at": "2027-01-01T00:55:28.566519-03:00",
+  "updated_label": "1 de janeiro de 2027, 00:55 (Brasília)",
   "items": [
+    {
+      "c": "Geopolítica",
+      "t": "Avalanche deixa dezenas de mortos na Caxemira indiana",
+      "s": "Mais de 65 pessoas morrem e dezenas de casas foram soterradas após fortes nevascas. Mau tempo dificulta resgates em povoado isolado, enquanto moradores protestam contra demora no socorro.",
+      "src": "https://www.dw.com/pt-br/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana/a-80328330?maca=bra-rss-br-all-1030-xml-mrss",
+      "sl": "Fonte: DW Brasil"
+    },
     {
       "c": "Geopolítica",
       "t": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
@@ -14,13 +21,6 @@
       "t": "Oceania e Ásia recebem 2027 com festas e fogos",
       "s": "De Sydney a Hong Kong, multidões celebram a chegada do Ano-Novo com espetáculos de fogos de artifício, shows e tradições locais.",
       "src": "https://www.dw.com/pt-br/oceania-e-ásia-recebem-2027-com-festas-e-fogos/a-80327560?maca=bra-rss-br-all-1030-xml-mrss",
-      "sl": "Fonte: DW Brasil"
-    },
-    {
-      "c": "Geopolítica",
-      "t": "Quem entra e quem sai da Esplanada no novo governo Lula",
-      "s": "Presidente amplia espaço do PT e do Centrão para garantir apoio no Congresso. Nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato do petista.",
-      "src": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
@@ -46,23 +46,23 @@
     },
     {
       "c": "Finanças",
-      "t": "Clientes fiéis se afastam da Gucci, mas controladora mantém apoio ao CEO",
-      "s": "Presidente-executivo da Kering descreveu clientes como “loucos” que poderiam ser “ordenhados como vacas” The post Clientes fiéis se afastam da Gucci, mas controladora mantém apoio ao CEO appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/business/clientes-fieis-se-afastam-da-gucci-mas-controladora-mantem-apoio-ao-ceo/",
+      "t": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
+      "s": "Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro The post Tragédia em Búzios: veja as 3 frentes de investigação da morte de golei",
+      "src": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
-      "s": "Legislação estima as receitas e prevê despesas de R$ 411,2 bilhões The post Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027 appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
+      "t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
+      "s": "Conflito se transformou em um impasse prolongado e, ​com o fim do ano se aproximando, os portos iranianos continuam bloqueados The post Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques appeared",
+      "src": "https://www.infomoney.com.br/mundo/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
-      "s": "Para 2027, o World Gold Council (WGC) avalia que o ouro deve oscilar em torno dos níveis atuais The post Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013 appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/",
+      "t": "Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC",
+      "s": "Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério The post Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC appeared first on InfoMo",
+      "src": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
       "sl": "Fonte: InfoMoney"
     },
     {
@@ -81,9 +81,9 @@
     },
     {
       "c": "Investimentos",
-      "t": "Cacau recua mais de 3% em Nova York",
-      "s": "Contrato para março atingiu o menor patamar em duas semanas com o avanço dos estoques monitorados pela bolsa",
-      "src": "https://www.cnnbrasil.com.br/agro/cacau-cai-mais-de-3-em-nova-york-impulsionado-pelo-dolar-alto/",
+      "t": "Ações europeias encerram 2026 com quarto ganho anual consecutivo",
+      "s": "Índice pan-europeu STOXX 600 subiu 11,9% neste ano, superando o S&P 500 de Wall Street pelo segundo ano consecutivo - apenas a quarta vez em seus 40 anos de história",
+      "src": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-europeias-encerram-2026-com-quarto-ganho-anual-consecutivo/",
       "sl": "Fonte: CNN Brasil"
     },
     {
@@ -102,10 +102,10 @@
     },
     {
       "c": "Empregos",
-      "t": "NFL: duelo entre rivais na virada do ano pode coroar primeiro campeão de 2027",
-      "s": "Liga de futebol americano mantém tradição e duelo entre Bengals e Ravens vale o título e a vaga nos playoffs",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol-americano/nfl-duelo-entre-rivais-na-virada-do-ano-pode-coroar-primeiro-campeao-de-2027/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+      "s": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro:",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Eventos",
