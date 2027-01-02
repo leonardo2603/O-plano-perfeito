@@ -1,27 +1,34 @@
 {
-  "updated_at": "2027-01-01T18:55:23.896572-03:00",
-  "updated_label": "1 de janeiro de 2027, 18:55 (Brasília)",
+  "updated_at": "2027-01-02T00:37:08.216240-03:00",
+  "updated_label": "2 de janeiro de 2027, 00:37 (Brasília)",
   "items": [
     {
       "c": "Geopolítica",
-      "t": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
-      "s": "Ofensiva ordenada pelo presidente Abelardo de la Espriella atinge grupo armado no norte do país. Governo relata cerca de 29 mortos, em meio a críticas pelo risco de atingir menores de idade.",
-      "src": "https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "EUA lançam \"mãe de todas as bombas\" no Irã",
+      "s": "Comando militar diz que forças americanas lançaram sobre o Irã a poderosa bomba GBU-43/B MOAB, uma das maiores armas não nucleares do arsenal dos EUA e conhecida como \"mãe de todas as bombas\".",
+      "src": "https://www.dw.com/pt-br/eua-lançam-mãe-de-todas-as-bombas-no-irã/a-80334286?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Medo de novos ataques dos EUA ainda paira sobre Havana",
-      "s": "Apesar da aparente normalidade na capital cubana, tensão persiste após bombardeio americano. Governo de Cuba admite diálogo, mas rejeita interferência em assuntos internos, enquanto Trump mantém pressão sobre a ilha.",
-      "src": "https://www.dw.com/pt-br/medo-de-novos-ataques-dos-eua-ainda-paira-sobre-havana/a-80332974?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "EUA e Israel voltam a atacar o Irã",
+      "s": "Explosões são registradas no Irã, incluindo a capital, Teerã. Novos ataques miram liderança do regime e instalações nucleares e militares. Iranianos disparam mísseis contra Israel.",
+      "src": "https://www.dw.com/pt-br/eua-e-israel-voltam-a-atacar-o-irã/live-80333582?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
     },
     {
       "c": "Geopolítica",
-      "t": "Cuba mostra drones após ataque dos EUA e nega ameaça",
-      "s": "Autoridades cubanas abrem instalação militar bombardeada à imprensa e afirmam que drones têm apenas função defensiva. Inteligência americana aponta expansão do arsenal, mas não menciona ameaça imediata aos EUA.",
-      "src": "https://www.dw.com/pt-br/cuba-mostra-drones-após-ataque-dos-eua-e-nega-ameaça/a-80333119?maca=bra-rss-br-all-1030-xml-mrss",
+      "t": "O que há na Montanha Pickaxe, o bunker secreto do Irã?",
+      "s": "Complexo subterrâneo próximo a Natanz volta ao foco após novos ataques dos EUA e Israel. Sem acesso da AIEA, instalação cercada de sigilo alimenta especulações sobre o programa nuclear iraniano.",
+      "src": "https://www.dw.com/pt-br/o-que-há-na-montanha-pickaxe-o-bunker-secreto-do-irã/a-78105976?maca=bra-rss-br-all-1030-xml-mrss",
       "sl": "Fonte: DW Brasil"
+    },
+    {
+      "c": "Política BR",
+      "t": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
+      "s": "Mídia estatal iraniana relata que explosões foram ouvidas por todo o país, inclusive na capital, Teerã.",
+      "src": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss",
+      "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Política BR",
@@ -32,80 +39,73 @@
     },
     {
       "c": "Política BR",
-      "t": "'Não quero bombas nem mortos, mas quero, sim, uma mudança': como os cubanos chegam a quase 70 anos de revolução, dias após o ataque dos EUA ",
-      "s": "Repórter da BBC News Mundo, serviço em língua espanhola da BBC, relata de Havana como os cubanos receberam o Ano Novo e suas reflexões dias após o bombardeio americano ao país.",
-      "src": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o?at_medium=RSS&at_campaign=rss",
-      "sl": "Fonte: BBC Brasil"
-    },
-    {
-      "c": "Política BR",
-      "t": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027",
-      "s": "'Resident Evil Veronica', 'God of War Laufey' e 'Fable' também estão entre as novidades aguardadas para este ano.",
-      "src": "https://www.bbc.com/portuguese/articles/cmdee2gwljnyo?at_medium=RSS&at_campaign=rss",
+      "t": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
+      "s": "Enquanto acompanhava a imprensa pelos prédios bombardeados, responsável pelo complexo militar Granma afirmou que o local abrigava até 30 drones aéreos e 50 drones navais que não poderiam, \"de forma alguma, ser ofensivos\"",
+      "src": "https://www.bbc.com/portuguese/articles/c6wyywx505jgo?at_medium=RSS&at_campaign=rss",
       "sl": "Fonte: BBC Brasil"
     },
     {
       "c": "Finanças",
-      "t": "Bolão que apostou R$ 11 milhões na Mega da Virada ganha R$ 294 mil",
-      "s": "Grupo de Anápolis (GO) teve seis apostas premiadas, mas não acertou a sena The post Bolão que apostou R$ 11 milhões na Mega da Virada ganha R$ 294 mil appeared first on InfoMoney .",
-      "src": "https://www.infomoney.com.br/consumo/bolao-que-apostou-r-11-milhoes-na-mega-da-virada-ganha-r-294-mil/",
+      "t": "Ataques ao Irã: o que se sabe até agora sobre a nova ofensiva de EUA e Israel",
+      "s": "Bombardeios mataram ao menos 14 pessoas, segundo a mídia iraniana; destino do líder supremo, Mojtaba Khamenei, é desconhecido The post Ataques ao Irã: o que se sabe até agora sobre a nova ofensiva de EUA e Israel appeare",
+      "src": "https://www.infomoney.com.br/mundo/ataques-ao-ira-o-que-se-sabe-ate-agora-sobre-a-nova-ofensiva-de-eua-e-israel/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Ganhador da Mega da Virada nunca buscou R$ 162 milhões; veja o destino do dinheiro",
-      "s": "Aposta premiada em 2020 foi feita pela internet, e o prazo de 90 dias terminou sem que o prêmio fosse retirado The post Ganhador da Mega da Virada nunca buscou R$ 162 milhões; veja o destino do dinheiro appeared first on",
-      "src": "https://www.infomoney.com.br/consumo/rascunho-automatico-8/",
+      "t": "Irã lança mísseis contra países do Golfo após ataques de EUA e Israel",
+      "s": "Arábia Saudita e Kuwait interceptam mísseis, e Catar relata \"ataques hostis\"; não há confirmação de dano a instalações de energia até agora The post Irã lança mísseis contra países do Golfo após ataques de EUA e Israel a",
+      "src": "https://www.infomoney.com.br/mundo/ira-lanca-misseis-contra-paises-do-golfo-apos-ataques-de-eua-e-israel/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Finanças",
-      "t": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
-      "s": "Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no ava",
-      "src": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
+      "t": "Ataques matam dois nomes do alto escalão do Irã; destino do líder supremo é incerto",
+      "s": "Mídia iraniana noticia mortes de Saeed Jalili e Ali Bagheri Kani, ex-negociadores nucleares; relatos somam ao menos 14 mortos The post Ataques matam dois nomes do alto escalão do Irã; destino do líder supremo é incerto a",
+      "src": "https://www.infomoney.com.br/mundo/ataques-matam-nome-do-alto-escalao-do-ira-destino-do-lider-supremo-e-incerto/",
       "sl": "Fonte: InfoMoney"
     },
     {
       "c": "Investimentos",
-      "t": "Emocionado, presidente do Santos confirma homenagem ao goleiro Diógenes na Copinha",
-      "s": "Marcelo Teixeira revelou ação do clube na competição que o Peixe estreia no próximo domingo (3)",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol/santos/emocionado-presidente-do-santos-confirma-homenagem-ao-goleiro-diogenes-na-copinha/",
+      "t": "Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã",
+      "s": "Criptomoeda, que é negociada sem interrupção, já recuava com a expectativa de uma ofensiva e perdeu os US$ 47 mil depois dos bombardeios The post Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã appeared f",
+      "src": "https://www.infomoney.com.br/onde-investir/com-mercados-fechados-bitcoin-cai-5-apos-novos-ataques-ao-ira/",
+      "sl": "Fonte: InfoMoney"
+    },
+    {
+      "c": "Investimentos",
+      "t": "Trump tomou decisão de retomar guerra com Irã na véspera do Ano Novo, dizem fontes",
+      "s": "Ao entrar em festa de Ano Novo em Mar-a-Lago, presidente dos EUA disse a repórteres que não tinha planos \"iminentes\" de lançar nova ação militar, mas disse acreditar que regime estava \"se comportando mal\"",
+      "src": "https://www.cnnbrasil.com.br/internacional/trump-decidiu-retomar-guerra-com-ira-na-vespera-do-ano-novo-dizem-fontes/",
       "sl": "Fonte: CNN Brasil"
     },
     {
       "c": "Investimentos",
-      "t": "Bolsa Família 2027: Veja calendário completo de pagamentos e datas para janeiro",
-      "s": "Calendário de pagamentos do benefício será reorganizado a partir de março, com a redução do período de repasses de dez para quatro dias úteis consecutivos",
-      "src": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-veja-calendario-completo-de-pagamentos-e-datas-para-janeiro/",
+      "t": "Primeiro-ministro britânico pediu para Trump considerar alternativas à ação militar no Irã",
+      "s": "EUA e Israel lançou novos ataques aéreos contra o Irã nesta sexta-feira (1º); explosões foram ouvidas na capital Teerã e outras cidades",
+      "src": "https://www.cnnbrasil.com.br/internacional/primeiro-ministro-britanico-pediu-para-trump-considerar-alternativas-a-acao-militar-no-ira/",
       "sl": "Fonte: CNN Brasil"
     },
     {
-      "c": "Investimentos",
-      "t": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
-      "s": "Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro A Caixa Econômica Federal inicia os pagamentos do Bolsa Família 2027 no dia 18 de janeiro. Os primeiros a receber serão os beneficiários com Núm",
-      "src": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+      "c": "Empregos",
+      "t": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+      "s": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro:",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
       "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Empregos",
-      "t": "São Paulo anuncia contratação do técnico Rafael Guanaes, ex-Mirassol",
-      "s": "Após dois anos no comando no time do interior paulista, o treinador assume o Tricolor para substituir Dorival Júnior",
-      "src": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-anuncia-contratacao-do-tecnico-rafael-guanaes-ex-mirassol/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Empregos",
-      "t": "Celina exonera todos os secretários e comissionados do governo do DF e bloqueia 20% das vagas",
-      "s": "Governadora sinalizou que expectativa é fazer uma recomposição imediata de cargos em áreas estratégicas como segurança, saúde e o primeiro escalão do secretariado",
-      "src": "https://www.cnnbrasil.com.br/politica/celina-exonera-todos-os-secretarios-e-comissionados-do-governo-do-df-e-bloqueia-20-das-vagas/",
-      "sl": "Fonte: CNN Brasil"
-    },
-    {
-      "c": "Empregos",
-      "t": "China promete retaliar lei americana que proíbe carros chineses",
-      "s": "Montadoras americanas apoiaram a legislação, afirmando que os concorrentes chineses poderiam conquistar uma parcela significativa do mercado e ameaçar os empregos na indústria dos EUA",
-      "src": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-promete-retaliar-lei-americana-que-proibe-carros-chineses/",
-      "sl": "Fonte: CNN Brasil"
+      "t": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
+      "s": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos s",
+      "src": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
+      "sl": "Fonte: G1 Economia"
     },
     {
       "c": "Eventos",
